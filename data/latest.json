@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28 08:19:13 (UTC+8)",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29 06:39:23 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 16,
   "repos": [
@@ -10,9 +10,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_source": "github",
       "language": "Python",
-      "stars": 26060,
-      "stars_today": 1608,
-      "forks": 2683,
+      "stars": 27247,
+      "stars_today": 1372,
+      "forks": 2831,
       "built_by": 4,
       "open_issues": 23,
       "topics": [
@@ -36,7 +36,7 @@
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "license": "MIT",
       "created_at": "2026-05-05T11:22:32Z",
-      "pushed_at": "2026-11-27T04:27:28Z",
+      "pushed_at": "2026-11-28T13:35:23Z",
       "rank": 1,
       "language_color": "#3572A5"
     },
@@ -46,11 +46,11 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 328300,
-      "stars_today": 922,
-      "forks": 29179,
+      "stars": 329076,
+      "stars_today": 809,
+      "forks": 29279,
       "built_by": 5,
-      "open_issues": 374,
+      "open_issues": 377,
       "topics": [
         "ai",
         "brainstorming",
@@ -64,7 +64,7 @@
       "homepage": "",
       "license": "MIT",
       "created_at": "2025-10-09T19:45:18Z",
-      "pushed_at": "2026-11-26T11:33:33Z",
+      "pushed_at": "2026-11-28T05:13:56Z",
       "rank": 2,
       "language_color": "#89e051"
     },
@@ -74,11 +74,11 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_source": "github",
       "language": "Python",
-      "stars": 66999,
-      "stars_today": 666,
-      "forks": 6162,
+      "stars": 67498,
+      "stars_today": 561,
+      "forks": 6228,
       "built_by": 5,
-      "open_issues": 342,
+      "open_issues": 343,
       "topics": [],
       "homepage": "https://clianything.cc/",
       "license": "Apache-2.0",
@@ -93,11 +93,11 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "description_source": "github",
       "language": "Python",
-      "stars": 72207,
-      "stars_today": 660,
-      "forks": 9440,
+      "stars": 72550,
+      "stars_today": 391,
+      "forks": 9527,
       "built_by": 5,
-      "open_issues": 68,
+      "open_issues": 73,
       "topics": [
         "artificial-intelligence",
         "large-language-model"
@@ -115,9 +115,9 @@
       "description": "Cursor plugin specification and official plugins",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 20011,
-      "stars_today": 243,
-      "forks": 2238,
+      "stars": 20169,
+      "stars_today": 214,
+      "forks": 2309,
       "built_by": 5,
       "open_issues": 712,
       "topics": [],
@@ -134,11 +134,11 @@
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 211679,
-      "stars_today": 822,
-      "forks": 11143,
+      "stars": 212258,
+      "stars_today": 717,
+      "forks": 11221,
       "built_by": 5,
-      "open_issues": 834,
+      "open_issues": 843,
       "topics": [
         "ai",
         "ai-agents",
@@ -163,7 +163,7 @@
       "homepage": "https://firecrawl.dev",
       "license": "AGPL-3.0",
       "created_at": "2024-04-15T21:02:29Z",
-      "pushed_at": "2026-11-27T21:29:58Z",
+      "pushed_at": "2026-11-28T13:04:53Z",
       "rank": 6,
       "language_color": "#3178c6"
     },
@@ -173,11 +173,11 @@
       "description": "The official NGINX Open Source repository.",
       "description_source": "github",
       "language": "C",
-      "stars": 33662,
-      "stars_today": 146,
-      "forks": 8487,
+      "stars": 33753,
+      "stars_today": 131,
+      "forks": 8536,
       "built_by": 5,
-      "open_issues": 496,
+      "open_issues": 499,
       "topics": [
         "content-cache",
         "http",
@@ -208,11 +208,11 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "description_source": "github",
       "language": "C++",
-      "stars": 12953,
-      "stars_today": 151,
-      "forks": 3810,
+      "stars": 13029,
+      "stars_today": 111,
+      "forks": 3867,
       "built_by": 4,
-      "open_issues": 1201,
+      "open_issues": 1221,
       "topics": [
         "ai",
         "computer-vision",
@@ -237,7 +237,7 @@
       "homepage": "https://docs.openvino.ai",
       "license": "Apache-2.0",
       "created_at": "2018-10-15T10:54:40Z",
-      "pushed_at": "2026-11-27T23:17:52Z",
+      "pushed_at": "2026-11-28T12:58:23Z",
       "rank": 8,
       "language_color": "#f34b7d"
     },
@@ -247,11 +247,11 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "description_source": "github",
       "language": "HTML",
-      "stars": 74451,
-      "stars_today": 725,
-      "forks": 5026,
+      "stars": 74908,
+      "stars_today": 499,
+      "forks": 5104,
       "built_by": 4,
-      "open_issues": 36,
+      "open_issues": 37,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -275,11 +275,11 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "description_source": "github",
       "language": "Python",
-      "stars": 76360,
-      "stars_today": 675,
-      "forks": 6796,
+      "stars": 76820,
+      "stars_today": 519,
+      "forks": 6865,
       "built_by": 4,
-      "open_issues": 23,
+      "open_issues": 9,
       "topics": [
         "agent-skills",
         "artificial-intelligence",
@@ -305,7 +305,7 @@
       "homepage": "",
       "license": "MIT",
       "created_at": "2026-01-23T20:37:37Z",
-      "pushed_at": "2026-11-27T06:30:50Z",
+      "pushed_at": "2026-11-28T18:29:07Z",
       "rank": 10,
       "language_color": "#3572A5"
     },
@@ -315,30 +315,30 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 13590,
-      "stars_today": 311,
-      "forks": 1627,
+      "stars": 13885,
+      "stars_today": 293,
+      "forks": 1697,
       "built_by": 5,
-      "open_issues": 26,
+      "open_issues": 25,
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "license": "Apache-2.0",
       "created_at": "2026-01-16T17:17:17Z",
-      "pushed_at": "2026-11-24T21:51:04Z",
+      "pushed_at": "2026-11-28T19:39:59Z",
       "rank": 11,
       "language_color": "#3178c6"
     },
     {
       "full_name": "mjmirza/app-store-compliance",
       "url": "https://github.com/mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 7896,
-      "stars_today": 530,
-      "forks": 596,
+      "stars": 8555,
+      "stars_today": 907,
+      "forks": 690,
       "built_by": 4,
-      "open_issues": 38,
+      "open_issues": 39,
       "topics": [
         "accessibility",
         "ai-agents",
@@ -364,7 +364,7 @@
       "homepage": "https://mjmirza.github.io/app-store-compliance/",
       "license": "",
       "created_at": "2026-06-06T11:29:45Z",
-      "pushed_at": "2026-11-28T00:16:19Z",
+      "pushed_at": "2026-11-28T21:17:28Z",
       "rank": 12,
       "language_color": "#89e051"
     },
@@ -374,11 +374,11 @@
       "description": "The open-source agent for CI/CD reliability.",
       "description_source": "github",
       "language": "Python",
-      "stars": 16126,
-      "stars_today": 328,
-      "forks": 2159,
+      "stars": 16399,
+      "stars_today": 270,
+      "forks": 2217,
       "built_by": 5,
-      "open_issues": 35,
+      "open_issues": 38,
       "topics": [
         "alerting",
         "ci-cd",
@@ -399,7 +399,7 @@
       "homepage": "https://opensre.com",
       "license": "Apache-2.0",
       "created_at": "2026-01-13T00:04:47Z",
-      "pushed_at": "2026-11-27T00:57:58Z",
+      "pushed_at": "2026-11-28T22:28:13Z",
       "rank": 13,
       "language_color": "#3572A5"
     },
@@ -409,9 +409,9 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 79449,
-      "stars_today": 474,
-      "forks": 5837,
+      "stars": 79877,
+      "stars_today": 495,
+      "forks": 5916,
       "built_by": 4,
       "open_issues": 658,
       "topics": [
@@ -437,7 +437,7 @@
       "homepage": "https://affine.pro",
       "license": "",
       "created_at": "2022-07-31T18:45:21Z",
-      "pushed_at": "2026-11-28T00:06:33Z",
+      "pushed_at": "2026-11-28T22:36:02Z",
       "rank": 14,
       "language_color": "#3178c6"
     },
@@ -447,11 +447,11 @@
       "description": "The only downloader you need. 下载器的集大成者。",
       "description_source": "github",
       "language": "Python",
-      "stars": 19840,
-      "stars_today": 836,
-      "forks": 1258,
+      "stars": 20470,
+      "stars_today": 664,
+      "forks": 1335,
       "built_by": 4,
-      "open_issues": 121,
+      "open_issues": 126,
       "topics": [
         "async",
         "asyncio",
@@ -476,7 +476,7 @@
       "homepage": "https://gd.xychr.com/",
       "license": "GPL-3.0",
       "created_at": "2023-08-16T04:23:44Z",
-      "pushed_at": "2026-11-26T14:05:12Z",
+      "pushed_at": "2026-11-28T12:41:25Z",
       "rank": 15,
       "language_color": "#3572A5"
     },
@@ -486,11 +486,11 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "description_source": "github",
       "language": "Python",
-      "stars": 17583,
-      "stars_today": 718,
-      "forks": 2494,
+      "stars": 18098,
+      "stars_today": 517,
+      "forks": 2580,
       "built_by": 5,
-      "open_issues": 34,
+      "open_issues": 27,
       "topics": [
         "ai-agent",
         "ai-video-editor",
@@ -516,7 +516,7 @@
       "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
       "license": "MIT",
       "created_at": "2025-07-08T04:51:15Z",
-      "pushed_at": "2026-11-27T16:59:46Z",
+      "pushed_at": "2026-11-28T15:53:02Z",
       "rank": 16,
       "language_color": "#3572A5"
     }
@@ -524,54 +524,6 @@
   "developers": [
     {
       "rank": 1,
-      "username": "wey-gu",
-      "name": "Wey Gu",
-      "avatar": "https://avatars.githubusercontent.com/u/1651790?s=96&v=4",
-      "repo": "wey-gu/ducter",
-      "repo_desc": ""
-    },
-    {
-      "rank": 2,
-      "username": "lalalune",
-      "name": "Shaw",
-      "avatar": "https://avatars.githubusercontent.com/u/18633264?s=96&v=4",
-      "repo": "lalalune/vibestack",
-      "repo_desc": ""
-    },
-    {
-      "rank": 3,
-      "username": "1337isnot1337",
-      "name": "Cinna Davis",
-      "avatar": "https://avatars.githubusercontent.com/u/164028474?s=96&v=4",
-      "repo": "1337isnot1337/solved-conjectures",
-      "repo_desc": ""
-    },
-    {
-      "rank": 4,
-      "username": "mvanhorn",
-      "name": "Matt Van Horn",
-      "avatar": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
-      "repo": "mvanhorn/last30days-skill",
-      "repo_desc": ""
-    },
-    {
-      "rank": 5,
-      "username": "saiemgilani",
-      "name": "Saiem Gilani",
-      "avatar": "https://avatars.githubusercontent.com/u/25425933?s=96&v=4",
-      "repo": "saiemgilani/game-on-paper-app",
-      "repo_desc": ""
-    },
-    {
-      "rank": 6,
-      "username": "runkids",
-      "name": "Willie",
-      "avatar": "https://avatars.githubusercontent.com/u/15520254?s=96&v=4",
-      "repo": "runkids/skillshare",
-      "repo_desc": ""
-    },
-    {
-      "rank": 7,
       "username": "SaladDay",
       "name": "SaladDay",
       "avatar": "https://avatars.githubusercontent.com/u/92240037?s=96&v=4",
@@ -579,23 +531,15 @@
       "repo_desc": ""
     },
     {
-      "rank": 8,
-      "username": "chthollyphile",
-      "name": "冬霧",
-      "avatar": "https://avatars.githubusercontent.com/u/30263107?s=96&v=4",
-      "repo": "chthollyphile/folia-major",
+      "rank": 2,
+      "username": "wey-gu",
+      "name": "Wey Gu",
+      "avatar": "https://avatars.githubusercontent.com/u/1651790?s=96&v=4",
+      "repo": "wey-gu/ducter",
       "repo_desc": ""
     },
     {
-      "rank": 9,
-      "username": "mwbrooks",
-      "name": "Michael Brooks",
-      "avatar": "https://avatars.githubusercontent.com/u/21328?s=96&v=4",
-      "repo": "mwbrooks/claude-plugins-official",
-      "repo_desc": ""
-    },
-    {
-      "rank": 10,
+      "rank": 3,
       "username": "DeusData",
       "name": "Martin Vogel",
       "avatar": "https://avatars.githubusercontent.com/u/81762164?s=96&v=4",
@@ -603,31 +547,7 @@
       "repo_desc": ""
     },
     {
-      "rank": 11,
-      "username": "Git-on-my-level",
-      "name": "David Zhang",
-      "avatar": "https://avatars.githubusercontent.com/u/9387252?s=96&v=4",
-      "repo": "Git-on-my-level/zk-relay",
-      "repo_desc": ""
-    },
-    {
-      "rank": 12,
-      "username": "colbymchenry",
-      "name": "Colby Mchenry",
-      "avatar": "https://avatars.githubusercontent.com/u/18431132?s=96&v=4",
-      "repo": "colbymchenry/codegraph",
-      "repo_desc": ""
-    },
-    {
-      "rank": 13,
-      "username": "unbraind",
-      "name": "Steve Preu",
-      "avatar": "https://avatars.githubusercontent.com/u/1153461?s=96&v=4",
-      "repo": "",
-      "repo_desc": ""
-    },
-    {
-      "rank": 14,
+      "rank": 4,
       "username": "DouweM",
       "name": "Douwe Maan",
       "avatar": "https://avatars.githubusercontent.com/u/159434?s=96&v=4",
@@ -635,55 +555,31 @@
       "repo_desc": ""
     },
     {
-      "rank": 15,
-      "username": "alexechoi",
-      "name": "Alex Choi",
-      "avatar": "https://avatars.githubusercontent.com/u/64334999?s=96&v=4",
-      "repo": "alexechoi/instinct-coder",
+      "rank": 5,
+      "username": "MervinPraison",
+      "name": "Mervin Praison",
+      "avatar": "https://avatars.githubusercontent.com/u/454862?s=96&v=4",
+      "repo": "MervinPraison/PraisonAI",
       "repo_desc": ""
     },
     {
-      "rank": 16,
-      "username": "yairm210",
-      "name": "Yair Morgenstern",
-      "avatar": "https://avatars.githubusercontent.com/u/8366208?s=96&v=4",
-      "repo": "yairm210/Unciv",
+      "rank": 6,
+      "username": "t8y2",
+      "name": "t8y2",
+      "avatar": "https://avatars.githubusercontent.com/u/77960507?s=96&v=4",
+      "repo": "t8y2/dbx",
       "repo_desc": ""
     },
     {
-      "rank": 17,
-      "username": "Pratham-Mishra04",
-      "name": "Pratham Mishra",
-      "avatar": "https://avatars.githubusercontent.com/u/99235987?s=96&v=4",
-      "repo": "",
+      "rank": 7,
+      "username": "nwparker",
+      "name": "Neil",
+      "avatar": "https://avatars.githubusercontent.com/u/4138956?s=96&v=4",
+      "repo": "nwparker/orca-mirror",
       "repo_desc": ""
     },
     {
-      "rank": 18,
-      "username": "777genius",
-      "name": "Илия",
-      "avatar": "https://avatars.githubusercontent.com/u/13103045?s=96&v=4",
-      "repo": "777genius/agent-teams-ai",
-      "repo_desc": ""
-    },
-    {
-      "rank": 19,
-      "username": "sv",
-      "name": "Sergey Vidyuk",
-      "avatar": "https://avatars.githubusercontent.com/u/14086?s=96&v=4",
-      "repo": "",
-      "repo_desc": ""
-    },
-    {
-      "rank": 20,
-      "username": "tobi",
-      "name": "Tobias Lütke",
-      "avatar": "https://avatars.githubusercontent.com/u/347?s=96&v=4",
-      "repo": "tobi/qmd",
-      "repo_desc": ""
-    },
-    {
-      "rank": 21,
+      "rank": 8,
       "username": "ruvnet",
       "name": "rUv",
       "avatar": "https://avatars.githubusercontent.com/u/2934394?s=96&v=4",
@@ -691,35 +587,139 @@
       "repo_desc": ""
     },
     {
-      "rank": 22,
-      "username": "agalwood",
-      "name": "Dr_rOot",
-      "avatar": "https://avatars.githubusercontent.com/u/1032175?s=96&v=4",
-      "repo": "agalwood/Motrix",
-      "repo_desc": ""
-    },
-    {
-      "rank": 23,
-      "username": "vastsa",
-      "name": "Lan",
-      "avatar": "https://avatars.githubusercontent.com/u/48862574?s=96&v=4",
-      "repo": "vastsa/PI-Desktop",
-      "repo_desc": ""
-    },
-    {
-      "rank": 24,
-      "username": "tt-a1i",
-      "name": "tt-a1i",
-      "avatar": "https://avatars.githubusercontent.com/u/53142663?s=96&v=4",
-      "repo": "tt-a1i/archify",
-      "repo_desc": ""
-    },
-    {
-      "rank": 25,
+      "rank": 9,
       "username": "code-yeongyu",
       "name": "YeonGyu-Kim",
       "avatar": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4",
       "repo": "code-yeongyu/oh-my-openagent",
+      "repo_desc": ""
+    },
+    {
+      "rank": 10,
+      "username": "mvanhorn",
+      "name": "Matt Van Horn",
+      "avatar": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
+      "repo": "mvanhorn/last30days-skill",
+      "repo_desc": ""
+    },
+    {
+      "rank": 11,
+      "username": "davsclaus",
+      "name": "Claus Ibsen",
+      "avatar": "https://avatars.githubusercontent.com/u/477100?s=96&v=4",
+      "repo": "davsclaus/camel-kafka-connector",
+      "repo_desc": ""
+    },
+    {
+      "rank": 12,
+      "username": "devswha",
+      "name": "Hako",
+      "avatar": "https://avatars.githubusercontent.com/u/25837994?s=96&v=4",
+      "repo": "devswha/ovis",
+      "repo_desc": ""
+    },
+    {
+      "rank": 13,
+      "username": "Seluj78",
+      "name": "Jules Lasne",
+      "avatar": "https://avatars.githubusercontent.com/u/4641317?s=96&v=4",
+      "repo": "",
+      "repo_desc": ""
+    },
+    {
+      "rank": 14,
+      "username": "igorlukanin",
+      "name": "Igor Lukanin",
+      "avatar": "https://avatars.githubusercontent.com/u/3852894?s=96&v=4",
+      "repo": "igorlukanin/atrisk",
+      "repo_desc": ""
+    },
+    {
+      "rank": 15,
+      "username": "BridgeAR",
+      "name": "Ruben Bridgewater",
+      "avatar": "https://avatars.githubusercontent.com/u/8822573?s=96&v=4",
+      "repo": "BridgeAR/safe-stable-stringify",
+      "repo_desc": ""
+    },
+    {
+      "rank": 16,
+      "username": "ccch1mneyyy",
+      "name": "Chimney",
+      "avatar": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
+      "repo": "ccch1mneyyy/dsh-Go",
+      "repo_desc": ""
+    },
+    {
+      "rank": 17,
+      "username": "Gilbert09",
+      "name": "Tom Owers",
+      "avatar": "https://avatars.githubusercontent.com/u/1459269?s=96&v=4",
+      "repo": "Gilbert09/talyn",
+      "repo_desc": ""
+    },
+    {
+      "rank": 18,
+      "username": "dashhuang",
+      "name": "Dash",
+      "avatar": "https://avatars.githubusercontent.com/u/125997726?s=96&v=4",
+      "repo": "dashhuang/wok-ing-dead",
+      "repo_desc": ""
+    },
+    {
+      "rank": 19,
+      "username": "chthollyphile",
+      "name": "冬霧",
+      "avatar": "https://avatars.githubusercontent.com/u/30263107?s=96&v=4",
+      "repo": "chthollyphile/folia-major",
+      "repo_desc": ""
+    },
+    {
+      "rank": 20,
+      "username": "dannote",
+      "name": "Danila Poyarkov",
+      "avatar": "https://avatars.githubusercontent.com/u/2206583?s=96&v=4",
+      "repo": "dannote/pi-ios",
+      "repo_desc": ""
+    },
+    {
+      "rank": 21,
+      "username": "cbcoutinho",
+      "name": "Chris Coutinho",
+      "avatar": "https://avatars.githubusercontent.com/u/12901868?s=96&v=4",
+      "repo": "cbcoutinho/nextcloud-mcp-server",
+      "repo_desc": ""
+    },
+    {
+      "rank": 22,
+      "username": "shiaho777",
+      "name": "shiaho",
+      "avatar": "https://avatars.githubusercontent.com/u/222622008?s=96&v=4",
+      "repo": "shiaho777/web-to-app",
+      "repo_desc": ""
+    },
+    {
+      "rank": 23,
+      "username": "runkids",
+      "name": "Willie",
+      "avatar": "https://avatars.githubusercontent.com/u/15520254?s=96&v=4",
+      "repo": "runkids/skillshare",
+      "repo_desc": ""
+    },
+    {
+      "rank": 24,
+      "username": "mitchellh",
+      "name": "Mitchell Hashimoto",
+      "avatar": "https://avatars.githubusercontent.com/u/1299?s=96&v=4",
+      "repo": "mitchellh/vouch",
+      "repo_desc": ""
+    },
+    {
+      "rank": 25,
+      "username": "zts212653",
+      "name": "Lysander Su",
+      "avatar": "https://avatars.githubusercontent.com/u/26771442?s=96&v=4",
+      "repo": "zts212653/clowder-ai",
       "repo_desc": ""
     }
   ],
