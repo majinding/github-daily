@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01 08:00:23 (UTC+8)",
+  "generated_at": "2026-12-01 15:27:58 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 16,
   "repos": [
@@ -10,11 +10,11 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_source": "github",
       "language": "Python",
-      "stars": 30143,
+      "stars": 30596,
       "stars_today": 1516,
-      "forks": 3065,
+      "forks": 3119,
       "built_by": 4,
-      "open_issues": 19,
+      "open_issues": 24,
       "topics": [
         "ai-security",
         "anthropic",
@@ -36,10 +36,10 @@
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "license": "MIT",
       "created_at": "2026-05-05T11:22:32Z",
-      "pushed_at": "2026-11-30T04:30:51Z",
+      "pushed_at": "2026-12-01T04:35:35Z",
       "rank": 1,
       "language_color": "#3572A5",
-      "description_zh": "一款用于漏洞挖掘与外部红队测试的 Claude Code 技能包 —— 包含 85 项技能、16 条斜杠命令、24 类核心漏洞中精选的 681 个已披露报告模式，以及企业身份与基础设施攻击矩阵。"
+      "description_zh": "一款用于漏洞挖掘和外部红队测试的 Claude Code 技能包——包含 85 项技能、16 个斜杠命令、跨 24 类核心漏洞整理的 681 个已披露报告模式，以及企业身份和基础设施攻击矩阵。"
     },
     {
       "full_name": "obra/superpowers",
@@ -47,9 +47,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 330779,
+      "stars": 331077,
       "stars_today": 911,
-      "forks": 29482,
+      "forks": 29521,
       "built_by": 5,
       "open_issues": 378,
       "topics": [
@@ -68,7 +68,7 @@
       "pushed_at": "2026-11-28T05:13:56Z",
       "rank": 2,
       "language_color": "#89e051",
-      "description_zh": "一套行之有效的智能体技能框架与软件开发方法论。"
+      "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
     },
     {
       "full_name": "HKUDS/CLI-Anything",
@@ -76,11 +76,11 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_source": "github",
       "language": "Python",
-      "stars": 68807,
+      "stars": 69029,
       "stars_today": 723,
-      "forks": 6430,
+      "forks": 6456,
       "built_by": 5,
-      "open_issues": 347,
+      "open_issues": 346,
       "topics": [],
       "homepage": "https://clianything.cc/",
       "license": "Apache-2.0",
@@ -88,7 +88,7 @@
       "pushed_at": "2026-11-20T10:05:15Z",
       "rank": 3,
       "language_color": "#3572A5",
-      "description_zh": "“CLI-Anything：让所有软件具备原生智能体能力” —— CLI-Hub：https://clianything.cc/"
+      "description_zh": "“CLI-Anything：让所有软件实现 Agent-Native”——CLI-Hub：https://clianything.cc/"
     },
     {
       "full_name": "jingyaogong/minimind",
@@ -96,9 +96,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "description_source": "github",
       "language": "Python",
-      "stars": 73665,
+      "stars": 73913,
       "stars_today": 681,
-      "forks": 9745,
+      "forks": 9785,
       "built_by": 5,
       "open_issues": 74,
       "topics": [
@@ -111,7 +111,7 @@
       "pushed_at": "2026-11-26T08:55:11Z",
       "rank": 4,
       "language_color": "#3572A5",
-      "description_zh": "🧠 两小时从 0 训出你的 64M 大模型。两小时从头训练你自己的 64M LLM。"
+      "description_zh": "🧠 两小时从零训练属于你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
     },
     {
       "full_name": "cursor/plugins",
@@ -119,16 +119,16 @@
       "description": "Cursor plugin specification and official plugins",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 20620,
+      "stars": 20694,
       "stars_today": 247,
-      "forks": 2428,
+      "forks": 2444,
       "built_by": 5,
-      "open_issues": 732,
+      "open_issues": 733,
       "topics": [],
       "homepage": "",
       "license": "",
       "created_at": "2026-01-23T01:57:42Z",
-      "pushed_at": "2026-11-30T20:24:07Z",
+      "pushed_at": "2026-12-01T06:58:53Z",
       "rank": 5,
       "language_color": "#3178c6",
       "description_zh": "Cursor 插件规范及官方插件"
@@ -139,11 +139,11 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 213750,
+      "stars": 213976,
       "stars_today": 794,
-      "forks": 11370,
+      "forks": 11388,
       "built_by": 5,
-      "open_issues": 850,
+      "open_issues": 854,
       "topics": [
         "ai",
         "ai-agents",
@@ -168,10 +168,10 @@
       "homepage": "https://firecrawl.dev",
       "license": "AGPL-3.0",
       "created_at": "2024-04-15T21:02:29Z",
-      "pushed_at": "2026-11-30T23:57:33Z",
+      "pushed_at": "2026-12-01T07:24:43Z",
       "rank": 6,
       "language_color": "#3178c6",
-      "description_zh": "Firecrawl 是提升智能体智能的知识基础设施。它将你的智能体连接到互联网以及我们的其他一切资源库 Alexandria。"
+      "description_zh": "Firecrawl 是让智能体更智能的知识基础设施。它将智能体连接到 Web，以及连接到我们名为 Alexandria 的其他一切内容的库。"
     },
     {
       "full_name": "nginx/nginx",
@@ -179,9 +179,9 @@
       "description": "The official NGINX Open Source repository.",
       "description_source": "github",
       "language": "C",
-      "stars": 34013,
+      "stars": 34054,
       "stars_today": 143,
-      "forks": 8645,
+      "forks": 8661,
       "built_by": 5,
       "open_issues": 504,
       "topics": [
@@ -207,7 +207,7 @@
       "pushed_at": "2026-11-27T15:22:15Z",
       "rank": 7,
       "language_color": "#555555",
-      "description_zh": "NGINX 开源官方仓库。"
+      "description_zh": "官方 NGINX 开源仓库。"
     },
     {
       "full_name": "openvinotoolkit/openvino",
@@ -215,9 +215,9 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "description_source": "github",
       "language": "C++",
-      "stars": 13304,
+      "stars": 13364,
       "stars_today": 143,
-      "forks": 3972,
+      "forks": 3993,
       "built_by": 4,
       "open_issues": 1275,
       "topics": [
@@ -244,10 +244,10 @@
       "homepage": "https://docs.openvino.ai",
       "license": "Apache-2.0",
       "created_at": "2018-10-15T10:54:40Z",
-      "pushed_at": "2026-11-30T23:32:15Z",
+      "pushed_at": "2026-12-01T06:22:53Z",
       "rank": 8,
       "language_color": "#f34b7d",
-      "description_zh": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包"
+      "description_zh": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包"
     },
     {
       "full_name": "cathrynlavery/diagram-design",
@@ -255,11 +255,11 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "description_source": "github",
       "language": "HTML",
-      "stars": 76195,
+      "stars": 76508,
       "stars_today": 683,
-      "forks": 5270,
+      "forks": 5314,
       "built_by": 4,
-      "open_issues": 44,
+      "open_issues": 42,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -273,10 +273,10 @@
       "homepage": "https://diagramdesign.dev",
       "license": "MIT",
       "created_at": "2026-04-16T18:01:16Z",
-      "pushed_at": "2026-11-30T23:58:53Z",
+      "pushed_at": "2026-12-01T00:50:41Z",
       "rank": 9,
       "language_color": "#e34c26",
-      "description_zh": "适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑级图表设计。52 种图表类型。自包含的 HTML + SVG。无阴影。拒绝 Mermaid 式粗制滥造。"
+      "description_zh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑级图表设计。涵盖 52 种图表类型。自包含的 HTML + SVG。无阴影。没有 Mermaid 式的堆砌。"
     },
     {
       "full_name": "mvanhorn/last30days-skill",
@@ -284,11 +284,11 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "description_source": "github",
       "language": "Python",
-      "stars": 78209,
+      "stars": 78446,
       "stars_today": 763,
-      "forks": 7034,
+      "forks": 7075,
       "built_by": 4,
-      "open_issues": 63,
+      "open_issues": 64,
       "topics": [
         "agent-skills",
         "artificial-intelligence",
@@ -314,10 +314,10 @@
       "homepage": "",
       "license": "MIT",
       "created_at": "2026-01-23T20:37:37Z",
-      "pushed_at": "2026-11-30T17:26:11Z",
+      "pushed_at": "2026-12-01T06:40:45Z",
       "rank": 10,
       "language_color": "#3572A5",
-      "description_zh": "一款 AI 智能体技能，可跨 Reddit、X、YouTube、HN、Polymarket 及全网调研任意主题，并生成有据可依的摘要"
+      "description_zh": "一种 AI 智能体技能，可跨 Reddit、X、YouTube、HN、Polymarket 和 Web 研究任何主题——然后生成有据可依的摘要"
     },
     {
       "full_name": "google-labs-code/stitch-skills",
@@ -325,19 +325,19 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 14848,
+      "stars": 14993,
       "stars_today": 571,
-      "forks": 1776,
+      "forks": 1792,
       "built_by": 5,
       "open_issues": 27,
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "license": "Apache-2.0",
       "created_at": "2026-01-16T17:17:17Z",
-      "pushed_at": "2026-11-30T23:41:09Z",
+      "pushed_at": "2026-12-01T01:46:15Z",
       "rank": 11,
       "language_color": "#3178c6",
-      "description_zh": "一套专为 Stitch MCP 服务器设计的 Agent Skills 库。每个技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
+      "description_zh": "专为 Stitch MCP 服务器设计的 Agent Skills 技能库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。"
     },
     {
       "full_name": "mjmirza/app-store-compliance",
@@ -345,11 +345,11 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 9771,
+      "stars": 9905,
       "stars_today": 538,
-      "forks": 810,
+      "forks": 833,
       "built_by": 4,
-      "open_issues": 30,
+      "open_issues": 32,
       "topics": [
         "accessibility",
         "ai-agents",
@@ -375,10 +375,10 @@
       "homepage": "https://mjmirza.github.io/app-store-compliance/",
       "license": "",
       "created_at": "2026-06-06T11:29:45Z",
-      "pushed_at": "2026-11-30T22:11:44Z",
+      "pushed_at": "2026-12-01T07:24:59Z",
       "rank": 12,
       "language_color": "#89e051",
-      "description_zh": "规避 App Store 和 Google Play 常见的应用被拒问题。提供开放的手册和提交前检查工具，包含 128 个记录在案的拒审模式及修复方案、隐私清单与数据安全检查、117 项截止日跟踪（涵盖欧盟 AI 法案、DSA、COPPA、年龄法），以及供 AI 编码智能体使用的技能。"
+      "description_zh": "避免 App Store 和 Google Play 常见的应用被拒问题。提供开放的操作指南和提交前防护工具，内置 128 种已记录的拒审模式及修复方案、隐私清单与数据安全检查、117 项截止期限追踪（涵盖欧盟 AI 法案、DSA、COPPA、年龄法规），以及供 AI 编码代理使用的技能。"
     },
     {
       "full_name": "Tracer-Cloud/opensre",
@@ -386,9 +386,9 @@
       "description": "The open-source agent for CI/CD reliability.",
       "description_source": "github",
       "language": "Python",
-      "stars": 17013,
+      "stars": 17116,
       "stars_today": 320,
-      "forks": 2320,
+      "forks": 2342,
       "built_by": 5,
       "open_issues": 34,
       "topics": [
@@ -411,10 +411,10 @@
       "homepage": "https://opensre.com",
       "license": "Apache-2.0",
       "created_at": "2026-01-13T00:04:47Z",
-      "pushed_at": "2026-11-30T23:19:34Z",
+      "pushed_at": "2026-12-01T01:14:31Z",
       "rank": 13,
       "language_color": "#3572A5",
-      "description_zh": "专注于 CI/CD 可靠性的开源智能体。"
+      "description_zh": "用于 CI/CD 可靠性的开源智能体。"
     },
     {
       "full_name": "toeverything/AFFiNE",
@@ -422,11 +422,11 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 80834,
+      "stars": 80986,
       "stars_today": 535,
-      "forks": 6042,
+      "forks": 6074,
       "built_by": 4,
-      "open_issues": 673,
+      "open_issues": 676,
       "topics": [
         "app",
         "crdt",
@@ -450,10 +450,10 @@
       "homepage": "https://affine.pro",
       "license": "",
       "created_at": "2022-07-31T18:45:21Z",
-      "pushed_at": "2026-11-30T23:44:29Z",
+      "pushed_at": "2026-12-01T07:23:13Z",
       "rank": 14,
       "language_color": "#3178c6",
-      "description_zh": "不仅仅是 Notion 和 Miro。AFFiNE（发音为 [ə‘fain]）是一款下一代知识库，将规划、整理与创作融为一体。隐私优先、开源、可定制且开箱即用。"
+      "description_zh": "不止于 Notion 和 Miro。AFFiNE（发音为 [ə'fain]）是一个下一代知识库，将规划、整理与创作融为一体。注重隐私、开源、可定制且开箱即用。"
     },
     {
       "full_name": "XiaoYouChR/Ghost-Downloader-3",
@@ -461,11 +461,11 @@
       "description": "The only downloader you need. 下载器的集大成者。",
       "description_source": "github",
       "language": "Python",
-      "stars": 21954,
+      "stars": 22242,
       "stars_today": 823,
-      "forks": 1522,
+      "forks": 1550,
       "built_by": 4,
-      "open_issues": 120,
+      "open_issues": 122,
       "topics": [
         "async",
         "asyncio",
@@ -490,10 +490,10 @@
       "homepage": "https://gd.xychr.com/",
       "license": "GPL-3.0",
       "created_at": "2023-08-16T04:23:44Z",
-      "pushed_at": "2026-11-30T12:15:58Z",
+      "pushed_at": "2026-12-01T07:10:04Z",
       "rank": 15,
       "language_color": "#3572A5",
-      "description_zh": "你唯一需要的下载器。下载工具的集大成者。"
+      "description_zh": "你唯一需要的下载器。下载器的集大成者。"
     },
     {
       "full_name": "zhouxiaoka/autoclip",
@@ -501,11 +501,11 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "description_source": "github",
       "language": "Python",
-      "stars": 19413,
+      "stars": 19720,
       "stars_today": 741,
-      "forks": 2774,
+      "forks": 2815,
       "built_by": 5,
-      "open_issues": 20,
+      "open_issues": 27,
       "topics": [
         "ai-agent",
         "ai-video-editor",
@@ -531,10 +531,10 @@
       "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
       "license": "MIT",
       "created_at": "2025-07-08T04:51:15Z",
-      "pushed_at": "2026-11-30T23:52:51Z",
+      "pushed_at": "2026-12-01T04:34:06Z",
       "rank": 16,
       "language_color": "#3572A5",
-      "description_zh": "AutoClip｜开源的 OpusClip 替代品——本地优先的 AI 剪辑工具及 MCP 服务器，零订阅费用。一个链接，一键出片。开源 AI 视频剪辑桌面工具，自动将播客、访谈、课程等长视频剪辑为短视频，并生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+      "description_zh": "AutoClip｜开源的 OpusClip 替代方案——本地优先的 AI 剪辑工具与 MCP 服务器，零订阅费用。一个链接，一键出片。开源 AI 视频剪辑桌面工具，自动将播客、访谈、课程等长视频剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
     }
   ],
   "developers": [
