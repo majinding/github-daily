@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02 08:00:25 (UTC+8)",
+  "generated_at": "2026-12-02 22:16:30 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 16,
   "repos": [
@@ -10,11 +10,11 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_source": "github",
       "language": "Python",
-      "stars": 31708,
-      "stars_today": 1587,
-      "forks": 3216,
+      "stars": 32616,
+      "stars_today": 1593,
+      "forks": 3272,
       "built_by": 4,
-      "open_issues": 40,
+      "open_issues": 25,
       "topics": [
         "ai-security",
         "anthropic",
@@ -36,10 +36,10 @@
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
       "license": "MIT",
       "created_at": "2026-05-05T11:22:32Z",
-      "pushed_at": "2026-12-01T04:35:35Z",
+      "pushed_at": "2026-12-02T07:01:33Z",
       "rank": 1,
       "language_color": "#3572A5",
-      "description_zh": "用于漏洞挖掘与外部红队测试的 Claude Code 技能包——涵盖 85 项技能、16 个斜杠命令、24 类核心漏洞中精选的 681 个已披露报告模式，以及企业身份与基础设施攻击矩阵。"
+      "description_zh": "一个用于漏洞挖掘和外部红队测试的 Claude Code 技能包，包含 85 项技能、16 条斜杠命令以及 681 个已披露报告模式，涵盖 24 个核心漏洞类别，并附带企业身份与基础设施攻击矩阵。"
     },
     {
       "full_name": "obra/superpowers",
@@ -47,11 +47,11 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 330560,
-      "stars_today": 1022,
-      "forks": 29600,
+      "stars": 331093,
+      "stars_today": 975,
+      "forks": 29632,
       "built_by": 5,
-      "open_issues": 380,
+      "open_issues": 382,
       "topics": [
         "ai",
         "brainstorming",
@@ -68,7 +68,7 @@
       "pushed_at": "2026-11-28T05:13:56Z",
       "rank": 2,
       "language_color": "#89e051",
-      "description_zh": "一套行之有效的智能体技能框架与软件开发方法论。"
+      "description_zh": "一套行之有效的代理技能框架与软件开发方法论。"
     },
     {
       "full_name": "HKUDS/CLI-Anything",
@@ -76,11 +76,11 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_source": "github",
       "language": "Python",
-      "stars": 69413,
-      "stars_today": 618,
-      "forks": 6525,
+      "stars": 69754,
+      "stars_today": 578,
+      "forks": 6546,
       "built_by": 5,
-      "open_issues": 368,
+      "open_issues": 369,
       "topics": [],
       "homepage": "https://clianything.cc/",
       "license": "Apache-2.0",
@@ -88,7 +88,7 @@
       "pushed_at": "2026-11-20T10:05:15Z",
       "rank": 3,
       "language_color": "#3572A5",
-      "description_zh": "CLI-Anything：让所有软件原生支持智能体\" -- CLI-Hub: https://clianything.cc/"
+      "description_zh": "“CLI-Anything：让所有软件原生支持代理”——CLI-Hub: https://clianything.cc/"
     },
     {
       "full_name": "jingyaogong/minimind",
@@ -96,11 +96,11 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "description_source": "github",
       "language": "Python",
-      "stars": 74275,
-      "stars_today": 699,
-      "forks": 9855,
+      "stars": 74670,
+      "stars_today": 557,
+      "forks": 9903,
       "built_by": 5,
-      "open_issues": 80,
+      "open_issues": 81,
       "topics": [
         "artificial-intelligence",
         "large-language-model"
@@ -111,7 +111,7 @@
       "pushed_at": "2026-11-26T08:55:11Z",
       "rank": 4,
       "language_color": "#3572A5",
-      "description_zh": "🧠 两小时从零开始训练你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+      "description_zh": "🧠 两小时从零开始训练你的 64M 大模型。"
     },
     {
       "full_name": "cursor/plugins",
@@ -119,11 +119,11 @@
       "description": "Cursor plugin specification and official plugins",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 20845,
-      "stars_today": 228,
-      "forks": 2478,
+      "stars": 20980,
+      "stars_today": 232,
+      "forks": 2496,
       "built_by": 5,
-      "open_issues": 737,
+      "open_issues": 739,
       "topics": [],
       "homepage": "",
       "license": "",
@@ -139,11 +139,11 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 214509,
-      "stars_today": 814,
-      "forks": 11431,
+      "stars": 215005,
+      "stars_today": 842,
+      "forks": 11460,
       "built_by": 5,
-      "open_issues": 854,
+      "open_issues": 864,
       "topics": [
         "ai",
         "ai-agents",
@@ -168,10 +168,10 @@
       "homepage": "https://firecrawl.dev",
       "license": "AGPL-3.0",
       "created_at": "2024-04-15T21:02:29Z",
-      "pushed_at": "2026-12-01T22:32:13Z",
+      "pushed_at": "2026-12-02T09:31:34Z",
       "rank": 6,
       "language_color": "#3178c6",
-      "description_zh": "Firecrawl 是让智能体更聪明的知识基础设施。它将你的智能体连接到 Web，以及我们涵盖其他一切内容的 Alexandria 库。"
+      "description_zh": "Firecrawl 是用于增强智能体能力的知识基础设施。它将你的智能体连接到网络，并连接到 Alexandria——我们涵盖其他所有内容的资料库。"
     },
     {
       "full_name": "nginx/nginx",
@@ -179,11 +179,11 @@
       "description": "The official NGINX Open Source repository.",
       "description_source": "github",
       "language": "C",
-      "stars": 34142,
-      "stars_today": 145,
-      "forks": 8692,
+      "stars": 34224,
+      "stars_today": 130,
+      "forks": 8690,
       "built_by": 5,
-      "open_issues": 511,
+      "open_issues": 512,
       "topics": [
         "content-cache",
         "http",
@@ -207,7 +207,7 @@
       "pushed_at": "2026-11-27T15:22:15Z",
       "rank": 7,
       "language_color": "#555555",
-      "description_zh": "NGINX 开源项目的官方仓库。"
+      "description_zh": "NGINX 开源官方仓库。"
     },
     {
       "full_name": "openvinotoolkit/openvino",
@@ -215,11 +215,11 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "description_source": "github",
       "language": "C++",
-      "stars": 13469,
-      "stars_today": 164,
-      "forks": 4025,
+      "stars": 13556,
+      "stars_today": 157,
+      "forks": 4035,
       "built_by": 4,
-      "open_issues": 1277,
+      "open_issues": 1288,
       "topics": [
         "ai",
         "computer-vision",
@@ -244,10 +244,10 @@
       "homepage": "https://docs.openvino.ai",
       "license": "Apache-2.0",
       "created_at": "2018-10-15T10:54:40Z",
-      "pushed_at": "2026-12-01T23:11:14Z",
+      "pushed_at": "2026-12-02T14:10:43Z",
       "rank": 8,
       "language_color": "#f34b7d",
-      "description_zh": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包。"
+      "description_zh": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包。"
     },
     {
       "full_name": "cathrynlavery/diagram-design",
@@ -255,11 +255,11 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "description_source": "github",
       "language": "HTML",
-      "stars": 77149,
-      "stars_today": 897,
-      "forks": 5383,
+      "stars": 77608,
+      "stars_today": 807,
+      "forks": 5411,
       "built_by": 4,
-      "open_issues": 31,
+      "open_issues": 33,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -276,7 +276,7 @@
       "pushed_at": "2026-12-01T23:45:54Z",
       "rank": 9,
       "language_color": "#e34c26",
-      "description_zh": "专为 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 设计的编辑风格图表设计。支持 54 种图表类型。自包含 HTML + SVG。无阴影。拒绝 Mermaid 低质生成。"
+      "description_zh": "为 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 提供的编辑级图表设计。支持 54 种图表类型。自包含 HTML + SVG。无阴影。无 Mermaid 式杂乱代码。"
     },
     {
       "full_name": "mvanhorn/last30days-skill",
@@ -284,11 +284,11 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "description_source": "github",
       "language": "Python",
-      "stars": 78919,
-      "stars_today": 757,
-      "forks": 7146,
+      "stars": 79340,
+      "stars_today": 691,
+      "forks": 7196,
       "built_by": 4,
-      "open_issues": 86,
+      "open_issues": 54,
       "topics": [
         "agent-skills",
         "artificial-intelligence",
@@ -314,10 +314,10 @@
       "homepage": "",
       "license": "MIT",
       "created_at": "2026-01-23T20:37:37Z",
-      "pushed_at": "2026-12-01T16:57:17Z",
+      "pushed_at": "2026-12-02T08:26:48Z",
       "rank": 10,
       "language_color": "#3572A5",
-      "description_zh": "AI 智能体技能，可在 Reddit、X、YouTube、HN、Polymarket 及 Web 上研究任意主题——然后生成一份基于事实的综合摘要。"
+      "description_zh": "一个 AI 代理技能，可在 Reddit、X、YouTube、HN、Polymarket 和网络上研究任何主题——然后综合生成有根据的摘要。"
     },
     {
       "full_name": "google-labs-code/stitch-skills",
@@ -325,11 +325,11 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 15267,
-      "stars_today": 465,
-      "forks": 1843,
+      "stars": 15516,
+      "stars_today": 399,
+      "forks": 1855,
       "built_by": 5,
-      "open_issues": 21,
+      "open_issues": 19,
       "topics": [],
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
       "license": "Apache-2.0",
@@ -337,7 +337,7 @@
       "pushed_at": "2026-12-01T18:35:50Z",
       "rank": 11,
       "language_color": "#3178c6",
-      "description_zh": "专为配合 Stitch MCP 服务器使用的 Agent Skills 库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
+      "description_zh": "专为 Stitch MCP 服务器设计的 Agent Skills 库。每个技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
     },
     {
       "full_name": "mjmirza/app-store-compliance",
@@ -345,9 +345,9 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 10184,
-      "stars_today": 571,
-      "forks": 862,
+      "stars": 10442,
+      "stars_today": 395,
+      "forks": 874,
       "built_by": 4,
       "open_issues": 33,
       "topics": [
@@ -378,7 +378,7 @@
       "pushed_at": "2026-12-01T23:18:27Z",
       "rank": 12,
       "language_color": "#89e051",
-      "description_zh": "规避 App Store 和 Google Play 的常见拒审问题。提供公开的操作手册及提交前检查工具，包含 128 个已记录的拒审模式及修复方案、隐私清单与数据安全核查、117 个被跟踪的截止日期（涵盖欧盟 AI 法案、数字服务法 DSA、儿童在线隐私保护法 COPPA、年龄法规），以及供 AI 编码智能体使用的技能模块。"
+      "description_zh": "避免应用商店和 Google Play 的常见拒绝。提供公开的操作手册和提交前防护，包含 128 个有文档记录的拒绝模式及修复方案、隐私清单和数据安全检查、117 个跟踪截止日期（EU AI Act、DSA、COPPA、年龄法律），以及一项面向 AI 编码智能体的技能。"
     },
     {
       "full_name": "Tracer-Cloud/opensre",
@@ -386,11 +386,11 @@
       "description": "The open-source agent for CI/CD reliability.",
       "description_source": "github",
       "language": "Python",
-      "stars": 17318,
-      "stars_today": 314,
-      "forks": 2380,
+      "stars": 17494,
+      "stars_today": 303,
+      "forks": 2390,
       "built_by": 5,
-      "open_issues": 36,
+      "open_issues": 38,
       "topics": [
         "alerting",
         "ci-cd",
@@ -411,10 +411,10 @@
       "homepage": "https://opensre.com",
       "license": "Apache-2.0",
       "created_at": "2026-01-13T00:04:47Z",
-      "pushed_at": "2026-12-01T01:14:31Z",
+      "pushed_at": "2026-12-02T11:05:13Z",
       "rank": 13,
       "language_color": "#3572A5",
-      "description_zh": "专注于 CI/CD 可靠性的开源智能体。"
+      "description_zh": "致力于 CI/CD 可靠性的开源智能体。"
     },
     {
       "full_name": "toeverything/AFFiNE",
@@ -422,11 +422,11 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 81291,
-      "stars_today": 485,
-      "forks": 6108,
+      "stars": 81564,
+      "stars_today": 466,
+      "forks": 6120,
       "built_by": 4,
-      "open_issues": 666,
+      "open_issues": 671,
       "topics": [
         "app",
         "crdt",
@@ -450,10 +450,10 @@
       "homepage": "https://affine.pro",
       "license": "",
       "created_at": "2022-07-31T18:45:21Z",
-      "pushed_at": "2026-12-02T00:00:07Z",
+      "pushed_at": "2026-12-02T14:14:23Z",
       "rank": 14,
       "language_color": "#3178c6",
-      "description_zh": "不仅仅有 Notion 和 Miro。AFFiNE（发音为 [ə‘fain]）是一款下一代知识库，将规划、整理与创建功能融为一体。秉持隐私优先原则，开源、可定制且开箱即用。"
+      "description_zh": "不仅仅是 Notion 和 Miro。AFFiNE（发音为 [ə‘fain]）是一个下一代知识库，将规划、整理和创建融为一体。隐私优先、开源、可定制且开箱即用。"
     },
     {
       "full_name": "XiaoYouChR/Ghost-Downloader-3",
@@ -461,11 +461,11 @@
       "description": "The only downloader you need. 下载器的集大成者。",
       "description_source": "github",
       "language": "Python",
-      "stars": 22691,
-      "stars_today": 821,
-      "forks": 1600,
+      "stars": 23241,
+      "stars_today": 771,
+      "forks": 1630,
       "built_by": 4,
-      "open_issues": 121,
+      "open_issues": 123,
       "topics": [
         "async",
         "asyncio",
@@ -490,10 +490,10 @@
       "homepage": "https://gd.xychr.com/",
       "license": "GPL-3.0",
       "created_at": "2023-08-16T04:23:44Z",
-      "pushed_at": "2026-12-01T08:05:04Z",
+      "pushed_at": "2026-12-02T12:15:13Z",
       "rank": 15,
       "language_color": "#3572A5",
-      "description_zh": "您唯一需要的下载器。下载器的集大成者。"
+      "description_zh": "你唯一需要的下载器。下载器的集大成者。"
     },
     {
       "full_name": "zhouxiaoka/autoclip",
@@ -501,11 +501,11 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "description_source": "github",
       "language": "Python",
-      "stars": 20179,
-      "stars_today": 799,
-      "forks": 2881,
+      "stars": 20738,
+      "stars_today": 793,
+      "forks": 2915,
       "built_by": 5,
-      "open_issues": 21,
+      "open_issues": 28,
       "topics": [
         "ai-agent",
         "ai-video-editor",
@@ -531,35 +531,35 @@
       "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
       "license": "MIT",
       "created_at": "2025-07-08T04:51:15Z",
-      "pushed_at": "2026-12-01T13:41:23Z",
+      "pushed_at": "2026-12-02T13:27:20Z",
       "rank": 16,
       "language_color": "#3572A5",
-      "description_zh": "AutoClip｜开源的 OpusClip 替代品——本地优先的 AI 剪辑工具及 MCP 服务器，零订阅费用。一个链接，一键出片。这款开源 AI 视频剪辑桌面工具可将播客、访谈、课程等长视频自动剪辑为短视频，生成字幕、封面及发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+      "description_zh": "AutoClip｜开源的 OpusClip 替代方案 —— 本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
     }
   ],
   "developers": [
     {
       "rank": 1,
-      "username": "code-yeongyu",
-      "name": "YeonGyu-Kim",
-      "avatar": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4",
-      "repo": "code-yeongyu/oh-my-openagent",
+      "username": "pbakaus",
+      "name": "Paul Bakaus",
+      "avatar": "https://avatars.githubusercontent.com/u/43004?s=96&v=4",
+      "repo": "pbakaus/impeccable",
       "repo_desc": ""
     },
     {
       "rank": 2,
-      "username": "SaladDay",
-      "name": "SaladDay",
-      "avatar": "https://avatars.githubusercontent.com/u/92240037?s=96&v=4",
-      "repo": "SaladDay/cc-switch-cli",
-      "repo_desc": ""
-    },
-    {
-      "rank": 3,
       "username": "tiensonqin",
       "name": "Tienson Qin",
       "avatar": "https://avatars.githubusercontent.com/u/479169?s=96&v=4",
       "repo": "",
+      "repo_desc": ""
+    },
+    {
+      "rank": 3,
+      "username": "SaladDay",
+      "name": "SaladDay",
+      "avatar": "https://avatars.githubusercontent.com/u/92240037?s=96&v=4",
+      "repo": "SaladDay/cc-switch-cli",
       "repo_desc": ""
     },
     {
@@ -572,86 +572,22 @@
     },
     {
       "rank": 5,
-      "username": "mattzcarey",
-      "name": "Matt",
-      "avatar": "https://avatars.githubusercontent.com/u/77928207?s=96&v=4",
-      "repo": "mattzcarey/everystate",
+      "username": "backnotprop",
+      "name": "Michael Ramos",
+      "avatar": "https://avatars.githubusercontent.com/u/7244317?s=96&v=4",
+      "repo": "backnotprop/plannotator",
       "repo_desc": ""
     },
     {
       "rank": 6,
-      "username": "ruvnet",
-      "name": "rUv",
-      "avatar": "https://avatars.githubusercontent.com/u/2934394?s=96&v=4",
-      "repo": "ruvnet/RuView",
+      "username": "code-yeongyu",
+      "name": "YeonGyu-Kim",
+      "avatar": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4",
+      "repo": "code-yeongyu/oh-my-openagent",
       "repo_desc": ""
     },
     {
       "rank": 7,
-      "username": "gtsteffaniak",
-      "name": "Graham Steffaniak",
-      "avatar": "https://avatars.githubusercontent.com/u/42989099?s=96&v=4",
-      "repo": "gtsteffaniak/filebrowser",
-      "repo_desc": ""
-    },
-    {
-      "rank": 8,
-      "username": "simonklee",
-      "name": "Simon Klee",
-      "avatar": "https://avatars.githubusercontent.com/u/52795?s=96&v=4",
-      "repo": "simonklee/opencode-native-preview",
-      "repo_desc": ""
-    },
-    {
-      "rank": 9,
-      "username": "dogancanbakir",
-      "name": "Dogan Can Bakir",
-      "avatar": "https://avatars.githubusercontent.com/u/65292895?s=96&v=4",
-      "repo": "",
-      "repo_desc": ""
-    },
-    {
-      "rank": 10,
-      "username": "vshulcz",
-      "name": "Vlad Shulcz",
-      "avatar": "https://avatars.githubusercontent.com/u/99616188?s=96&v=4",
-      "repo": "vshulcz/deja-vu",
-      "repo_desc": ""
-    },
-    {
-      "rank": 11,
-      "username": "mwbrooks",
-      "name": "Michael Brooks",
-      "avatar": "https://avatars.githubusercontent.com/u/21328?s=96&v=4",
-      "repo": "mwbrooks/michaelbrooks.ca",
-      "repo_desc": ""
-    },
-    {
-      "rank": 12,
-      "username": "devswha",
-      "name": "Hako",
-      "avatar": "https://avatars.githubusercontent.com/u/25837994?s=96&v=4",
-      "repo": "devswha/ovis",
-      "repo_desc": ""
-    },
-    {
-      "rank": 13,
-      "username": "odykyi",
-      "name": "odykyi",
-      "avatar": "https://avatars.githubusercontent.com/u/24225497?s=96&v=4",
-      "repo": "",
-      "repo_desc": ""
-    },
-    {
-      "rank": 14,
-      "username": "maziyarpanahi",
-      "name": "Maziyar Panahi",
-      "avatar": "https://avatars.githubusercontent.com/u/5762953?s=96&v=4",
-      "repo": "maziyarpanahi/openmed",
-      "repo_desc": ""
-    },
-    {
-      "rank": 15,
       "username": "lalalune",
       "name": "Shaw",
       "avatar": "https://avatars.githubusercontent.com/u/18633264?s=96&v=4",
@@ -659,71 +595,31 @@
       "repo_desc": ""
     },
     {
-      "rank": 16,
-      "username": "emilk",
-      "name": "Emil Ernerfeldt",
-      "avatar": "https://avatars.githubusercontent.com/u/1148717?s=96&v=4",
-      "repo": "emilk/egui",
+      "rank": 8,
+      "username": "kunchenguid",
+      "name": "Kun Chen",
+      "avatar": "https://avatars.githubusercontent.com/u/3233006?s=96&v=4",
+      "repo": "kunchenguid/firstmate",
       "repo_desc": ""
     },
     {
-      "rank": 17,
-      "username": "agalwood",
-      "name": "Dr_rOot",
-      "avatar": "https://avatars.githubusercontent.com/u/1032175?s=96&v=4",
-      "repo": "agalwood/Motrix",
+      "rank": 9,
+      "username": "ccch1mneyyy",
+      "name": "Chimney",
+      "avatar": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
+      "repo": "ccch1mneyyy/dsh-Go",
       "repo_desc": ""
     },
     {
-      "rank": 18,
-      "username": "joaomdmoura",
-      "name": "João Moura",
-      "avatar": "https://avatars.githubusercontent.com/u/667063?s=96&v=4",
+      "rank": 10,
+      "username": "dogancanbakir",
+      "name": "Dogan Can Bakir",
+      "avatar": "https://avatars.githubusercontent.com/u/65292895?s=96&v=4",
       "repo": "",
       "repo_desc": ""
     },
     {
-      "rank": 19,
-      "username": "LoopGlitch26",
-      "name": "LoopGlitch26",
-      "avatar": "https://avatars.githubusercontent.com/u/53336715?s=96&v=4",
-      "repo": "",
-      "repo_desc": ""
-    },
-    {
-      "rank": 20,
-      "username": "rasbt",
-      "name": "Sebastian Raschka",
-      "avatar": "https://avatars.githubusercontent.com/u/5618407?s=96&v=4",
-      "repo": "rasbt/LLMs-from-scratch",
-      "repo_desc": ""
-    },
-    {
-      "rank": 21,
-      "username": "zpoint",
-      "name": "zpoint",
-      "avatar": "https://avatars.githubusercontent.com/u/18083296?s=96&v=4",
-      "repo": "zpoint/vibe-seller",
-      "repo_desc": ""
-    },
-    {
-      "rank": 22,
-      "username": "chenyme",
-      "name": "Chenyme",
-      "avatar": "https://avatars.githubusercontent.com/u/118253778?s=96&v=4",
-      "repo": "chenyme/grok2api",
-      "repo_desc": ""
-    },
-    {
-      "rank": 23,
-      "username": "zts212653",
-      "name": "Lysander Su",
-      "avatar": "https://avatars.githubusercontent.com/u/26771442?s=96&v=4",
-      "repo": "zts212653/clowder-ai",
-      "repo_desc": ""
-    },
-    {
-      "rank": 24,
+      "rank": 11,
       "username": "eric8810",
       "name": "scotares",
       "avatar": "https://avatars.githubusercontent.com/u/756579?s=96&v=4",
@@ -731,11 +627,115 @@
       "repo_desc": ""
     },
     {
+      "rank": 12,
+      "username": "LoopGlitch26",
+      "name": "LoopGlitch26",
+      "avatar": "https://avatars.githubusercontent.com/u/53336715?s=96&v=4",
+      "repo": "",
+      "repo_desc": ""
+    },
+    {
+      "rank": 13,
+      "username": "emilk",
+      "name": "Emil Ernerfeldt",
+      "avatar": "https://avatars.githubusercontent.com/u/1148717?s=96&v=4",
+      "repo": "emilk/egui",
+      "repo_desc": ""
+    },
+    {
+      "rank": 14,
+      "username": "MakazhanAlpamys",
+      "name": "Alpamys Makazhan",
+      "avatar": "https://avatars.githubusercontent.com/u/188336071?s=96&v=4",
+      "repo": "MakazhanAlpamys/Soup",
+      "repo_desc": ""
+    },
+    {
+      "rank": 15,
+      "username": "zhayujie",
+      "name": "zhayujie",
+      "avatar": "https://avatars.githubusercontent.com/u/26161723?s=96&v=4",
+      "repo": "zhayujie/CowAgent",
+      "repo_desc": ""
+    },
+    {
+      "rank": 16,
+      "username": "ruvnet",
+      "name": "rUv",
+      "avatar": "https://avatars.githubusercontent.com/u/2934394?s=96&v=4",
+      "repo": "ruvnet/RuView",
+      "repo_desc": ""
+    },
+    {
+      "rank": 17,
+      "username": "slavakurilyak",
+      "name": "Slava Kurilyak",
+      "avatar": "https://avatars.githubusercontent.com/u/6625584?s=96&v=4",
+      "repo": "slavakurilyak/awesome-ai-agents",
+      "repo_desc": ""
+    },
+    {
+      "rank": 18,
+      "username": "Gaurav-Gosain",
+      "name": "Gaurav Gosain",
+      "avatar": "https://avatars.githubusercontent.com/u/55647468?s=96&v=4",
+      "repo": "Gaurav-Gosain/marmot",
+      "repo_desc": ""
+    },
+    {
+      "rank": 19,
+      "username": "mxsm",
+      "name": "mxsm",
+      "avatar": "https://avatars.githubusercontent.com/u/15797831?s=96&v=4",
+      "repo": "mxsm/rocketmq-rust",
+      "repo_desc": ""
+    },
+    {
+      "rank": 20,
+      "username": "mattzcarey",
+      "name": "Matt",
+      "avatar": "https://avatars.githubusercontent.com/u/77928207?s=96&v=4",
+      "repo": "mattzcarey/everystate",
+      "repo_desc": ""
+    },
+    {
+      "rank": 21,
+      "username": "benhalpern",
+      "name": "Ben Halpern",
+      "avatar": "https://avatars.githubusercontent.com/u/3102842?s=96&v=4",
+      "repo": "",
+      "repo_desc": ""
+    },
+    {
+      "rank": 22,
+      "username": "yzhangcs",
+      "name": "Yu Zhang",
+      "avatar": "https://avatars.githubusercontent.com/u/18402347?s=96&v=4",
+      "repo": "yzhangcs/parser",
+      "repo_desc": ""
+    },
+    {
+      "rank": 23,
+      "username": "zpoint",
+      "name": "zpoint",
+      "avatar": "https://avatars.githubusercontent.com/u/18083296?s=96&v=4",
+      "repo": "zpoint/vibe-seller",
+      "repo_desc": ""
+    },
+    {
+      "rank": 24,
+      "username": "chenyme",
+      "name": "Chenyme",
+      "avatar": "https://avatars.githubusercontent.com/u/118253778?s=96&v=4",
+      "repo": "chenyme/grok2api",
+      "repo_desc": ""
+    },
+    {
       "rank": 25,
-      "username": "irvinebroque",
-      "name": "Brendan Irvine-Broque",
-      "avatar": "https://avatars.githubusercontent.com/u/1221592?s=96&v=4",
-      "repo": "irvinebroque/poppy-demo",
+      "username": "sd2k",
+      "name": "Ben Sully",
+      "avatar": "https://avatars.githubusercontent.com/u/5464991?s=96&v=4",
+      "repo": "sd2k/zed-mcp-grafana",
       "repo_desc": ""
     }
   ],
