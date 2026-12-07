@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07 07:01:48 (UTC+8)",
+  "generated_at": "2026-12-07 08:00:25 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
-  "repo_count": 13,
+  "repo_count": 12,
   "repos": [
     {
       "full_name": "Niko1221/Strata",
@@ -10,11 +10,11 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "description_source": "github",
       "language": "C++",
-      "stars": 53701,
-      "stars_today": 1171,
-      "forks": 6197,
+      "stars": 53771,
+      "stars_today": 1170,
+      "forks": 6203,
       "built_by": 5,
-      "open_issues": 2389,
+      "open_issues": 2399,
       "topics": [],
       "homepage": "",
       "license": "MIT",
@@ -22,7 +22,7 @@
       "pushed_at": "2026-12-05T21:13:44Z",
       "rank": 1,
       "language_color": "#f34b7d",
-      "description_zh": "在任意消费级硬件上运行大型 AI 模型：支持 Windows / Linux / Mac 一键安装。Strata 推理引擎兼容所有 Intel、AMD、Nvidia 及 Apple 硬件。"
+      "description_zh": "在任意消费级硬件上运行大型 AI 模型：支持 Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
     },
     {
       "full_name": "bitcoin/bitcoin",
@@ -30,7 +30,7 @@
       "description": "Bitcoin Core integration/staging tree",
       "description_source": "github",
       "language": "C++",
-      "stars": 91670,
+      "stars": 91683,
       "stars_today": 276,
       "forks": 39717,
       "built_by": 5,
@@ -56,8 +56,8 @@
       "description": "<h1 align=\"center\" OpenWorker</h1 <p align=\"center\" <strong A Desktop App for everyday work.<br A Harness SDK to power your AI ideas.</strong </p <p align=\"center\" <strong <a href=\"https://openworker.com\" openworker.com</a </strong · <a href=\"#use-the-openworker-desktop-app\" Desktop App</a · <a ...",
       "description_source": "readme",
       "language": "Python",
-      "stars": 21316,
-      "stars_today": 498,
+      "stars": 21343,
+      "stars_today": 427,
       "forks": 3120,
       "built_by": 5,
       "open_issues": 465,
@@ -68,7 +68,7 @@
       "pushed_at": "2026-12-04T06:07:15Z",
       "rank": 3,
       "language_color": "#3572A5",
-      "description_zh": "OpenWorker：一款用于日常工作的桌面应用，一个驱动你 AI 创意的 Harness SDK。包含官网链接、桌面应用介绍等功能模块。"
+      "description_zh": "OpenWorker 一款面向日常工作的桌面应用。 一个赋能你的 AI 创意的 Harness SDK。 访问 openworker.com · 了解桌面应用 · 更多..."
     },
     {
       "full_name": "jundot/omlx",
@@ -76,9 +76,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "description_source": "github",
       "language": "Python",
-      "stars": 24740,
-      "stars_today": 307,
-      "forks": 2422,
+      "stars": 24749,
+      "stars_today": 306,
+      "forks": 2423,
       "built_by": 4,
       "open_issues": 502,
       "topics": [
@@ -95,7 +95,7 @@
       "pushed_at": "2026-12-06T16:06:56Z",
       "rank": 4,
       "language_color": "#3572A5",
-      "description_zh": "针对 Apple Silicon 优化的 LLM 推理服务器，支持连续批处理与 SSD 缓存，可通过 macOS 菜单栏进行管理。"
+      "description_zh": "针对 Apple Silicon 优化的 LLM 推理服务器，支持连续批处理与 SSD 缓存，通过 macOS 菜单栏进行管理"
     },
     {
       "full_name": "jesdga95/basalt",
@@ -103,19 +103,19 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_source": "github",
       "language": "C++",
-      "stars": 3379,
+      "stars": 3392,
       "stars_today": 304,
-      "forks": 608,
+      "forks": 612,
       "built_by": 5,
-      "open_issues": 304,
+      "open_issues": 308,
       "topics": [],
       "homepage": "https://basalt.jgulfo.com",
       "license": "MIT",
       "created_at": "2026-10-06T22:17:02Z",
-      "pushed_at": "2026-12-06T22:28:39Z",
+      "pushed_at": "2026-12-06T23:45:48Z",
       "rank": 5,
       "language_color": "#f34b7d",
-      "description_zh": "为 NVIDIA Blackwell 架构优化的本地推理引擎。"
+      "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
     },
     {
       "full_name": "Infisical/infisical",
@@ -123,9 +123,9 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 32552,
+      "stars": 32568,
       "stars_today": 702,
-      "forks": 2792,
+      "forks": 2793,
       "built_by": 5,
       "open_issues": 911,
       "topics": [
@@ -156,7 +156,7 @@
       "pushed_at": "2026-12-06T20:14:25Z",
       "rank": 6,
       "language_color": "#3178c6",
-      "description_zh": "Infisical 是一个开源平台，用于保护密钥、证书、访问权限及 AI Agent。"
+      "description_zh": "Infisical 是一个开源平台，用于保护秘密信息、证书、访问权限及 AI Agent。"
     },
     {
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
@@ -164,9 +164,9 @@
       "description": "Chrome DevTools for coding agents",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 61321,
+      "stars": 61328,
       "stars_today": 405,
-      "forks": 5094,
+      "forks": 5093,
       "built_by": 4,
       "open_issues": 78,
       "topics": [
@@ -185,47 +185,7 @@
       "pushed_at": "2026-12-03T15:55:33Z",
       "rank": 7,
       "language_color": "#3178c6",
-      "description_zh": "面向编码智能体的 Chrome DevTools"
-    },
-    {
-      "full_name": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "description_source": "github",
-      "language": "Python",
-      "stars": 124475,
-      "stars_today": 736,
-      "forks": 13979,
-      "built_by": 5,
-      "open_issues": 21,
-      "topics": [
-        "ai",
-        "audiobook",
-        "cuda",
-        "dubbing",
-        "elevenlabs-alternative",
-        "huggingface",
-        "local-first",
-        "mlx",
-        "omnivoice-studio",
-        "speech-to-text",
-        "text-to-speech",
-        "transcription",
-        "translate",
-        "tts",
-        "voice-ai",
-        "voice-cloning",
-        "voice-generation",
-        "voicestudio",
-        "workflow"
-      ],
-      "homepage": "https://voicestudio.sh",
-      "license": "AGPL-3.0",
-      "created_at": "2026-04-09T21:40:26Z",
-      "pushed_at": "2026-12-06T22:54:03Z",
-      "rank": 8,
-      "language_color": "#3572A5",
-      "description_zh": "VoiceStudio 是一款开源、完全本地化的 ElevenLabs 替代方案——支持语音克隆、语音设计、视频配音、听写、转录及 646 种语言的有声书制作。"
+      "description_zh": "面向编码 Agent 的 Chrome DevTools"
     },
     {
       "full_name": "RinDig/icm-architect",
@@ -233,9 +193,9 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "description_source": "github",
       "language": "Python",
-      "stars": 7213,
-      "stars_today": 2810,
-      "forks": 633,
+      "stars": 7263,
+      "stars_today": 2723,
+      "forks": 634,
       "built_by": 3,
       "open_issues": 16,
       "topics": [],
@@ -243,9 +203,9 @@
       "license": "MIT",
       "created_at": "2026-07-18T14:11:04Z",
       "pushed_at": "2026-10-24T02:19:43Z",
-      "rank": 9,
+      "rank": 8,
       "language_color": "#3572A5",
-      "description_zh": "Agent 技能：将任何流程、想法或问题设计为 ICM 工作区（以文件夹结构作为智能体架构），或将现有文件夹重构为此结构。"
+      "description_zh": "Agent 技能：将任何流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 Agent 架构），或将现有文件夹重构为 ICM 工作区"
     },
     {
       "full_name": "unslothai/unsloth",
@@ -253,11 +213,11 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "description_source": "github",
       "language": "Python",
-      "stars": 81640,
+      "stars": 81649,
       "stars_today": 476,
-      "forks": 7729,
+      "forks": 7730,
       "built_by": 4,
-      "open_issues": 799,
+      "open_issues": 798,
       "topics": [
         "agent",
         "ai",
@@ -283,8 +243,8 @@
       "homepage": "https://unsloth.ai",
       "license": "Apache-2.0",
       "created_at": "2023-11-29T16:50:09Z",
-      "pushed_at": "2026-12-06T23:00:35Z",
-      "rank": 10,
+      "pushed_at": "2026-12-06T23:37:56Z",
+      "rank": 9,
       "language_color": "#3572A5",
       "description_zh": "用于运行和训练 LLM 及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
     },
@@ -294,11 +254,11 @@
       "description": "The Open Standard for Generative UI",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 19224,
-      "stars_today": 1055,
-      "forks": 1420,
+      "stars": 19258,
+      "stars_today": 1056,
+      "forks": 1423,
       "built_by": 5,
-      "open_issues": 236,
+      "open_issues": 233,
       "topics": [
         "ag-ui",
         "agent",
@@ -314,10 +274,10 @@
       "homepage": "https://www.openui.com",
       "license": "MIT",
       "created_at": "2024-12-02T10:40:06Z",
-      "pushed_at": "2026-12-06T22:46:08Z",
-      "rank": 11,
+      "pushed_at": "2026-12-06T23:42:28Z",
+      "rank": 10,
       "language_color": "#3178c6",
-      "description_zh": "生成式 UI 的开放标准。"
+      "description_zh": "生成式 UI 的开放标准"
     },
     {
       "full_name": "ArnasDon/wacrm",
@@ -325,9 +285,9 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 3560,
+      "stars": 3569,
       "stars_today": 357,
-      "forks": 7458,
+      "forks": 7459,
       "built_by": 4,
       "open_issues": 38,
       "topics": [
@@ -352,9 +312,9 @@
       "license": "MIT",
       "created_at": "2026-04-16T14:04:40Z",
       "pushed_at": "2026-12-04T13:25:11Z",
-      "rank": 12,
+      "rank": 11,
       "language_color": "#3178c6",
-      "description_zh": "可自托管的 WhatsApp CRM 模板——共享收件箱、联系人、销售管道、广播推送及无代码自动化。Fork 它，自定义品牌，自行托管。"
+      "description_zh": "可自托管的 WhatsApp CRM 模板——支持共享收件箱、联系人、销售管道、群发广播及无代码自动化。Fork 后定制品牌并部署。"
     },
     {
       "full_name": "BitterSecurity/Decepticon",
@@ -362,9 +322,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_source": "github",
       "language": "Python",
-      "stars": 7764,
+      "stars": 7790,
       "stars_today": 73,
-      "forks": 1561,
+      "forks": 1562,
       "built_by": 4,
       "open_issues": 13,
       "topics": [
@@ -384,10 +344,10 @@
       "homepage": "https://decepticon.red",
       "license": "Apache-2.0",
       "created_at": "2025-06-06T12:55:02Z",
-      "pushed_at": "2026-12-06T22:59:20Z",
-      "rank": 13,
+      "pushed_at": "2026-12-06T23:51:41Z",
+      "rank": 12,
       "language_color": "#3572A5",
-      "description_zh": "用于红队的自主渗透测试 Agent。"
+      "description_zh": "红队自主 Hacking 代理"
     }
   ],
   "developers": [
