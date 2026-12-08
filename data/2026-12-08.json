@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08 08:00:25 (UTC+8)",
+  "generated_at": "2026-12-08 13:30:26 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 16,
   "repos": [
@@ -10,11 +10,11 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "description_source": "github",
       "language": "Python",
-      "stars": 8742,
+      "stars": 9159,
       "stars_today": 1293,
-      "forks": 811,
+      "forks": 866,
       "built_by": 3,
-      "open_issues": 23,
+      "open_issues": 25,
       "topics": [],
       "homepage": "",
       "license": "MIT",
@@ -22,7 +22,7 @@
       "pushed_at": "2026-10-24T02:19:43Z",
       "rank": 1,
       "language_color": "#3572A5",
-      "description_zh": "Agent 技能：将任何流程、想法或问题设计为 ICM 工作区（文件夹结构作为 Agent 架构），或将现有文件夹重构为一种工作区"
+      "description_zh": "智能体技能：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为智能体架构），或将现有文件夹重构为 ICM 工作区"
     },
     {
       "full_name": "Niko1221/Strata",
@@ -30,11 +30,11 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "description_source": "github",
       "language": "C++",
-      "stars": 56166,
+      "stars": 56611,
       "stars_today": 2852,
-      "forks": 6514,
+      "forks": 6570,
       "built_by": 5,
-      "open_issues": 2485,
+      "open_issues": 2496,
       "topics": [],
       "homepage": "",
       "license": "MIT",
@@ -42,7 +42,7 @@
       "pushed_at": "2026-12-07T19:23:12Z",
       "rank": 2,
       "language_color": "#f34b7d",
-      "description_zh": "在消费级硬件上运行大型 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件"
+      "description_zh": "在任意消费级硬件上运行大型 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件"
     },
     {
       "full_name": "bitcoin/bitcoin",
@@ -50,9 +50,9 @@
       "description": "Bitcoin Core integration/staging tree",
       "description_source": "github",
       "language": "C++",
-      "stars": 92054,
+      "stars": 92120,
       "stars_today": 573,
-      "forks": 39847,
+      "forks": 39880,
       "built_by": 5,
       "open_issues": 883,
       "topics": [
@@ -68,7 +68,7 @@
       "pushed_at": "2026-12-07T20:34:08Z",
       "rank": 3,
       "language_color": "#f34b7d",
-      "description_zh": "Bitcoin Core 集成/测试树"
+      "description_zh": "Bitcoin Core 集成/暂存树"
     },
     {
       "full_name": "thesysdev/openui",
@@ -76,11 +76,11 @@
       "description": "The Open Standard for Generative UI",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 20551,
+      "stars": 20857,
       "stars_today": 1306,
-      "forks": 1591,
+      "forks": 1640,
       "built_by": 5,
-      "open_issues": 223,
+      "open_issues": 228,
       "topics": [
         "ag-ui",
         "agent",
@@ -96,10 +96,10 @@
       "homepage": "https://www.openui.com",
       "license": "MIT",
       "created_at": "2024-12-02T10:40:06Z",
-      "pushed_at": "2026-12-07T18:02:39Z",
+      "pushed_at": "2026-12-08T03:56:06Z",
       "rank": 4,
       "language_color": "#3178c6",
-      "description_zh": "生成式 UI 的开放标准"
+      "description_zh": "生成式 UI 开放标准"
     },
     {
       "full_name": "Infisical/infisical",
@@ -107,11 +107,11 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 33061,
+      "stars": 33162,
       "stars_today": 582,
-      "forks": 2909,
+      "forks": 2937,
       "built_by": 5,
-      "open_issues": 913,
+      "open_issues": 914,
       "topics": [
         "acme",
         "agents",
@@ -137,10 +137,10 @@
       "homepage": "https://infisical.com",
       "license": "",
       "created_at": "2022-08-05T13:50:00Z",
-      "pushed_at": "2026-12-07T23:56:16Z",
+      "pushed_at": "2026-12-08T05:01:07Z",
       "rank": 5,
       "language_color": "#3178c6",
-      "description_zh": "Infisical 是一个用于保护密钥、证书、访问权限和 AI Agents 的开源平台"
+      "description_zh": "Infisical 是一个用于保护密钥、证书、访问权限及 AI 智能体的开源平台"
     },
     {
       "full_name": "jesdga95/basalt",
@@ -148,16 +148,16 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_source": "github",
       "language": "C++",
-      "stars": 4004,
+      "stars": 4162,
       "stars_today": 523,
-      "forks": 773,
+      "forks": 812,
       "built_by": 5,
-      "open_issues": 343,
+      "open_issues": 327,
       "topics": [],
       "homepage": "https://basalt.jgulfo.com",
       "license": "MIT",
       "created_at": "2026-10-06T22:17:02Z",
-      "pushed_at": "2026-12-07T23:47:27Z",
+      "pushed_at": "2026-12-08T05:28:07Z",
       "rank": 6,
       "language_color": "#f34b7d",
       "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
@@ -168,19 +168,19 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 11715,
+      "stars": 12049,
       "stars_today": 1026,
-      "forks": 931,
+      "forks": 992,
       "built_by": 4,
       "open_issues": 69,
       "topics": [],
       "homepage": "https://magnitude.dev",
       "license": "Apache-2.0",
       "created_at": "2026-06-12T09:06:26Z",
-      "pushed_at": "2026-12-07T23:40:22Z",
+      "pushed_at": "2026-12-08T00:19:52Z",
       "rank": 7,
       "language_color": "#dea584",
-      "description_zh": "开源推理引擎，将模型分布在您的 GPU、RAM 和 SSD 上，使其能够在日常 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU"
+      "description_zh": "开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，使其在日常 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU"
     },
     {
       "full_name": "unslothai/unsloth",
@@ -188,11 +188,11 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "description_source": "github",
       "language": "Python",
-      "stars": 82110,
+      "stars": 82208,
       "stars_today": 483,
-      "forks": 7847,
+      "forks": 7901,
       "built_by": 4,
-      "open_issues": 738,
+      "open_issues": 761,
       "topics": [
         "agent",
         "ai",
@@ -218,10 +218,10 @@
       "homepage": "https://unsloth.ai",
       "license": "Apache-2.0",
       "created_at": "2023-11-29T16:50:09Z",
-      "pushed_at": "2026-12-07T23:57:32Z",
+      "pushed_at": "2026-12-08T04:39:03Z",
       "rank": 8,
       "language_color": "#3572A5",
-      "description_zh": "本地 UI，用于运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等"
+      "description_zh": "用于运行和训练 LLM 及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等"
     },
     {
       "full_name": "jundot/omlx",
@@ -229,11 +229,11 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "description_source": "github",
       "language": "Python",
-      "stars": 25008,
+      "stars": 25059,
       "stars_today": 305,
-      "forks": 2538,
+      "forks": 2571,
       "built_by": 4,
-      "open_issues": 540,
+      "open_issues": 554,
       "topics": [
         "apple-silicon",
         "inference-server",
@@ -245,10 +245,10 @@
       "homepage": "https://omlx.ai",
       "license": "Apache-2.0",
       "created_at": "2026-02-13T14:13:27Z",
-      "pushed_at": "2026-12-07T02:30:46Z",
+      "pushed_at": "2026-12-08T04:38:41Z",
       "rank": 9,
       "language_color": "#3572A5",
-      "description_zh": "LLM 推理服务器，具备连续批处理和 SSD 缓存功能，专为 Apple Silicon 设计——可通过 macOS 菜单栏进行管理"
+      "description_zh": "支持连续批处理与 SSD 缓存的 LLM 推理服务器，针对 Apple Silicon 优化——可从 macOS 菜单栏管理"
     },
     {
       "full_name": "lukasz-madon/awesome-remote-job",
@@ -256,11 +256,11 @@
       "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
       "description_source": "github",
       "language": "",
-      "stars": 54214,
+      "stars": 54597,
       "stars_today": 1780,
-      "forks": 5246,
+      "forks": 5304,
       "built_by": 5,
-      "open_issues": 241,
+      "open_issues": 245,
       "topics": [
         "awesome",
         "awesome-list",
@@ -272,7 +272,7 @@
       "pushed_at": "2026-09-21T15:00:51Z",
       "rank": 10,
       "language_color": "#8b949e",
-      "description_zh": "精选的远程工作和资源列表。受 https://github.com/vinta/awesome-python 启发"
+      "description_zh": "精选的远程工作机会和资源列表。灵感来自 https://github.com/vinta/awesome-python"
     },
     {
       "full_name": "flectar/mail",
@@ -280,11 +280,11 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 2974,
+      "stars": 3206,
       "stars_today": 270,
-      "forks": 237,
+      "forks": 288,
       "built_by": 5,
-      "open_issues": 51,
+      "open_issues": 52,
       "topics": [
         "android",
         "caldav",
@@ -310,10 +310,10 @@
       "homepage": "http://flectar.com/mail/",
       "license": "AGPL-3.0",
       "created_at": "2026-09-03T00:12:32Z",
-      "pushed_at": "2026-12-07T23:57:22Z",
+      "pushed_at": "2026-12-08T05:28:40Z",
       "rank": 11,
       "language_color": "#dea584",
-      "description_zh": "专为速度从零构建。Flectar Mail 提供原生性能、即时启动，以及空闲时约 20 MB 的私有内存占用。"
+      "description_zh": "专为速度从头构建。Flectar Mail 提供原生性能、即时启动，并在空闲时仅占用约 20 MB 的私有内存。"
     },
     {
       "full_name": "jackwener/OpenCLI",
@@ -321,9 +321,9 @@
       "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 32177,
+      "stars": 32348,
       "stars_today": 124,
-      "forks": 3191,
+      "forks": 3235,
       "built_by": 5,
       "open_issues": 362,
       "topics": [
@@ -341,7 +341,7 @@
       "pushed_at": "2026-12-07T08:15:51Z",
       "rank": 12,
       "language_color": "#f1e05a",
-      "description_zh": "将任意网站转化为 CLI，并让 AI 智能体使用你已登录的浏览器。"
+      "description_zh": "让任意网站变成 CLI，并允许 AI 代理使用已登录的浏览器。"
     },
     {
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
@@ -349,11 +349,11 @@
       "description": "Chrome DevTools for coding agents",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 61753,
+      "stars": 61856,
       "stars_today": 432,
-      "forks": 5188,
+      "forks": 5223,
       "built_by": 4,
-      "open_issues": 79,
+      "open_issues": 80,
       "topics": [
         "browser",
         "chrome",
@@ -370,7 +370,7 @@
       "pushed_at": "2026-12-07T16:16:41Z",
       "rank": 13,
       "language_color": "#3178c6",
-      "description_zh": "面向编码智能体的 Chrome DevTools"
+      "description_zh": "面向编码代理的 Chrome DevTools。"
     },
     {
       "full_name": "avelino/awesome-go",
@@ -378,9 +378,9 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "description_source": "github",
       "language": "Go",
-      "stars": 198193,
+      "stars": 198284,
       "stars_today": 219,
-      "forks": 13879,
+      "forks": 13901,
       "built_by": 5,
       "open_issues": 100,
       "topics": [
@@ -397,7 +397,7 @@
       "pushed_at": "2026-12-06T11:36:28Z",
       "rank": 14,
       "language_color": "#00ADD8",
-      "description_zh": "精选的 Go 框架、库及软件列表"
+      "description_zh": "精选的出色 Go 框架、库和软件列表。"
     },
     {
       "full_name": "tt-a1i/archify",
@@ -405,11 +405,11 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 105399,
+      "stars": 105723,
       "stars_today": 712,
-      "forks": 7253,
+      "forks": 7310,
       "built_by": 4,
-      "open_issues": 371,
+      "open_issues": 374,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -435,10 +435,10 @@
       "homepage": "https://archify.si",
       "license": "Apache-2.0",
       "created_at": "2026-04-15T05:27:37Z",
-      "pushed_at": "2026-12-07T16:32:56Z",
+      "pushed_at": "2026-12-08T03:52:41Z",
       "rank": 15,
       "language_color": "#f1e05a",
-      "description_zh": "将任何想法、计划或代码库转化为交互式图表或单页答案：支持 10 种图表类型、架构诊断、故事视频及 PR 讲解。作为 Agent Skill 适用于 Claude Code、Codex、Cursor 等。"
+      "description_zh": "将任何想法、计划或代码库转化为交互式图表或单页答案：提供 10 种图表类型、架构诊断、故事视频及 PR 讲解。支持 Claude Code、Codex、Cursor 等工具的代理技能。"
     },
     {
       "full_name": "BitterSecurity/Decepticon",
@@ -446,9 +446,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_source": "github",
       "language": "Python",
-      "stars": 8506,
+      "stars": 8685,
       "stars_today": 684,
-      "forks": 1710,
+      "forks": 1760,
       "built_by": 4,
       "open_issues": 24,
       "topics": [
@@ -471,7 +471,7 @@
       "pushed_at": "2026-12-07T20:41:45Z",
       "rank": 16,
       "language_color": "#3572A5",
-      "description_zh": "用于红队的自主黑客智能体"
+      "description_zh": "红队自主渗透测试代理。"
     }
   ],
   "developers": [
