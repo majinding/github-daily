@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11 08:00:29 (UTC+8)",
+  "generated_at": "2026-12-11 16:18:39 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 12,
   "repos": [
@@ -10,11 +10,11 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "description_source": "github",
       "language": "Python",
-      "stars": 21720,
+      "stars": 22385,
       "stars_today": 832,
-      "forks": 2035,
+      "forks": 2128,
       "built_by": 5,
-      "open_issues": 67,
+      "open_issues": 72,
       "topics": [
         "agent",
         "coze",
@@ -40,10 +40,10 @@
       "homepage": "https://space.langbot.app/cloud",
       "license": "Apache-2.0",
       "created_at": "2022-12-07T08:48:02Z",
-      "pushed_at": "2026-12-10T20:33:39Z",
+      "pushed_at": "2026-12-11T08:16:32Z",
       "rank": 1,
       "language_color": "#3572A5",
-      "description_zh": "能在你的聊天中工作的 AI 代理 / 工作流、Agent、知识库编排、插件系统 / Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 的机器人。例如：已集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+      "description_zh": "在您的聊天中工作的 AI 代理。支持工作流、代理、知识库编排及插件系统。适用于 Discord / Slack / LINE / Telegram / WeChat（企业微信，企微智能机器人，公众号）/ 飞书 / 钉钉 / QQ / Matrix。例如集成 ChatGPT (GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica。"
     },
     {
       "full_name": "magnitudedev/magnitude",
@@ -51,19 +51,19 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 16429,
+      "stars": 16936,
       "stars_today": 1741,
-      "forks": 1379,
+      "forks": 1444,
       "built_by": 4,
-      "open_issues": 135,
+      "open_issues": 143,
       "topics": [],
       "homepage": "https://magnitude.dev",
       "license": "Apache-2.0",
       "created_at": "2026-06-12T09:06:26Z",
-      "pushed_at": "2026-12-10T23:46:58Z",
+      "pushed_at": "2026-12-11T07:40:03Z",
       "rank": 2,
       "language_color": "#dea584",
-      "description_zh": "一个开源推理引擎，将模型分散部署在 GPU、RAM 和 SSD 上，使其能在日常使用的 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。"
+      "description_zh": "开源推理引擎，将模型分散在 GPU、RAM 和 SSD 中，使其能够在普通的 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。"
     },
     {
       "full_name": "mksglu/context-mode",
@@ -71,9 +71,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 35843,
+      "stars": 36026,
       "stars_today": 438,
-      "forks": 2451,
+      "forks": 2457,
       "built_by": 4,
       "open_issues": 13,
       "topics": [
@@ -101,10 +101,10 @@
       "homepage": "https://contextmode.ai",
       "license": "",
       "created_at": "2026-02-23T05:56:28Z",
-      "pushed_at": "2026-12-10T12:02:11Z",
+      "pushed_at": "2026-12-11T03:32:43Z",
       "rank": 3,
       "language_color": "#f1e05a",
-      "description_zh": "免费、本地化的插件，防止工具输出占用编码代理的上下文窗口。通过沙盒和 SQLite FTS5 搜索，使上下文中的字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 个代理。零遥测。"
+      "description_zh": "免费本地插件，保持工具输出不进入您的编码代理上下文窗口。提供沙箱和 SQLite FTS5 搜索，减少 99% 的上下文字节数。适用于 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及其他 4 个代理。零遥测。"
     },
     {
       "full_name": "forcedotcom/sf-skills",
@@ -112,11 +112,11 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "description_source": "github",
       "language": "Python",
-      "stars": 1339,
+      "stars": 1418,
       "stars_today": 6,
-      "forks": 454,
+      "forks": 489,
       "built_by": 5,
-      "open_issues": 89,
+      "open_issues": 105,
       "topics": [],
       "homepage": "",
       "license": "Apache-2.0",
@@ -124,7 +124,7 @@
       "pushed_at": "2026-12-09T05:08:52Z",
       "rank": 4,
       "language_color": "#3572A5",
-      "description_zh": "Salesforce 精选的用于构建应用程序的 Agent 技能集。专为 Agentforce Vibes 优化，兼容所有 AI 工具。"
+      "description_zh": "Salesforce 精选的用于构建应用程序的代理技能集合。专为 Agentforce Vibes 优化，兼容所有 AI 工具。"
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -132,11 +132,11 @@
       "description": "The agent that grows with you",
       "description_source": "github",
       "language": "Python",
-      "stars": 270205,
+      "stars": 270456,
       "stars_today": 384,
-      "forks": 61719,
+      "forks": 61795,
       "built_by": 5,
-      "open_issues": 55269,
+      "open_issues": 55402,
       "topics": [
         "ai",
         "ai-agent",
@@ -155,10 +155,10 @@
       "homepage": "https://hermesagent.com",
       "license": "",
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-12-11T00:00:16Z",
+      "pushed_at": "2026-12-11T08:16:46Z",
       "rank": 5,
       "language_color": "#3572A5",
-      "description_zh": "与你共同成长的 Agent"
+      "description_zh": "与您共同成长的代理"
     },
     {
       "full_name": "hindsightai/hindsight",
@@ -166,9 +166,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "description_source": "github",
       "language": "Python",
-      "stars": 69639,
+      "stars": 69983,
       "stars_today": 2235,
-      "forks": 8440,
+      "forks": 8511,
       "built_by": 5,
       "open_issues": 205,
       "topics": [
@@ -180,10 +180,10 @@
       "homepage": "https://hindsight.ai/oss",
       "license": "MIT",
       "created_at": "2025-10-30T11:49:48Z",
-      "pushed_at": "2026-12-10T22:44:06Z",
+      "pushed_at": "2026-12-11T00:56:00Z",
       "rank": 6,
       "language_color": "#3572A5",
-      "description_zh": "Hindsight：会学习的 Agent 记忆"
+      "description_zh": "Hindsight：能够学习的代理记忆"
     },
     {
       "full_name": "XiaomingX/ai-money-maker-handbook",
@@ -191,9 +191,9 @@
       "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "description_source": "github",
       "language": "CSS",
-      "stars": 10949,
+      "stars": 11571,
       "stars_today": 1184,
-      "forks": 1004,
+      "forks": 1071,
       "built_by": 1,
       "open_issues": 18,
       "topics": [
@@ -206,7 +206,7 @@
       "pushed_at": "2026-12-10T11:23:24Z",
       "rank": 7,
       "language_color": "#563d7c",
-      "description_zh": "AI 副业赚钱大合集，教你如何利用 AI 开展副业项目，赚取更多额外收益。AI 副业赚钱终极指南：学习如何利用 AI 做酷炫的副业并赚取额外收入。查看英文版本获取更深入见解。"
+      "description_zh": "AI 副业赚钱大集合，教你如何利用 AI 做一些副业项目，赚取更多额外收益。《利用 AI 进行副业赚钱的终极指南：学习如何利用 AI 做一些酷炫的副业工作并赚取额外现金。查看英文版以获取更多见解。》"
     },
     {
       "full_name": "zed-industries/gpui",
@@ -214,11 +214,11 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "description_source": "github",
       "language": "Rust",
-      "stars": 4508,
+      "stars": 4906,
       "stars_today": 948,
-      "forks": 145,
+      "forks": 183,
       "built_by": 5,
-      "open_issues": 266,
+      "open_issues": 265,
       "topics": [
         "cross-platform",
         "desktop",
@@ -234,10 +234,10 @@
       "homepage": "https://gpui.rs/",
       "license": "",
       "created_at": "2022-06-20T19:43:39Z",
-      "pushed_at": "2026-12-10T23:26:17Z",
+      "pushed_at": "2026-12-11T07:49:13Z",
       "rank": 8,
       "language_color": "#dea584",
-      "description_zh": "一个 GPU 加速的 Rust 开源 UI 框架，结合了即时模式（immediate mode）和保留模式（retained mode）。🚀"
+      "description_zh": "一个 GPU 加速的 Rust 开源 UI 框架，结合了即时模式和保留模式。🚀"
     },
     {
       "full_name": "koala73/worldmonitor",
@@ -245,11 +245,11 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 92263,
+      "stars": 92524,
       "stars_today": 239,
-      "forks": 14473,
+      "forks": 14512,
       "built_by": 4,
-      "open_issues": 355,
+      "open_issues": 356,
       "topics": [
         "agent",
         "ai",
@@ -268,10 +268,10 @@
       "homepage": "https://www.worldmonitor.app",
       "license": "AGPL-3.0",
       "created_at": "2026-01-08T17:26:06Z",
-      "pushed_at": "2026-12-10T22:47:49Z",
+      "pushed_at": "2026-12-11T08:15:32Z",
       "rank": 9,
       "language_color": "#3178c6",
-      "description_zh": "开源的实时全球情报仪表盘、REST API 和 MCP 服务器 —— 提供实时地缘政治、冲突、航运咽喉要道、市场及国家风险数据。"
+      "description_zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器——实时地缘政治、冲突、航运咽喉点、市场和国别风险。"
     },
     {
       "full_name": "MiniMax-AI/minimax-code",
@@ -279,11 +279,11 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 2981,
+      "stars": 3142,
       "stars_today": 201,
-      "forks": 390,
+      "forks": 428,
       "built_by": 5,
-      "open_issues": 222,
+      "open_issues": 225,
       "topics": [
         "coding-agents",
         "harness",
@@ -295,7 +295,7 @@
       "pushed_at": "2026-12-10T10:05:54Z",
       "rank": 10,
       "language_color": "#3178c6",
-      "description_zh": "MiniMax Code：在成本和注意力限制下交付智能"
+      "description_zh": "MiniMax Code：在成本和注意力约束下提供智能"
     },
     {
       "full_name": "elastic/elasticsearch",
@@ -303,11 +303,11 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "description_source": "github",
       "language": "Java",
-      "stars": 79424,
+      "stars": 79476,
       "stars_today": 238,
-      "forks": 26220,
+      "forks": 26251,
       "built_by": 5,
-      "open_issues": 6817,
+      "open_issues": 6828,
       "topics": [
         "elasticsearch",
         "java",
@@ -316,10 +316,10 @@
       "homepage": "https://www.elastic.co/products/elasticsearch",
       "license": "",
       "created_at": "2010-02-08T13:20:56Z",
-      "pushed_at": "2026-12-10T23:46:49Z",
+      "pushed_at": "2026-12-11T08:17:56Z",
       "rank": 11,
       "language_color": "#b07219",
-      "description_zh": "免费且开源的分布式 RESTful 搜索引擎"
+      "description_zh": "自由开源、分布式 RESTful 搜索引擎"
     },
     {
       "full_name": "PurpleDoubleD/locally-uncensored",
@@ -327,11 +327,11 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 7356,
+      "stars": 7710,
       "stars_today": 1102,
-      "forks": 1046,
+      "forks": 1099,
       "built_by": 4,
-      "open_issues": 39,
+      "open_issues": 43,
       "topics": [
         "agent",
         "ai-chat",
@@ -360,7 +360,7 @@
       "pushed_at": "2026-12-10T22:24:51Z",
       "rank": 12,
       "language_color": "#3178c6",
-      "description_zh": "桌面端一体化本地 AI 工作室：在一个免费开源应用中集成聊天、图像与视频生成及代码智能体。支持 Windows 和 Linux。无需 Docker、无需终端、无需云端。"
+      "description_zh": "桌面端一站式本地 AI 工作室：将聊天、图像与视频生成以及编码智能体整合于一款免费开源应用中。支持 Windows 和 Linux 系统，无需 Docker、终端或云环境。"
     }
   ],
   "developers": [
