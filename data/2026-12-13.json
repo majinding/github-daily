@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13 08:00:26 (UTC+8)",
+  "generated_at": "2026-12-13 14:42:34 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 12,
   "repos": [
@@ -10,11 +10,11 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 37890,
+      "stars": 38112,
       "stars_today": 1274,
-      "forks": 2759,
+      "forks": 2721,
       "built_by": 4,
-      "open_issues": 20,
+      "open_issues": 23,
       "topics": [
         "antigravity",
         "claude",
@@ -40,10 +40,10 @@
       "homepage": "https://contextmode.ai",
       "license": "",
       "created_at": "2026-02-23T05:56:28Z",
-      "pushed_at": "2026-12-12T21:53:39Z",
+      "pushed_at": "2026-12-13T03:33:21Z",
       "rank": 1,
       "language_color": "#f1e05a",
-      "description_zh": "一款免费、本地运行的插件，可将工具输出隔离在编码代理的上下文窗口之外。支持 Sandbox 和 SQLite FTS5 搜索，减少 99% 的上下文字节数。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及其他 4 款代理。零遥测数据。"
+      "description_zh": "免费本地插件，将工具输出隔离在编码代理的上下文窗口之外。支持沙箱环境与 SQLite FTS5 搜索，上下文中的字节数减少 99%。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及其他 4 种代理。零遥测。"
     },
     {
       "full_name": "zed-industries/gpui",
@@ -51,11 +51,11 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "description_source": "github",
       "language": "Rust",
-      "stars": 5998,
+      "stars": 6147,
       "stars_today": 649,
-      "forks": 589,
+      "forks": 506,
       "built_by": 5,
-      "open_issues": 288,
+      "open_issues": 292,
       "topics": [
         "cross-platform",
         "desktop",
@@ -74,7 +74,7 @@
       "pushed_at": "2026-12-12T19:19:04Z",
       "rank": 2,
       "language_color": "#dea584",
-      "description_zh": "一个 GPU 加速的开源 Rust UI 框架，结合了即时模式和保留模式。🚀"
+      "description_zh": "一个基于 GPU 加速的开源 Rust UI 框架，结合了立即模式与保留模式。🚀"
     },
     {
       "full_name": "langbot-app/LangBot",
@@ -82,11 +82,11 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "description_source": "github",
       "language": "Python",
-      "stars": 23894,
+      "stars": 24095,
       "stars_today": 927,
-      "forks": 2542,
+      "forks": 2487,
       "built_by": 5,
-      "open_issues": 77,
+      "open_issues": 75,
       "topics": [
         "agent",
         "coze",
@@ -112,10 +112,10 @@
       "homepage": "https://space.langbot.app/cloud",
       "license": "Apache-2.0",
       "created_at": "2022-12-07T08:48:02Z",
-      "pushed_at": "2026-12-12T18:45:22Z",
+      "pushed_at": "2026-12-13T06:14:27Z",
       "rank": 3,
       "language_color": "#3572A5",
-      "description_zh": "在你聊天中工作的 AI 代理 - 让 AI 在对话中完成任务 / Workflow、Agent、知识库编排、插件系统 / Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 的 Bot。例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+      "description_zh": "在聊天中工作的 AI 代理 - 让 AI 在对话里干活 / 工作流、代理、知识库编排、插件系统 / 适用于 Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix 等平台的机器人。集成 ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes 代理, Multica"
     },
     {
       "full_name": "BaaRai/ARTEX",
@@ -123,11 +123,11 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "description_source": "github",
       "language": "Go",
-      "stars": 39185,
+      "stars": 39516,
       "stars_today": 1090,
-      "forks": 14350,
+      "forks": 14386,
       "built_by": 5,
-      "open_issues": 180,
+      "open_issues": 189,
       "topics": [
         "ai",
         "ai-agents",
@@ -156,7 +156,7 @@
       "pushed_at": "2026-12-12T22:44:59Z",
       "rank": 4,
       "language_color": "#00ADD8",
-      "description_zh": "ARTEX：AI 自主渗透测试系统。支持自托管，模型无关，提供有证据支持的发现结果。作为 Autumn-27/ARTEX 的社区延续版本，采用 AGPL-3.0 许可。"
+      "description_zh": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、基于证据的检测结果。作为 Autumn-27/ARTEX 的社区延续版本，采用 AGPL-3.0 协议。"
     },
     {
       "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -164,11 +164,11 @@
       "description": "<p float=\"middle\" <img alt=\"Tree tab\" src=\"https://github.com/user-attachments/assets/225bf25f-1ac4-4639-b280-565a24d2a2fc\" width=\"48%\" / <img alt=\"Items tab\" src=\"https://github.com/user-attachments/assets/de8e6dc0-1e1a-46c5-b8a4-18877e67d48d\" width=\"48%\" / </p Head over to the Releases page to ...",
       "description_source": "readme",
       "language": "Lua",
-      "stars": 2194,
+      "stars": 2217,
       "stars_today": 108,
-      "forks": 910,
+      "forks": 838,
       "built_by": 4,
-      "open_issues": 238,
+      "open_issues": 251,
       "topics": [],
       "homepage": "",
       "license": "",
@@ -176,7 +176,7 @@
       "pushed_at": "2026-12-12T23:15:29Z",
       "rank": 5,
       "language_color": "#000080",
-      "description_zh": "请前往 Releases 页面以查看……"
+      "description_zh": "前往发布页面查看……"
     },
     {
       "full_name": "cloudflare/security-audit-skill",
@@ -184,9 +184,9 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 86289,
+      "stars": 86434,
       "stars_today": 1416,
-      "forks": 6265,
+      "forks": 6200,
       "built_by": 3,
       "open_issues": 171,
       "topics": [],
@@ -196,7 +196,7 @@
       "pushed_at": "2026-12-09T20:51:48Z",
       "rank": 6,
       "language_color": "#f1e05a",
-      "description_zh": "一种用于多阶段安全审计的编码代理技能，提供独立验证且机器可读的审计结果。"
+      "description_zh": "一种用于多阶段安全审计的编码代理技能，提供经过独立验证的机器可读检测结果"
     },
     {
       "full_name": "koala73/worldmonitor",
@@ -204,9 +204,9 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 93514,
+      "stars": 93666,
       "stars_today": 607,
-      "forks": 14894,
+      "forks": 14794,
       "built_by": 4,
       "open_issues": 357,
       "topics": [
@@ -227,10 +227,10 @@
       "homepage": "https://www.worldmonitor.app",
       "license": "AGPL-3.0",
       "created_at": "2026-01-08T17:26:06Z",
-      "pushed_at": "2026-12-12T21:51:40Z",
+      "pushed_at": "2026-12-13T06:19:11Z",
       "rank": 7,
       "language_color": "#3178c6",
-      "description_zh": "开源实时全球情报仪表盘、REST API 及 MCP 服务器——实时追踪地缘政治、冲突、航运咽喉点、市场及国家风险。"
+      "description_zh": "开源实时全球情报仪表盘、REST API 及 MCP 服务器 — 实时追踪地缘政治、冲突、航运咽喉点、市场及国家风险。"
     },
     {
       "full_name": "CopilotKit/OpenBot",
@@ -238,11 +238,11 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 15525,
+      "stars": 15604,
       "stars_today": 229,
-      "forks": 2239,
+      "forks": 2187,
       "built_by": 4,
-      "open_issues": 371,
+      "open_issues": 375,
       "topics": [
         "ag-ui",
         "agent-governance",
@@ -255,10 +255,10 @@
       "homepage": "https://open.bot",
       "license": "MIT",
       "created_at": "2026-08-17T00:44:59Z",
-      "pushed_at": "2026-12-12T23:56:55Z",
+      "pushed_at": "2026-12-13T06:41:04Z",
       "rank": 8,
       "language_color": "#3178c6",
-      "description_zh": "封闭 AI 机器人的开放、可自托管替代品。生产就绪，完全可定制，可接入任何技术栈：任意代理、任意模型、任意工具。"
+      "description_zh": "封闭 AI 机器人的开放、可自托管替代品。生产就绪、完全可定制，并无缝融入各种技术栈：任何代理、任何模型、任何工具。"
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -266,11 +266,11 @@
       "description": "The agent that grows with you",
       "description_source": "github",
       "language": "Python",
-      "stars": 271122,
+      "stars": 271246,
       "stars_today": 342,
-      "forks": 62196,
+      "forks": 62147,
       "built_by": 5,
-      "open_issues": 55544,
+      "open_issues": 55597,
       "topics": [
         "ai",
         "ai-agent",
@@ -289,10 +289,10 @@
       "homepage": "https://hermesagent.com",
       "license": "",
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-12-12T23:54:32Z",
+      "pushed_at": "2026-12-13T06:39:28Z",
       "rank": 9,
       "language_color": "#3572A5",
-      "description_zh": "与你共同成长的代理"
+      "description_zh": "伴随你共同成长的代理"
     },
     {
       "full_name": "DietrichGebert/ponytail",
@@ -300,11 +300,11 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 210586,
+      "stars": 210887,
       "stars_today": 1109,
-      "forks": 12613,
+      "forks": 12562,
       "built_by": 5,
-      "open_issues": 350,
+      "open_issues": 355,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -320,10 +320,10 @@
       "homepage": "https://ponytail.dev",
       "license": "MIT",
       "created_at": "2026-06-12T00:52:37Z",
-      "pushed_at": "2026-12-12T23:08:31Z",
+      "pushed_at": "2026-12-13T04:58:39Z",
       "rank": 10,
       "language_color": "#f1e05a",
-      "description_zh": "让你的 AI 代理像房间里最懒的资深开发者一样思考。最好的代码是你从未写过的代码。"
+      "description_zh": "让你的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未写过的代码。"
     },
     {
       "full_name": "weave-os/router",
@@ -331,11 +331,11 @@
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "description_source": "github",
       "language": "Go",
-      "stars": 6293,
+      "stars": 6364,
       "stars_today": 293,
-      "forks": 507,
+      "forks": 465,
       "built_by": 4,
-      "open_issues": 541,
+      "open_issues": 492,
       "topics": [
         "agentic-coding",
         "ai-gateway",
@@ -348,10 +348,10 @@
       "homepage": "https://weaveos.com/products/router",
       "license": "Apache-2.0",
       "created_at": "2026-04-27T17:56:27Z",
-      "pushed_at": "2026-12-12T07:30:13Z",
+      "pushed_at": "2026-12-13T06:33:51Z",
       "rank": 11,
       "language_color": "#00ADD8",
-      "description_zh": "面向智能体系统的模型路由器。在 <50ms 内将每个提示词路由至合适的模型。仅需更改端点即可降低成本 40-70%。"
+      "description_zh": "面向代理系统（Agentic Systems）的模型路由器。在 50ms 内将每个 Prompt 路由至最合适的模型，仅需更换端点即可降低 40-70% 的成本。"
     },
     {
       "full_name": "twobirdsfly/Hentai-Park",
@@ -359,11 +359,11 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 9791,
+      "stars": 10185,
       "stars_today": 1618,
-      "forks": 1250,
+      "forks": 1231,
       "built_by": 5,
-      "open_issues": 32,
+      "open_issues": 33,
       "topics": [],
       "homepage": "",
       "license": "AGPL-3.0",
@@ -371,7 +371,7 @@
       "pushed_at": "2026-12-12T16:33:13Z",
       "rank": 12,
       "language_color": "#3178c6",
-      "description_zh": "跨平台成人内容聚合客户端：涵盖图集、视频、ASMR 音频、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护"
+      "description_zh": "跨平台成人内容聚合客户端：支持图集、视频、ASMR、小说与游戏资源；提供聚合搜索、排行榜、阅读播放、订阅追更、离线下载及隐私保护功能。"
     }
   ],
   "developers": [
