@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 每日热榜 · 2026-12-13</title>
+<style>
+:root {
+  --bg: #f6f8fa; --card: #ffffff; --text: #1f2328; --muted: #59636e;
+  --border: #d1d9e0; --accent: #0969da; --star: #9a6700; --today: #cf222e;
+  --chip: #eff2f5; --code: #ddf4ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #9198a1;
+    --border: #30363d; --accent: #4493f8; --star: #d4a72c; --today: #f85149;
+    --chip: #21262d; --code: #121d2f;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  line-height: 1.6;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 28px 18px 60px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.site-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 14px; margin-bottom: 6px; }
+.site-head h1 { font-size: 1.5rem; margin: 0; letter-spacing: .5px; }
+.date-badge {
+  background: var(--code); color: var(--accent); border: 1px solid var(--border);
+  border-radius: 999px; padding: 2px 12px; font-size: .85rem; font-weight: 600;
+}
+.head-note { color: var(--muted); font-size: .82rem; margin: 0 0 22px; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 14px; }
+.stat {
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px 16px;
+}
+.stat .num { font-size: 1.35rem; font-weight: 700; }
+.stat .label { font-size: .78rem; color: var(--muted); }
+
+.langbar {
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  padding: 14px 16px; margin-bottom: 26px;
+}
+.langbar .bar { display: flex; height: 10px; border-radius: 6px; overflow: hidden; margin-bottom: 10px; }
+.langbar .seg { height: 100%; }
+.langbar .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .78rem; color: var(--muted); }
+.langbar .legend .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: baseline; }
+
+.repo {
+  display: flex; gap: 16px; background: var(--card); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px 18px; margin-bottom: 14px;
+}
+.repo:hover { border-color: var(--accent); }
+.rank {
+  font-size: 1.5rem; font-weight: 800; color: var(--muted); min-width: 44px;
+  text-align: center; font-variant-numeric: tabular-nums; padding-top: 2px;
+}
+.repo.top .rank { color: var(--today); }
+.repo-body { flex: 1; min-width: 0; }
+.repo-title { font-size: 1.05rem; font-weight: 700; word-break: break-all; }
+.repo-title a { color: var(--text); }
+.repo-title a:hover { color: var(--accent); }
+.desc { margin: 6px 0 4px; color: var(--muted); font-size: .92rem; }
+.desc-zh { margin: 0 0 10px; color: var(--text); font-size: .92rem; border-left: 3px solid var(--accent); padding-left: 10px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .82rem; color: var(--muted); align-items: center; }
+.meta .lang .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+.meta .today { color: var(--today); font-weight: 700; }
+.meta .stars { color: var(--star); font-weight: 600; }
+.topics { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.topics span {
+  background: var(--chip); border-radius: 999px; padding: 1px 10px;
+  font-size: .74rem; color: var(--muted);
+}
+
+.site-foot { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: .82rem; }
+
+.archive-block { margin-top: 38px; }
+.archive-block .arch-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 14px;
+}
+.archive-block .arch-head h2 { font-size: 1.15rem; margin: 0; }
+.archive-block .arch-all { font-size: .85rem; white-space: nowrap; }
+.arch-list { list-style: none; margin: 0; padding: 0; }
+.arch-list li {
+  display: grid; grid-template-columns: 116px 1fr auto; gap: 8px 16px; align-items: center;
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  padding: 11px 16px; margin-bottom: 10px;
+}
+.arch-list li:hover { border-color: var(--accent); }
+.arch-list .arch-date { font-weight: 700; font-variant-numeric: tabular-nums; }
+.arch-list .arch-top { color: var(--muted); font-size: .85rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.arch-list .arch-count { color: var(--muted); font-size: .82rem; white-space: nowrap; }
+
+.page-list { list-style: none; margin: 0; padding: 0; }
+.page-list li {
+  display: grid; grid-template-columns: 116px 1fr auto; gap: 8px 16px; align-items: center;
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  padding: 11px 16px; margin-bottom: 10px;
+}
+.page-list li:hover { border-color: var(--accent); }
+.page-list li a { font-weight: 600; }
+.page-list li .top { color: var(--muted); font-size: .85rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.page-list li .count { color: var(--muted); font-size: .82rem; white-space: nowrap; }
+
+/* ===== 今日热门开发者 ===== */
+.sec-head {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 14px;
+}
+.sec-head h2 { font-size: 1.15rem; margin: 0; }
+.sec-sub { color: var(--muted); font-size: .82rem; }
+.sec-sub a { color: inherit; }
+.dev-list { margin-top: 38px; }
+.dev-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
+.dev-card {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px;
+}
+.dev-card:hover { border-color: var(--accent); }
+.dev-avatar { width: 42px; height: 42px; border-radius: 50%; flex: none; }
+.dev-info { min-width: 0; }
+.dev-name { font-weight: 650; font-size: .95rem; }
+.dev-name a { color: var(--fg); text-decoration: none; }
+.dev-name a:hover { color: var(--accent); }
+.dev-user { color: var(--muted); font-size: .78rem; }
+.dev-repo { font-size: .8rem; margin-top: 2px; }
+.dev-repo a { color: var(--accent); text-decoration: none; }
+.dev-repo a:hover { text-decoration: underline; }
+
+/* ===== 数据洞察 ===== */
+.insights { margin-top: 38px; }
+.insight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+.insight-col {
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+}
+.insight-col h3 { font-size: .88rem; margin: 0 0 8px; color: var(--muted); font-weight: 600; }
+.insight-list { list-style: none; margin: 0; padding: 0; counter-reset: none; }
+.insight-list li {
+  display: flex; justify-content: space-between; gap: 10px; align-items: baseline;
+  padding: 6px 0; border-bottom: 1px dashed var(--border); font-size: .86rem;
+}
+.insight-list li:last-child { border-bottom: none; }
+.insight-list .i-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.insight-list .i-val { color: #d1423c; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+@media (max-width: 560px) {
+  .arch-list li, .page-list li { grid-template-columns: 1fr auto; }
+  .arch-list .arch-top, .page-list li .top { grid-column: 1 / -1; order: 3; }
+  .dev-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header>
+  <div class="site-head">
+    <h1>GitHub 每日热榜</h1>
+    <span class="date-badge">2026-12-13</span>
+  </div>
+  <p class="head-note">
+    数据窗口：约过去 24 小时（来源 <a href="https://github.com/trending?since=daily">GitHub Trending · Daily</a>） ·
+    项目描述保留英文原文，附自动中文翻译 · 生成时间：2026-12-13 08:00:26 (UTC+8)
+  </p>
+</header>
+
+<section class="stats">
+  <div class="stat"><div class="num">12</div><div class="label">上榜项目</div></div>
+  <div class="stat"><div class="num">9,662</div><div class="label">新增 Star 合计</div></div>
+  <div class="stat"><div class="num">6</div><div class="label">涉及语言</div></div>
+  <div class="stat"><div class="num">#1</div><div class="label">今日榜首：mksglu/context-mode</div></div>
+</section>
+
+
+<section class="langbar">
+  <div class="bar">
+    
+    <div class="seg" style="width: 25.0%; background: #f1e05a;" title="JavaScript 3 个"></div>
+    
+    <div class="seg" style="width: 25.0%; background: #3178c6;" title="TypeScript 3 个"></div>
+    
+    <div class="seg" style="width: 16.7%; background: #00ADD8;" title="Go 2 个"></div>
+    
+    <div class="seg" style="width: 16.7%; background: #3572A5;" title="Python 2 个"></div>
+    
+    <div class="seg" style="width: 8.3%; background: #000080;" title="Lua 1 个"></div>
+    
+    <div class="seg" style="width: 8.3%; background: #dea584;" title="Rust 1 个"></div>
+    
+  </div>
+  <div class="legend">
+    
+    <span><span class="dot" style="background: #f1e05a;"></span>JavaScript · 3</span>
+    
+    <span><span class="dot" style="background: #3178c6;"></span>TypeScript · 3</span>
+    
+    <span><span class="dot" style="background: #00ADD8;"></span>Go · 2</span>
+    
+    <span><span class="dot" style="background: #3572A5;"></span>Python · 2</span>
+    
+    <span><span class="dot" style="background: #000080;"></span>Lua · 1</span>
+    
+    <span><span class="dot" style="background: #dea584;"></span>Rust · 1</span>
+    
+  </div>
+</section>
+
+
+<section class="repo-list">
+  
+  <article class="repo top">
+    <div class="rank">01</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a></div>
+      <p class="desc">Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
+      <p class="desc-zh">译：一款免费、本地运行的插件，可将工具输出隔离在编码代理的上下文窗口之外。支持 Sandbox 和 SQLite FTS5 搜索，减少 99% 的上下文字节数。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及其他 4 款代理。零遥测数据。</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #f1e05a;"></span>JavaScript</span>
+        <span class="stars">★ 37,890</span>
+        <span class="today">+1,274 today</span>
+        <span>⑂ 2,759</span>
+        <span>◉ 20 open issues</span>
+        
+        <span><a href="https://contextmode.ai">主页</a></span>
+      </div>
+      
+      <div class="topics"><span>#antigravity</span><span>#claude</span><span>#claude-code</span><span>#claude-code-hooks</span><span>#claude-code-plugins</span><span>#claude-code-skill</span></div>
+      
+    </div>
+  </article>
+  
+  <article class="repo top">
+    <div class="rank">02</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/zed-industries/gpui">zed-industries/gpui</a></div>
+      <p class="desc">A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</p>
+      <p class="desc-zh">译：一个 GPU 加速的开源 Rust UI 框架，结合了即时模式和保留模式。🚀</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #dea584;"></span>Rust</span>
+        <span class="stars">★ 5,998</span>
+        <span class="today">+649 today</span>
+        <span>⑂ 589</span>
+        <span>◉ 288 open issues</span>
+        
+        <span><a href="https://gpui.rs/">主页</a></span>
+      </div>
+      
+      <div class="topics"><span>#cross-platform</span><span>#desktop</span><span>#framework</span><span>#gpu</span><span>#gpu-acceleration</span><span>#gpui</span></div>
+      
+    </div>
+  </article>
+  
+  <article class="repo top">
+    <div class="rank">03</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/langbot-app/LangBot">langbot-app/LangBot</a></div>
+      <p class="desc">AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</p>
+      <p class="desc-zh">译：在你聊天中工作的 AI 代理 - 让 AI 在对话中完成任务 / Workflow、Agent、知识库编排、插件系统 / Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 的 Bot。例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #3572A5;"></span>Python</span>
+        <span class="stars">★ 23,894</span>
+        <span class="today">+927 today</span>
+        <span>⑂ 2,542</span>
+        <span>◉ 77 open issues</span>
+        <span>Apache-2.0</span>
+        <span><a href="https://space.langbot.app/cloud">主页</a></span>
+      </div>
+      
+      <div class="topics"><span>#agent</span><span>#coze</span><span>#deepseek</span><span>#dify</span><span>#dingtalk</span><span>#discord</span></div>
+      
+    </div>
+  </article>
+  
+  <article class="repo">
+    <div class="rank">04</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX</a></div>
+      <p class="desc">ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</p>
+      <p class="desc-zh">译：ARTEX：AI 自主渗透测试系统。支持自托管，模型无关，提供有证据支持的发现结果。作为 Autumn-27/ARTEX 的社区延续版本，采用 AGPL-3.0 许可。</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #00ADD8;"></span>Go</span>
+        <span class="stars">★ 39,185</span>
+        <span class="today">+1,090 today</span>
+        <span>⑂ 14,350</span>
+        <span>◉ 180 open issues</span>
+        <span>AGPL-3.0</span>
+        
+      </div>
+      
+      <div class="topics"><span>#ai</span><span>#ai-agents</span><span>#artex</span><span>#autonomous-agents</span><span>#bug-bounty</span><span>#docker</span></div>
+      
+    </div>
+  </article>
+  
+  <article class="repo">
+    <div class="rank">05</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2">PathOfBuildingCommunity/PathOfBuilding-PoE2</a></div>
+      <p class="desc"><p float="middle" <img alt="Tree tab" src="https://github.com/user-attachments/assets/225bf25f-1ac4-4639-b280-565a24d2a2fc" width="48%" / <img alt="Items tab" src="https://github.com/user-attachments/assets/de8e6dc0-1e1a-46c5-b8a4-18877e67d48d" width="48%" / </p Head over to the Releases page to ...</p>
+      <p class="desc-zh">译：请前往 Releases 页面以查看……</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #000080;"></span>Lua</span>
+        <span class="stars">★ 2,194</span>
+        <span class="today">+108 today</span>
+        <span>⑂ 910</span>
+        <span>◉ 238 open issues</span>
+        
+        
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="repo">
+    <div class="rank">06</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a></div>
+      <p class="desc">A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</p>
+      <p class="desc-zh">译：一种用于多阶段安全审计的编码代理技能，提供独立验证且机器可读的审计结果。</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #f1e05a;"></span>JavaScript</span>
+        <span class="stars">★ 86,289</span>
+        <span class="today">+1,416 today</span>
+        <span>⑂ 6,265</span>
+        <span>◉ 171 open issues</span>
+        <span>MIT</span>
+        
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="repo">
+    <div class="rank">07</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/koala73/worldmonitor">koala73/worldmonitor</a></div>
+      <p class="desc">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p>
+      <p class="desc-zh">译：开源实时全球情报仪表盘、REST API 及 MCP 服务器——实时追踪地缘政治、冲突、航运咽喉点、市场及国家风险。</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #3178c6;"></span>TypeScript</span>
+        <span class="stars">★ 93,514</span>
+        <span class="today">+607 today</span>
+        <span>⑂ 14,894</span>
+        <span>◉ 357 open issues</span>
+        <span>AGPL-3.0</span>
+        <span><a href="https://www.worldmonitor.app">主页</a></span>
+      </div>
+      
+      <div class="topics"><span>#agent</span><span>#ai</span><span>#dashboard</span><span>#gemini-cli-extension</span><span>#geopolitics</span><span>#mcp</span></div>
+      
+    </div>
+  </article>
+  
+  <article class="repo">
+    <div class="rank">08</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/CopilotKit/OpenBot">CopilotKit/OpenBot</a></div>
+      <p class="desc">The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.</p>
+      <p class="desc-zh">译：封闭 AI 机器人的开放、可自托管替代品。生产就绪，完全可定制，可接入任何技术栈：任意代理、任意模型、任意工具。</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #3178c6;"></span>TypeScript</span>
+        <span class="stars">★ 15,525</span>
+        <span class="today">+229 today</span>
+        <span>⑂ 2,239</span>
+        <span>◉ 371 open issues</span>
+        <span>MIT</span>
+        <span><a href="https://open.bot">主页</a></span>
+      </div>
+      
+      <div class="topics"><span>#ag-ui</span><span>#agent-governance</span><span>#ai-agents</span><span>#browser-automation</span><span>#copilotkit</span><span>#generative-ui</span></div>
+      
+    </div>
+  </article>
+  
+  <article class="repo">
+    <div class="rank">09</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></div>
+      <p class="desc">The agent that grows with you</p>
+      <p class="desc-zh">译：与你共同成长的代理</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #3572A5;"></span>Python</span>
+        <span class="stars">★ 271,122</span>
+        <span class="today">+342 today</span>
+        <span>⑂ 62,196</span>
+        <span>◉ 55,544 open issues</span>
+        
+        <span><a href="https://hermesagent.com">主页</a></span>
+      </div>
+      
+      <div class="topics"><span>#ai</span><span>#ai-agent</span><span>#ai-agents</span><span>#anthropic</span><span>#chatgpt</span><span>#claude</span></div>
+      
+    </div>
+  </article>
+  
+  <article class="repo">
+    <div class="rank">10</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a></div>
+      <p class="desc">Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>
+      <p class="desc-zh">译：让你的 AI 代理像房间里最懒的资深开发者一样思考。最好的代码是你从未写过的代码。</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #f1e05a;"></span>JavaScript</span>
+        <span class="stars">★ 210,586</span>
+        <span class="today">+1,109 today</span>
+        <span>⑂ 12,613</span>
+        <span>◉ 350 open issues</span>
+        <span>MIT</span>
+        <span><a href="https://ponytail.dev">主页</a></span>
+      </div>
+      
+      <div class="topics"><span>#agent-skills</span><span>#ai-agents</span><span>#claude</span><span>#claude-code</span><span>#claude-code-plugin</span><span>#cursor-rules</span></div>
+      
+    </div>
+  </article>
+  
+  <article class="repo">
+    <div class="rank">11</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/weave-os/router">weave-os/router</a></div>
+      <p class="desc">Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.</p>
+      <p class="desc-zh">译：面向智能体系统的模型路由器。在 <50ms 内将每个提示词路由至合适的模型。仅需更改端点即可降低成本 40-70%。</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #00ADD8;"></span>Go</span>
+        <span class="stars">★ 6,293</span>
+        <span class="today">+293 today</span>
+        <span>⑂ 507</span>
+        <span>◉ 541 open issues</span>
+        <span>Apache-2.0</span>
+        <span><a href="https://weaveos.com/products/router">主页</a></span>
+      </div>
+      
+      <div class="topics"><span>#agentic-coding</span><span>#ai-gateway</span><span>#anthropic</span><span>#claude-code</span><span>#codex</span><span>#model-router</span></div>
+      
+    </div>
+  </article>
+  
+  <article class="repo">
+    <div class="rank">12</div>
+    <div class="repo-body">
+      <div class="repo-title"><a href="https://github.com/twobirdsfly/Hentai-Park">twobirdsfly/Hentai-Park</a></div>
+      <p class="desc">跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>
+      <p class="desc-zh">译：跨平台成人内容聚合客户端：涵盖图集、视频、ASMR 音频、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护</p>
+      <div class="meta">
+        <span class="lang"><span class="dot" style="background: #3178c6;"></span>TypeScript</span>
+        <span class="stars">★ 9,791</span>
+        <span class="today">+1,618 today</span>
+        <span>⑂ 1,250</span>
+        <span>◉ 32 open issues</span>
+        <span>AGPL-3.0</span>
+        
+      </div>
+      
+    </div>
+  </article>
+  
+</section>
+
+
+<section class="dev-list">
+  <div class="sec-head">
+    <h2>今日热门开发者</h2>
+    <span class="sec-sub">来源 <a href="https://github.com/trending/developers?since=daily">Trending Developers</a></span>
+  </div>
+  <div class="dev-grid">
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/37423678?s=96&v=4" alt="@kevaundray" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/kevaundray">kevaundray</a></div>
+        <div class="dev-user">@kevaundray</div>
+        
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/16256802?s=96&v=4" alt="@hiyouga" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/hiyouga">Yaowei Zheng</a></div>
+        <div class="dev-user">@hiyouga</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/hiyouga/LlamaFactory">hiyouga/LlamaFactory</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/243035832?s=96&v=4" alt="@lidge-jun" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/lidge-jun">JUN</a></div>
+        <div class="dev-user">@lidge-jun</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/lidge-jun/opencodex">lidge-jun/opencodex</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/253313177?s=96&v=4" alt="@pacocartones" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/pacocartones">Paco Cartones</a></div>
+        <div class="dev-user">@pacocartones</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/pacocartones/free-llm-api-hub">pacocartones/free-llm-api-hub</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/9414763?s=96&v=4" alt="@DeanChensj" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/DeanChensj">Shangjie Chen</a></div>
+        <div class="dev-user">@DeanChensj</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/DeanChensj/jiangshan-map">DeanChensj/jiangshan-map</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/99616188?s=96&v=4" alt="@vshulcz" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/vshulcz">Vlad Shulcz</a></div>
+        <div class="dev-user">@vshulcz</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/vshulcz/deja-vu">vshulcz/deja-vu</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/26101719?s=96&v=4" alt="@Wei-Shaw" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/Wei-Shaw">Wesley Liddick</a></div>
+        <div class="dev-user">@Wei-Shaw</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/Wei-Shaw/sub2api">Wei-Shaw/sub2api</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/130929?s=96&v=4" alt="@hrydgard" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/hrydgard">Henrik Rydgård</a></div>
+        <div class="dev-user">@hrydgard</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/hrydgard/ppsspp">hrydgard/ppsspp</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/268149062?s=96&v=4" alt="@ccch1mneyyy" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/ccch1mneyyy">Chimney</a></div>
+        <div class="dev-user">@ccch1mneyyy</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/454862?s=96&v=4" alt="@MervinPraison" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/MervinPraison">Mervin Praison</a></div>
+        <div class="dev-user">@MervinPraison</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/MervinPraison/PraisonAI">MervinPraison/PraisonAI</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/13103045?s=96&v=4" alt="@777genius" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/777genius">Илия</a></div>
+        <div class="dev-user">@777genius</div>
+        <div class="dev-repo">🔥 <a href="https://github.com/777genius/agent-teams-ai">777genius/agent-teams-ai</a></div>
+      </div>
+    </div>
+    
+    <div class="dev-card">
+      <img class="dev-avatar" src="https://avatars.githubusercontent.com/u/64162682?s=96&v=4" alt="@dsfaccini" loading="lazy">
+      <div class="dev-info">
+        <div class="dev-name"><a href="https://github.com/dsfaccini">David SF</a></div>
+        <div class="dev-user">@dsfaccini</div>
+        
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+
+
+<section class="insights">
+  <div class="sec-head">
+    <h2>数据洞察</h2>
+    <span class="sec-sub">基于 58 期历史存档自动计算</span>
+  </div>
+  <div class="insight-grid">
+    
+    <div class="insight-col">
+      <h3>近 7 日 Star 增长 Top5</h3>
+      <ol class="insight-list">
+        <li><span class="i-name">magnitudedev/magnitude</span><span class="i-val">+4,887</span></li><li><span class="i-name">langbot-app/LangBot</span><span class="i-val">+3,020</span></li><li><span class="i-name">Niko1221/Strata</span><span class="i-val">+2,840</span></li><li><span class="i-name">RinDig/icm-architect</span><span class="i-val">+2,824</span></li><li><span class="i-name">BitterSecurity/Decepticon</span><span class="i-val">+2,382</span></li>
+      </ol>
+    </div>
+    
+    
+    <div class="insight-col">
+      <h3>近 7 日新增 Star 合计 Top5</h3>
+      <ol class="insight-list">
+        <li><span class="i-name">magnitudedev/magnitude</span><span class="i-val">+5,774</span></li><li><span class="i-name">RinDig/icm-architect</span><span class="i-val">+5,725</span></li><li><span class="i-name">hindsightai/hindsight</span><span class="i-val">+5,087</span></li><li><span class="i-name">Niko1221/Strata</span><span class="i-val">+4,022</span></li><li><span class="i-name">langbot-app/LangBot</span><span class="i-val">+3,580</span></li>
+      </ol>
+    </div>
+    
+    
+    <div class="insight-col">
+      <h3>连续上榜 Top5</h3>
+      <ol class="insight-list">
+        <li><span class="i-name">mksglu/context-mode</span><span class="i-val">4 天</span></li><li><span class="i-name">langbot-app/LangBot</span><span class="i-val">4 天</span></li><li><span class="i-name">zed-industries/gpui</span><span class="i-val">3 天</span></li><li><span class="i-name">koala73/worldmonitor</span><span class="i-val">3 天</span></li><li><span class="i-name">cloudflare/security-audit-skill</span><span class="i-val">2 天</span></li>
+      </ol>
+    </div>
+    
+  </div>
+</section>
+
+
+<section class="archive-block">
+  <div class="arch-head">
+    <h2>往期回顾</h2>
+    <a class="arch-all" href="../archive/">查看全部归档 →</a>
+  </div>
+  
+  <ul class="arch-list">
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-12.html">2026-12-12</a>
+      <span class="arch-top">榜首 mksglu/context-mode</span>
+      <span class="arch-count">15 个项目</span>
+    </li>
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-11.html">2026-12-11</a>
+      <span class="arch-top">榜首 langbot-app/LangBot</span>
+      <span class="arch-count">12 个项目</span>
+    </li>
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-10.html">2026-12-10</a>
+      <span class="arch-top">榜首 magnitudedev/magnitude</span>
+      <span class="arch-count">12 个项目</span>
+    </li>
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-09.html">2026-12-09</a>
+      <span class="arch-top">榜首 ChromeDevTools/chrome-devtools-mcp</span>
+      <span class="arch-count">21 个项目</span>
+    </li>
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-08.html">2026-12-08</a>
+      <span class="arch-top">榜首 RinDig/icm-architect</span>
+      <span class="arch-count">16 个项目</span>
+    </li>
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-07.html">2026-12-07</a>
+      <span class="arch-top">榜首 Niko1221/Strata</span>
+      <span class="arch-count">12 个项目</span>
+    </li>
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-06.html">2026-12-06</a>
+      <span class="arch-top">榜首 Infisical/infisical</span>
+      <span class="arch-count">14 个项目</span>
+    </li>
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-05.html">2026-12-05</a>
+      <span class="arch-top">榜首 mattpocock/skills</span>
+      <span class="arch-count">10 个项目</span>
+    </li>
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-04.html">2026-12-04</a>
+      <span class="arch-top">榜首 elementalsouls/Claude-BugHunter</span>
+      <span class="arch-count">16 个项目</span>
+    </li>
+    
+    <li>
+      <a class="arch-date" href="../archive/2026-12-03.html">2026-12-03</a>
+      <span class="arch-top">榜首 elementalsouls/Claude-BugHunter</span>
+      <span class="arch-count">16 个项目</span>
+    </li>
+    
+  </ul>
+  
+</section>
+
+<footer class="site-foot">
+  <div>由 GitHub Actions 每日 01:00（北京时间）自动生成 · 榜单数量以 GitHub Trending 实际返回为准</div>
+</footer>
+
+</main>
+</body>
+</html>
