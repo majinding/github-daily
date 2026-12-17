@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17 07:18:40 (UTC+8)",
+  "generated_at": "2026-12-17 08:00:26 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 12,
   "repos": [
@@ -10,9 +10,9 @@
       "description": "OpenAI Plugins",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 10040,
+      "stars": 10068,
       "stars_today": 621,
-      "forks": 1258,
+      "forks": 1249,
       "built_by": 5,
       "open_issues": 96,
       "topics": [],
@@ -30,11 +30,11 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 2577,
+      "stars": 2597,
       "stars_today": 830,
-      "forks": 292,
+      "forks": 282,
       "built_by": 5,
-      "open_issues": 264,
+      "open_issues": 265,
       "topics": [
         "artcraft",
         "gpui",
@@ -55,11 +55,11 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 108496,
+      "stars": 108528,
       "stars_today": 2126,
-      "forks": 10213,
+      "forks": 10135,
       "built_by": 5,
-      "open_issues": 333,
+      "open_issues": 330,
       "topics": [
         "agent-skills",
         "ai",
@@ -85,10 +85,10 @@
       "homepage": "https://hyperframes.studio",
       "license": "Apache-2.0",
       "created_at": "2026-03-10T01:51:06Z",
-      "pushed_at": "2026-12-16T23:18:31Z",
+      "pushed_at": "2026-12-17T00:00:20Z",
       "rank": 3,
       "language_color": "#3178c6",
-      "description_zh": "开源 AI 视频编辑器：编辑您自己的素材，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。"
+      "description_zh": "开源 AI 视频编辑器：剪辑自己的素材，或使用 Claude Code、Codex 或免费 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 开发。"
     },
     {
       "full_name": "shanraisshan/claude-code-best-practice",
@@ -96,9 +96,9 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "description_source": "github",
       "language": "HTML",
-      "stars": 71231,
+      "stars": 71256,
       "stars_today": 899,
-      "forks": 7019,
+      "forks": 7020,
       "built_by": 4,
       "open_issues": 59,
       "topics": [
@@ -129,7 +129,7 @@
       "pushed_at": "2026-12-16T06:33:30Z",
       "rank": 4,
       "language_color": "#e34c26",
-      "description_zh": "从氛围编程到智能体工程——熟能生巧，让 Claude 完美。"
+      "description_zh": "从氛围编码到智能体工程 - 实践让 Claude 臻于完美"
     },
     {
       "full_name": "mattpocock/skills",
@@ -137,9 +137,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 349539,
+      "stars": 349556,
       "stars_today": 1313,
-      "forks": 29681,
+      "forks": 29662,
       "built_by": 3,
       "open_issues": 228,
       "topics": [],
@@ -149,7 +149,7 @@
       "pushed_at": "2026-12-16T08:07:36Z",
       "rank": 5,
       "language_color": "#89e051",
-      "description_zh": "面向真实工程师的技能。直接来自我的 .agents 目录。"
+      "description_zh": "为真实工程师准备的技能。直接来自我的 .agents 目录。"
     },
     {
       "full_name": "BitterSecurity/Decepticon",
@@ -157,11 +157,11 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_source": "github",
       "language": "Python",
-      "stars": 17856,
+      "stars": 17896,
       "stars_today": 2615,
-      "forks": 3132,
+      "forks": 3095,
       "built_by": 4,
-      "open_issues": 89,
+      "open_issues": 91,
       "topics": [
         "agent",
         "ai",
@@ -179,10 +179,10 @@
       "homepage": "https://decepticon.red",
       "license": "Apache-2.0",
       "created_at": "2025-06-06T12:55:02Z",
-      "pushed_at": "2026-12-16T23:13:48Z",
+      "pushed_at": "2026-12-16T23:58:54Z",
       "rank": 6,
       "language_color": "#3572A5",
-      "description_zh": "用于红队的自主黑客智能体"
+      "description_zh": "面向红队的自主渗透测试智能体"
     },
     {
       "full_name": "Zaneris/passenger",
@@ -190,11 +190,11 @@
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "description_source": "github",
       "language": "C#",
-      "stars": 1876,
+      "stars": 1883,
       "stars_today": 521,
       "forks": 136,
       "built_by": 5,
-      "open_issues": 159,
+      "open_issues": 160,
       "topics": [
         "avalonia",
         "csharp",
@@ -211,7 +211,7 @@
       "pushed_at": "2026-12-16T16:30:52Z",
       "rank": 7,
       "language_color": "#178600",
-      "description_zh": "一个开源的 C# 和 .NET IDE，基于 Avalonia 构建，适用于 Windows、macOS 和 Linux：提供由 Roslyn 驱动的编辑器、自带支持热重载的调试器、CPU 和内存分析器、用于 Avalonia 和 WPF 的 XAML 工具，以及用于编码智能体的 MCP 服务器。"
+      "description_zh": "一个面向 C# 和 .NET 的开源 IDE，基于 Avalonia 构建，支持 Windows、macOS 和 Linux：具备由 Roslyn 驱动的编辑器、自带支持热重载的调试器、CPU 和内存分析器、用于 Avalonia 和 WPF 的 XAML 工具，以及供编码智能体使用的 MCP 服务器。"
     },
     {
       "full_name": "horizon-rust/horizon",
@@ -219,11 +219,11 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 14793,
+      "stars": 14805,
       "stars_today": 1040,
-      "forks": 2602,
+      "forks": 2517,
       "built_by": 5,
-      "open_issues": 1256,
+      "open_issues": 1254,
       "topics": [
         "game-engine",
         "gamedev",
@@ -239,10 +239,10 @@
       "homepage": "https://playhorizon.dev",
       "license": "",
       "created_at": "2026-10-03T17:08:48Z",
-      "pushed_at": "2026-12-16T23:16:29Z",
+      "pushed_at": "2026-12-16T23:39:04Z",
       "rank": 8,
       "language_color": "#dea584",
-      "description_zh": "用 Rust 重写的 Minecraft 26.3。"
+      "description_zh": "使用 Rust 重写的 Minecraft 26.3。"
     },
     {
       "full_name": "jamwithai/production-agentic-rag-course",
@@ -250,7 +250,7 @@
       "description": "<div align=\"center\" <h3 A Learner-Focused Journey into Production RAG Systems</h3 <p Learn to build modern AI systems from the ground up through hands-on implementation</p <p Master the most in-demand AI engineering skills: <strong RAG (Retrieval-Augmented Generation)</strong </p </div <p ...",
       "description_source": "readme",
       "language": "Python",
-      "stars": 10876,
+      "stars": 10883,
       "stars_today": 170,
       "forks": 2352,
       "built_by": 2,
@@ -262,7 +262,7 @@
       "pushed_at": "2026-06-05T07:23:49Z",
       "rank": 9,
       "language_color": "#3572A5",
-      "description_zh": "<div align=\"center\" <h3 学习者视角深入生产级 RAG 系统之旅 </h3 <p 通过动手实施，从零开始学习构建现代 AI 系统 </p <p 掌握最紧缺的 AI 工程技能：<strong RAG (检索增强生成) </strong </p </div <p ..."
+      "description_zh": "<div align=\"center\" <h3 一段面向学习者、深入生产级 RAG 系统的旅程 </h3 <p 通过动手实施，学习从零构建现代 AI 系统 </p <p 掌握最抢手的 AI 工程技能：<strong RAG（检索增强生成）</strong </p </div <p ..."
     },
     {
       "full_name": "vllm-project/vllm-ascend",
@@ -270,7 +270,7 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "description_source": "github",
       "language": "Python",
-      "stars": 3351,
+      "stars": 3357,
       "stars_today": 6,
       "forks": 3055,
       "built_by": 5,
@@ -291,7 +291,7 @@
       "pushed_at": "2026-12-16T16:42:44Z",
       "rank": 10,
       "language_color": "#3572A5",
-      "description_zh": "社区维护的华为昇腾 vLLM 硬件插件"
+      "description_zh": "社区维护的 vLLM 华为昇腾硬件插件"
     },
     {
       "full_name": "aquasecurity/trivy",
@@ -299,7 +299,7 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "description_source": "github",
       "language": "Go",
-      "stars": 40466,
+      "stars": 40477,
       "stars_today": 77,
       "forks": 1063,
       "built_by": 4,
@@ -327,7 +327,7 @@
       "pushed_at": "2026-12-16T13:01:48Z",
       "rank": 11,
       "language_color": "#00ADD8",
-      "description_zh": "在容器、Kubernetes、代码仓库、云平台等环境中发现漏洞、错误配置、密钥及 SBOM"
+      "description_zh": "在容器、Kubernetes、代码仓库、云等环境中发现漏洞、配置错误、密钥及 SBOM"
     },
     {
       "full_name": "gofiber/fiber",
@@ -335,7 +335,7 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "description_source": "github",
       "language": "Go",
-      "stars": 40656,
+      "stars": 40666,
       "stars_today": 124,
       "forks": 2297,
       "built_by": 4,
@@ -363,7 +363,7 @@
       "pushed_at": "2026-12-16T17:59:35Z",
       "rank": 12,
       "language_color": "#00ADD8",
-      "description_zh": "⚡️ 受 Express 启发的 Go 语言 Web 框架"
+      "description_zh": "⚡️ 受 Express 启发、使用 Go 编写的 Web 框架"
     }
   ],
   "developers": [
