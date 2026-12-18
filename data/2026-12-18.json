@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18 04:53:23 (UTC+8)",
+  "generated_at": "2026-12-18 08:00:25 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 11,
   "repos": [
@@ -10,19 +10,19 @@
       "description": "OpenAI Plugins",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 11111,
-      "stars_today": 1238,
-      "forks": 1330,
+      "stars": 11216,
+      "stars_today": 1248,
+      "forks": 1338,
       "built_by": 5,
       "open_issues": 101,
       "topics": [],
       "homepage": "",
       "license": "",
       "created_at": "2026-03-04T21:52:32Z",
-      "pushed_at": "2026-12-17T20:16:30Z",
+      "pushed_at": "2026-12-17T23:29:53Z",
       "rank": 1,
       "language_color": "#f1e05a",
-      "description_zh": "OpenAI Plugins"
+      "description_zh": "OpenAI 插件"
     },
     {
       "full_name": "mattpocock/skills",
@@ -30,9 +30,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 350719,
-      "stars_today": 1341,
-      "forks": 29737,
+      "stars": 350822,
+      "stars_today": 1347,
+      "forks": 29743,
       "built_by": 3,
       "open_issues": 229,
       "topics": [],
@@ -42,7 +42,7 @@
       "pushed_at": "2026-12-17T12:00:34Z",
       "rank": 2,
       "language_color": "#89e051",
-      "description_zh": "面向真实工程师的技能库，直接源自我的 .agents 目录。"
+      "description_zh": "专为真实工程师打造的技能。直接来自我的 .agents 目录。"
     },
     {
       "full_name": "shanraisshan/claude-code-best-practice",
@@ -50,11 +50,11 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "description_source": "github",
       "language": "HTML",
-      "stars": 72364,
-      "stars_today": 1270,
-      "forks": 7094,
+      "stars": 72484,
+      "stars_today": 1265,
+      "forks": 7099,
       "built_by": 4,
-      "open_issues": 65,
+      "open_issues": 67,
       "topics": [
         "agentic-ai",
         "agentic-coding",
@@ -83,7 +83,7 @@
       "pushed_at": "2026-12-17T03:37:48Z",
       "rank": 3,
       "language_color": "#e34c26",
-      "description_zh": "从氛围编程（vibe coding）到智能体工程——熟能生巧，让 Claude 臻于完美。"
+      "description_zh": "从氛围编程到代理式工程——熟能生巧，让 Claude 臻于完美"
     },
     {
       "full_name": "google-gemini/gemini-skills",
@@ -91,9 +91,9 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "description_source": "github",
       "language": "Python",
-      "stars": 5881,
-      "stars_today": 242,
-      "forks": 637,
+      "stars": 5937,
+      "stars_today": 265,
+      "forks": 641,
       "built_by": 4,
       "open_issues": 21,
       "topics": [
@@ -107,7 +107,7 @@
       "pushed_at": "2026-12-17T10:10:29Z",
       "rank": 4,
       "language_color": "#3572A5",
-      "description_zh": "适用于 Gemini API、SDK 及模型/智能体交互的技能。"
+      "description_zh": "面向 Gemini API、SDK 及模型/代理交互的技能"
     },
     {
       "full_name": "danieldaeschle/rusty-teams",
@@ -115,11 +115,11 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 3019,
-      "stars_today": 669,
-      "forks": 322,
+      "stars": 3051,
+      "stars_today": 670,
+      "forks": 325,
       "built_by": 5,
-      "open_issues": 312,
+      "open_issues": 291,
       "topics": [
         "artcraft",
         "gpui",
@@ -129,10 +129,10 @@
       "homepage": "http://rusty-teams.app/",
       "license": "MIT",
       "created_at": "2026-10-07T16:00:48Z",
-      "pushed_at": "2026-12-17T19:04:54Z",
+      "pushed_at": "2026-12-17T23:56:50Z",
       "rank": 5,
       "language_color": "#dea584",
-      "description_zh": "一款快速的、原生的 Microsoft Teams 聊天客户端。"
+      "description_zh": "一款快速、原生的 Microsoft Teams 聊天客户端。"
     },
     {
       "full_name": "gofiber/fiber",
@@ -140,11 +140,11 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "description_source": "github",
       "language": "Go",
-      "stars": 40934,
-      "stars_today": 388,
-      "forks": 2249,
+      "stars": 40963,
+      "stars_today": 385,
+      "forks": 2250,
       "built_by": 4,
-      "open_issues": 21,
+      "open_issues": 20,
       "topics": [
         "express",
         "expressjs",
@@ -165,10 +165,10 @@
       "homepage": "https://gofiber.io",
       "license": "MIT",
       "created_at": "2020-01-16T03:59:20Z",
-      "pushed_at": "2026-12-17T08:34:14Z",
+      "pushed_at": "2026-12-17T21:38:51Z",
       "rank": 6,
       "language_color": "#00ADD8",
-      "description_zh": "⚡️ 受 Express 启发、使用 Go 编写的 Web 框架。"
+      "description_zh": "⚡️ 一个受 Express 启发、使用 Go 编写的 Web 框架"
     },
     {
       "full_name": "commaai/openpilot",
@@ -176,11 +176,11 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "description_source": "github",
       "language": "Python",
-      "stars": 65225,
-      "stars_today": 264,
-      "forks": 11570,
+      "stars": 65303,
+      "stars_today": 218,
+      "forks": 11575,
       "built_by": 5,
-      "open_issues": 212,
+      "open_issues": 211,
       "topics": [
         "advanced-driver-assistance-systems",
         "driver-assistance-systems",
@@ -189,10 +189,10 @@
       "homepage": "https://comma.ai/openpilot",
       "license": "MIT",
       "created_at": "2016-11-24T01:33:30Z",
-      "pushed_at": "2026-12-17T20:49:30Z",
+      "pushed_at": "2026-12-17T23:33:49Z",
       "rank": 7,
       "language_color": "#3572A5",
-      "description_zh": "openpilot 是一个机器人操作系统。目前，它可为 300 多款支持的车型升级驾驶员辅助系统。"
+      "description_zh": "openpilot 是一个机器人操作系统。目前，它可升级 300 多款支持车型的车载驾驶辅助系统。"
     },
     {
       "full_name": "aquasecurity/trivy",
@@ -200,9 +200,9 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "description_source": "github",
       "language": "Go",
-      "stars": 40774,
-      "stars_today": 366,
-      "forks": 1078,
+      "stars": 40801,
+      "stars_today": 369,
+      "forks": 1081,
       "built_by": 4,
       "open_issues": 384,
       "topics": [
@@ -228,7 +228,7 @@
       "pushed_at": "2026-12-17T14:50:08Z",
       "rank": 8,
       "language_color": "#00ADD8",
-      "description_zh": "在容器、Kubernetes、代码仓库、云平台等环境中查找漏洞、错误配置、敏感信息以及软件物料清单（SBOM）。"
+      "description_zh": "在容器、Kubernetes、代码仓库、云环境及更多领域中查找漏洞、错误配置、敏感信息和软件物料清单（SBOM）"
     },
     {
       "full_name": "Zaneris/passenger",
@@ -236,11 +236,11 @@
       "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
       "description_source": "github",
       "language": "C#",
-      "stars": 2137,
-      "stars_today": 388,
-      "forks": 150,
+      "stars": 2150,
+      "stars_today": 386,
+      "forks": 151,
       "built_by": 5,
-      "open_issues": 187,
+      "open_issues": 182,
       "topics": [
         "avalonia",
         "csharp",
@@ -254,10 +254,10 @@
       "homepage": "https://passenger-ide.net",
       "license": "MIT",
       "created_at": "2026-10-11T23:52:13Z",
-      "pushed_at": "2026-12-17T20:05:00Z",
+      "pushed_at": "2026-12-17T23:11:06Z",
       "rank": 9,
       "language_color": "#178600",
-      "description_zh": "一款针对 Windows、macOS 和 Linux 上 C# 和 .NET 开发的免费开源 IDE：支持回溯调试、热重载（Hot Reload）、CPU 和内存分析器、数据库工具、XAML 实时预览、Godot 游戏开发、Aspire 和容器，以及可供 AI 编码智能体使用的工具。"
+      "description_zh": "一款免费、开源的 C# 和 .NET IDE，适用于 Windows、macOS 和 Linux：支持回溯调试、热重载、CPU 和内存分析器、数据库工具、XAML 实时预览、Godot 游戏、Aspire 和容器，以及可供 AI 编码代理使用的工具。"
     },
     {
       "full_name": "BitterSecurity/Decepticon",
@@ -265,9 +265,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_source": "github",
       "language": "Python",
-      "stars": 19030,
-      "stars_today": 1432,
-      "forks": 3231,
+      "stars": 19155,
+      "stars_today": 1419,
+      "forks": 3246,
       "built_by": 4,
       "open_issues": 85,
       "topics": [
@@ -290,7 +290,7 @@
       "pushed_at": "2026-12-17T20:45:53Z",
       "rank": 10,
       "language_color": "#3572A5",
-      "description_zh": "用于红队演练的自主渗透测试智能体。"
+      "description_zh": "用于红队行动自主黑客代理"
     },
     {
       "full_name": "obra/superpowers",
@@ -298,11 +298,11 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 339720,
-      "stars_today": 576,
-      "forks": 30253,
+      "stars": 339774,
+      "stars_today": 571,
+      "forks": 30257,
       "built_by": 5,
-      "open_issues": 239,
+      "open_issues": 241,
       "topics": [
         "ai",
         "brainstorming",
@@ -316,10 +316,10 @@
       "homepage": "",
       "license": "MIT",
       "created_at": "2025-10-09T19:45:18Z",
-      "pushed_at": "2026-12-16T18:56:55Z",
+      "pushed_at": "2026-12-17T23:58:22Z",
       "rank": 11,
       "language_color": "#89e051",
-      "description_zh": "一个行之有效的智能体技能框架与软件开发方法论。"
+      "description_zh": "一套行之有效的 Agentic 技能框架及软件开发方法论。"
     }
   ],
   "developers": [
