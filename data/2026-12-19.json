@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 04:54:53 (UTC+8)",
+  "generated_at": "2026-12-19 08:00:49 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 13,
   "repos": [
@@ -10,9 +10,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 351932,
-      "stars_today": 1242,
-      "forks": 29844,
+      "stars": 352022,
+      "stars_today": 1243,
+      "forks": 29848,
       "built_by": 3,
       "open_issues": 229,
       "topics": [],
@@ -22,7 +22,7 @@
       "pushed_at": "2026-12-18T14:01:40Z",
       "rank": 1,
       "language_color": "#89e051",
-      "description_zh": "专为真实工程师打造的技能，直接取自我的 .agents 目录。"
+      "description_zh": "真实工程师的技能。直接来自我的 .agents 目录。"
     },
     {
       "full_name": "Leonxlnx/cinetic",
@@ -30,9 +30,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 3858,
-      "stars_today": 768,
-      "forks": 265,
+      "stars": 3991,
+      "stars_today": 677,
+      "forks": 273,
       "built_by": 4,
       "open_issues": 10,
       "topics": [
@@ -49,7 +49,7 @@
       "pushed_at": "2026-12-16T16:54:37Z",
       "rank": 2,
       "language_color": "#3178c6",
-      "description_zh": "由编码智能体主导，通过代码生成电影级启动影片与动态设计。"
+      "description_zh": "由代码驱动，由你的编码代理执导的影院级启动影片与动态设计。"
     },
     {
       "full_name": "openai/plugins",
@@ -57,9 +57,9 @@
       "description": "OpenAI Plugins",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 11943,
-      "stars_today": 1117,
-      "forks": 1400,
+      "stars": 11991,
+      "stars_today": 1136,
+      "forks": 1401,
       "built_by": 5,
       "open_issues": 111,
       "topics": [],
@@ -77,8 +77,8 @@
       "description": "The PHP Interpreter",
       "description_source": "github",
       "language": "C",
-      "stars": 41971,
-      "stars_today": 41,
+      "stars": 41979,
+      "stars_today": 24,
       "forks": 8563,
       "built_by": 5,
       "open_issues": 2505,
@@ -86,7 +86,7 @@
       "homepage": "https://www.php.net",
       "license": "BSD-3-Clause",
       "created_at": "2011-06-16T01:52:25Z",
-      "pushed_at": "2026-12-18T20:39:53Z",
+      "pushed_at": "2026-12-18T22:36:40Z",
       "rank": 4,
       "language_color": "#555555",
       "description_zh": "PHP 解释器"
@@ -97,9 +97,9 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "description_source": "github",
       "language": "Python",
-      "stars": 6526,
-      "stars_today": 711,
-      "forks": 675,
+      "stars": 6566,
+      "stars_today": 718,
+      "forks": 676,
       "built_by": 4,
       "open_issues": 23,
       "topics": [
@@ -113,7 +113,7 @@
       "pushed_at": "2026-12-18T16:38:38Z",
       "rank": 5,
       "language_color": "#3572A5",
-      "description_zh": "适用于 Gemini API、SDK 以及模型/智能体交互的技能"
+      "description_zh": "Gemini API、SDK 及模型/代理交互的技能"
     },
     {
       "full_name": "commaai/openpilot",
@@ -121,11 +121,11 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "description_source": "github",
       "language": "Python",
-      "stars": 65783,
-      "stars_today": 715,
-      "forks": 11611,
+      "stars": 65831,
+      "stars_today": 719,
+      "forks": 11615,
       "built_by": 5,
-      "open_issues": 222,
+      "open_issues": 234,
       "topics": [
         "advanced-driver-assistance-systems",
         "driver-assistance-systems",
@@ -137,7 +137,7 @@
       "pushed_at": "2026-12-18T19:55:10Z",
       "rank": 6,
       "language_color": "#3572A5",
-      "description_zh": "openpilot 是一个机器人操作系统。目前，它为 300 多款受支持车型升级驾驶辅助系统。"
+      "description_zh": "openpilot 是一个机器人操作系统。目前，它为 300 多款受支持的汽车升级驾驶辅助系统。"
     },
     {
       "full_name": "shanraisshan/claude-code-best-practice",
@@ -145,9 +145,9 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "description_source": "github",
       "language": "HTML",
-      "stars": 73410,
-      "stars_today": 1179,
-      "forks": 7137,
+      "stars": 73551,
+      "stars_today": 1184,
+      "forks": 7143,
       "built_by": 4,
       "open_issues": 74,
       "topics": [
@@ -178,7 +178,7 @@
       "pushed_at": "2026-12-18T06:33:30Z",
       "rank": 7,
       "language_color": "#e34c26",
-      "description_zh": "从氛围编程到智能体工程——熟能生巧，让 claude 趋于完美"
+      "description_zh": "从氛围编程到代理工程——练习让 Claude 趋于完美"
     },
     {
       "full_name": "obra/superpowers",
@@ -186,9 +186,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 340378,
-      "stars_today": 715,
-      "forks": 30299,
+      "stars": 340426,
+      "stars_today": 712,
+      "forks": 30301,
       "built_by": 5,
       "open_issues": 241,
       "topics": [
@@ -207,7 +207,7 @@
       "pushed_at": "2026-12-18T17:52:18Z",
       "rank": 8,
       "language_color": "#89e051",
-      "description_zh": "一套行之有效的智能体技能框架及软件开发方法论。"
+      "description_zh": "一个行之有效的代理技能框架与软件开发方法论。"
     },
     {
       "full_name": "unitycatalog/unitycatalog",
@@ -215,11 +215,11 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "description_source": "github",
       "language": "Java",
-      "stars": 3931,
-      "stars_today": 112,
-      "forks": 752,
+      "stars": 4005,
+      "stars_today": 68,
+      "forks": 753,
       "built_by": 5,
-      "open_issues": 560,
+      "open_issues": 557,
       "topics": [
         "apache-iceberg",
         "apache-spark",
@@ -231,10 +231,10 @@
       "homepage": "https://unitycatalog.io/",
       "license": "Apache-2.0",
       "created_at": "2024-06-13T14:39:25Z",
-      "pushed_at": "2026-12-18T19:16:59Z",
+      "pushed_at": "2026-12-18T23:11:34Z",
       "rank": 9,
       "language_color": "#b07219",
-      "description_zh": "开放的多模态数据与 AI 目录"
+      "description_zh": "面向数据与 AI 的开放多模态目录"
     },
     {
       "full_name": "fastrepl/anarlog",
@@ -242,9 +242,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 10487,
-      "stars_today": 16,
-      "forks": 882,
+      "stars": 10550,
+      "stars_today": 24,
+      "forks": 884,
       "built_by": 4,
       "open_issues": 22,
       "topics": [
@@ -265,10 +265,10 @@
       "homepage": "https://anarlog.so",
       "license": "MIT",
       "created_at": "2024-12-09T02:51:21Z",
-      "pushed_at": "2026-12-18T19:41:46Z",
+      "pushed_at": "2026-12-18T22:14:54Z",
       "rank": 10,
       "language_color": "#dea584",
-      "description_zh": "开源、本地优先的 AI 记事本，适用于私密会议。无机器人干扰，基于本地 SQLite，支持 BYOK 及原生 Rust/GPUI，是 Granola 的替代方案。"
+      "description_zh": "开源、本地优先的私密会议 AI 笔记工具。无机器人干扰、本地 SQLite、自带密钥（BYOK）以及基于 Rust/GPUI 的原生替代方案，对标 Granola。"
     },
     {
       "full_name": "aquasecurity/trivy",
@@ -276,11 +276,11 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "description_source": "github",
       "language": "Go",
-      "stars": 41064,
-      "stars_today": 320,
-      "forks": 1089,
+      "stars": 41092,
+      "stars_today": 323,
+      "forks": 1090,
       "built_by": 4,
-      "open_issues": 383,
+      "open_issues": 384,
       "topics": [
         "containers",
         "devsecops",
@@ -304,7 +304,7 @@
       "pushed_at": "2026-12-18T12:14:29Z",
       "rank": 11,
       "language_color": "#00ADD8",
-      "description_zh": "在容器、Kubernetes、代码仓库、云环境中检测漏洞、错误配置、密钥及 SBOM"
+      "description_zh": "在容器、Kubernetes、代码仓库、云平台等环境中查找漏洞、错误配置、敏感信息以及软件物料清单（SBOM）"
     },
     {
       "full_name": "vllm-project/vllm-ascend",
@@ -312,8 +312,8 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "description_source": "github",
       "language": "Python",
-      "stars": 3499,
-      "stars_today": 30,
+      "stars": 3506,
+      "stars_today": 22,
       "forks": 3081,
       "built_by": 5,
       "open_issues": 5789,
@@ -333,7 +333,7 @@
       "pushed_at": "2026-12-18T15:47:53Z",
       "rank": 12,
       "language_color": "#3572A5",
-      "description_zh": "面向华为 Ascend 的 vLLM 社区维护硬件插件"
+      "description_zh": "面向华为昇腾（Ascend）平台的 vLLM 社区维护硬件插件"
     },
     {
       "full_name": "NVIDIA/physicsnemo",
@@ -341,11 +341,11 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "description_source": "github",
       "language": "Python",
-      "stars": 3786,
-      "stars_today": 37,
-      "forks": 890,
+      "stars": 3810,
+      "stars_today": 38,
+      "forks": 892,
       "built_by": 5,
-      "open_issues": 153,
+      "open_issues": 157,
       "topics": [
         "cfd",
         "deep-learning",
@@ -364,10 +364,10 @@
       "homepage": "https://developer.nvidia.com/physicsnemo",
       "license": "Apache-2.0",
       "created_at": "2023-01-26T20:34:45Z",
-      "pushed_at": "2026-12-18T20:20:47Z",
+      "pushed_at": "2026-12-18T23:00:36Z",
       "rank": 13,
       "language_color": "#3572A5",
-      "description_zh": "PhysicsNeMo 是一个用于研究、实现、训练和部署先进 Physics-AI 模型的开源框架"
+      "description_zh": "PhysicsNeMo 是一个开源框架，用于研究、实现、训练和部署最先进的物理 AI 模型"
     }
   ],
   "developers": [
