@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20 04:00:08 (UTC+8)",
+  "generated_at": "2026-12-20 08:00:26 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 14,
   "repos": [
@@ -10,11 +10,11 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "description_source": "github",
       "language": "Python",
-      "stars": 2768,
-      "stars_today": 329,
-      "forks": 275,
+      "stars": 2921,
+      "stars_today": 351,
+      "forks": 281,
       "built_by": 5,
-      "open_issues": 43,
+      "open_issues": 42,
       "topics": [
         "3dmm",
         "digital-human",
@@ -24,10 +24,10 @@
       "homepage": "https://google.github.io/GNM/",
       "license": "Apache-2.0",
       "created_at": "2026-03-23T14:54:38Z",
-      "pushed_at": "2026-12-19T19:05:52Z",
+      "pushed_at": "2026-12-19T22:03:04Z",
       "rank": 1,
       "language_color": "#3572A5",
-      "description_zh": "以 GNM Head 为起点的参数化人体模型与感知技术栈的开源生态系统。"
+      "description_zh": "一个开放生态，涵盖参数化人体模型与感知技术栈，从 GNM Head 起步。"
     },
     {
       "full_name": "Leonxlnx/cinetic",
@@ -35,9 +35,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 5101,
+      "stars": 5283,
       "stars_today": 1319,
-      "forks": 326,
+      "forks": 336,
       "built_by": 4,
       "open_issues": 14,
       "topics": [
@@ -51,10 +51,10 @@
       "homepage": "",
       "license": "MIT",
       "created_at": "2026-09-28T22:57:22Z",
-      "pushed_at": "2026-12-16T16:54:37Z",
+      "pushed_at": "2026-12-19T21:40:49Z",
       "rank": 2,
       "language_color": "#3178c6",
-      "description_zh": "由你的编码智能体导演的代码驱动电影级发布影片与动态设计。"
+      "description_zh": "通过代码生成电影级发布影片与动态设计，由您的编程智能体执导。"
     },
     {
       "full_name": "sickn33/agentic-awesome-skills",
@@ -62,11 +62,11 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "description_source": "github",
       "language": "Python",
-      "stars": 52056,
-      "stars_today": 83,
-      "forks": 7587,
+      "stars": 52140,
+      "stars_today": 91,
+      "forks": 7594,
       "built_by": 4,
-      "open_issues": 6,
+      "open_issues": 9,
       "topics": [
         "agent-skills",
         "agentic-skills",
@@ -92,10 +92,10 @@
       "homepage": "https://aaskills.tech/",
       "license": "MIT",
       "created_at": "2026-01-14T17:48:09Z",
-      "pushed_at": "2026-12-19T17:40:11Z",
+      "pushed_at": "2026-12-19T23:18:09Z",
       "rank": 3,
       "language_color": "#3572A5",
-      "description_zh": "面向 Claude Code、Codex、Cursor 和 Gemini CLI 的 3,823+ 可复用 AI 智能体技能。AAS Core 支持本地目录发现、智能体自主选择及计划预览，提供 CLI、MCP 和插件。"
+      "description_zh": "为 Claude Code、Codex、Cursor 和 Gemini CLI 提供的 3823+ 可复用 AI 智能体技能。AAS Core 新增本地目录发现、智能体自主选择及计划预览功能。支持 CLI、MCP 和插件。"
     },
     {
       "full_name": "HiveForensics-AI/knolo-core",
@@ -103,11 +103,11 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 399,
-      "stars_today": 12,
-      "forks": 266,
+      "stars": 446,
+      "stars_today": 21,
+      "forks": 268,
       "built_by": 5,
-      "open_issues": 1079,
+      "open_issues": 1090,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -133,7 +133,7 @@
       "pushed_at": "2026-12-19T19:53:41Z",
       "rank": 4,
       "language_color": "#f1e05a",
-      "description_zh": "AI 智能体用于相互共享知识的开放框架。将知识打包为便携式、可验证的知识映像（Knowledge Image），通过摘要（digest）进行固定，经由 MCP 在本地挂载，并证明所用内容。本地优先、确定性高，无需向量数据库。"
+      "description_zh": "AI 智能体用于相互共享知识的开放框架。将知识封装为便携且可验证的 Knowledge Image，通过摘要固定版本，通过 MCP 在本地挂载，并证明所使用的内容。本地优先，确定性高，无需向量数据库。"
     },
     {
       "full_name": "mattpocock/skills",
@@ -141,10 +141,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 352915,
+      "stars": 353049,
       "stars_today": 1170,
-      "forks": 29923,
-      "built_by": 3,
+      "forks": 29930,
+      "built_by": 4,
       "open_issues": 230,
       "topics": [],
       "homepage": "https://aihero.dev/skills",
@@ -153,7 +153,7 @@
       "pushed_at": "2026-12-19T13:36:11Z",
       "rank": 5,
       "language_color": "#89e051",
-      "description_zh": "真正工程师的技能。直接来自我的 .agents 目录。"
+      "description_zh": "专为真实工程师设计的技能。直接源自我的 .agents 目录。"
     },
     {
       "full_name": "commaai/openpilot",
@@ -161,11 +161,11 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "description_source": "github",
       "language": "Python",
-      "stars": 66141,
-      "stars_today": 383,
-      "forks": 11635,
+      "stars": 66194,
+      "stars_today": 382,
+      "forks": 11639,
       "built_by": 5,
-      "open_issues": 233,
+      "open_issues": 235,
       "topics": [
         "advanced-driver-assistance-systems",
         "driver-assistance-systems",
@@ -174,10 +174,10 @@
       "homepage": "https://comma.ai/openpilot",
       "license": "MIT",
       "created_at": "2016-11-24T01:33:30Z",
-      "pushed_at": "2026-12-19T19:55:18Z",
+      "pushed_at": "2026-12-19T23:17:01Z",
       "rank": 6,
       "language_color": "#3572A5",
-      "description_zh": "openpilot 是机器人操作系统。目前，它为 300+ 款支持的汽车升级驾驶辅助系统。"
+      "description_zh": "openpilot 是一个机器人操作系统。目前，它升级了 300 多辆受支持车型的驾驶辅助系统。"
     },
     {
       "full_name": "fastrepl/anarlog",
@@ -185,11 +185,11 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 11002,
-      "stars_today": 598,
-      "forks": 900,
+      "stars": 11082,
+      "stars_today": 595,
+      "forks": 904,
       "built_by": 4,
-      "open_issues": 21,
+      "open_issues": 20,
       "topics": [
         "ai-notetaker",
         "byok",
@@ -208,10 +208,10 @@
       "homepage": "https://anarlog.so",
       "license": "MIT",
       "created_at": "2024-12-09T02:51:21Z",
-      "pushed_at": "2026-12-19T19:37:57Z",
+      "pushed_at": "2026-12-20T00:00:02Z",
       "rank": 7,
       "language_color": "#dea584",
-      "description_zh": "面向私人会议的开源、本地优先 AI 记事本。无机器人干扰，本地 SQLite 存储，自带密钥（BYOK），作为 Granola 的原生 Rust/GPUI 替代方案。"
+      "description_zh": "用于私密会议的开源、本地优先 AI 笔记应用。无机器人干扰，使用本地 SQLite，支持自带密钥（BYOK）及原生 Rust/GPUI，作为 Granola 的替代方案。"
     },
     {
       "full_name": "NVIDIA/physicsnemo",
@@ -219,9 +219,9 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "description_source": "github",
       "language": "Python",
-      "stars": 4074,
-      "stars_today": 305,
-      "forks": 906,
+      "stars": 4116,
+      "stars_today": 304,
+      "forks": 907,
       "built_by": 5,
       "open_issues": 157,
       "topics": [
@@ -245,7 +245,7 @@
       "pushed_at": "2026-12-19T18:06:23Z",
       "rank": 8,
       "language_color": "#3572A5",
-      "description_zh": "PhysicsNeMo 是一个用于研究、实现、训练和部署最先进物理 AI 模型的开源框架。"
+      "description_zh": "PhysicsNeMo 是一个开源框架，用于研究、实现、训练和部署最先进的物理 AI 模型。"
     },
     {
       "full_name": "antirez/ds4",
@@ -253,11 +253,11 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "description_source": "github",
       "language": "C",
-      "stars": 24822,
-      "stars_today": 95,
+      "stars": 24855,
+      "stars_today": 77,
       "forks": 2447,
       "built_by": 5,
-      "open_issues": 953,
+      "open_issues": 955,
       "topics": [],
       "homepage": "",
       "license": "MIT",
@@ -265,7 +265,7 @@
       "pushed_at": "2026-12-19T11:08:59Z",
       "rank": 9,
       "language_color": "#555555",
-      "description_zh": "支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎。"
+      "description_zh": "DeepSeek 4 Flash 和 PRO 的本地推理引擎，支持 Metal、CUDA 和 ROCm。"
     },
     {
       "full_name": "0x4m4/hexstrike-ai",
@@ -273,9 +273,9 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "description_source": "github",
       "language": "Python",
-      "stars": 15637,
-      "stars_today": 334,
-      "forks": 3255,
+      "stars": 15725,
+      "stars_today": 299,
+      "forks": 3262,
       "built_by": 2,
       "open_issues": 138,
       "topics": [
@@ -306,7 +306,7 @@
       "pushed_at": "2026-08-03T14:33:09Z",
       "rank": 10,
       "language_color": "#3572A5",
-      "description_zh": "HexStrike AI MCP Agents 是一个高级 MCP 服务器，允许 AI 智能体（Claude、GPT、Copilot 等）自主运行 150+ 网络安全工具，实现自动化渗透测试、漏洞发现、赏金漏洞自动化及安全研究。无缝连接 LLM 与真实的主动安全能力。"
+      "description_zh": "HexStrike AI MCP Agents 是一个高级 MCP 服务器，允许 AI 智能体（如 Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，用于自动化渗透测试、漏洞发现、赏金自动化和安全研究。无缝衔接大语言模型与真实的进攻型安全能力。"
     },
     {
       "full_name": "seemoo-lab/openhaystack",
@@ -314,9 +314,9 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "description_source": "github",
       "language": "Swift",
-      "stars": 14885,
-      "stars_today": 189,
-      "forks": 749,
+      "stars": 14941,
+      "stars_today": 128,
+      "forks": 751,
       "built_by": 5,
       "open_issues": 146,
       "topics": [
@@ -336,7 +336,7 @@
       "pushed_at": "2026-08-17T12:23:59Z",
       "rank": 11,
       "language_color": "#F05138",
-      "description_zh": "今天就可以打造你自己的 AirTags！一个通过 Apple 庞大的「查找」网络追踪个人蓝牙设备的框架。"
+      "description_zh": "今天就构建你自己的「AirTags」🏷！用于通过 Apple 庞大的「查找」网络追踪个人蓝牙设备的框架。"
     },
     {
       "full_name": "immich-app/immich",
@@ -344,11 +344,11 @@
       "description": "High performance self-hosted photo and video management solution.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 122205,
-      "stars_today": 197,
-      "forks": 7951,
+      "stars": 122302,
+      "stars_today": 165,
+      "forks": 7955,
       "built_by": 4,
-      "open_issues": 646,
+      "open_issues": 647,
       "topics": [
         "backup-tool",
         "flutter",
@@ -370,10 +370,10 @@
       "homepage": "https://immich.app",
       "license": "AGPL-3.0",
       "created_at": "2022-02-03T15:56:27Z",
-      "pushed_at": "2026-12-19T19:51:47Z",
+      "pushed_at": "2026-12-19T23:35:57Z",
       "rank": 12,
       "language_color": "#3178c6",
-      "description_zh": "高性能的自托管照片和视频管理方案。"
+      "description_zh": "高性能的自托管照片与视频管理解决方案。"
     },
     {
       "full_name": "google-gemini/gemini-skills",
@@ -381,9 +381,9 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "description_source": "github",
       "language": "Python",
-      "stars": 7007,
+      "stars": 7081,
       "stars_today": 464,
-      "forks": 712,
+      "forks": 715,
       "built_by": 4,
       "open_issues": 26,
       "topics": [
@@ -397,7 +397,7 @@
       "pushed_at": "2026-12-18T16:38:38Z",
       "rank": 13,
       "language_color": "#3572A5",
-      "description_zh": "用于 Gemini API、SDK 及模型/智能体交互的技能包。"
+      "description_zh": "Gemini API、SDK 及模型/智能体交互的相关技能。"
     },
     {
       "full_name": "HKUDS/Vibe-Trading",
@@ -405,9 +405,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "description_source": "github",
       "language": "Python",
-      "stars": 40596,
-      "stars_today": 241,
-      "forks": 6563,
+      "stars": 40694,
+      "stars_today": 78,
+      "forks": 6570,
       "built_by": 4,
       "open_issues": 26,
       "topics": [
