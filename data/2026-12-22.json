@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22 07:23:18 (UTC+8)",
+  "generated_at": "2026-12-22 08:00:51 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 15,
   "repos": [
@@ -10,9 +10,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 8752,
-      "stars_today": 1919,
-      "forks": 566,
+      "stars": 8782,
+      "stars_today": 1926,
+      "forks": 568,
       "built_by": 4,
       "open_issues": 39,
       "topics": [
@@ -29,7 +29,7 @@
       "pushed_at": "2026-12-19T21:40:49Z",
       "rank": 1,
       "language_color": "#3178c6",
-      "description_zh": "通过代码制作电影级宣传片和动态设计，由你的编码代理执导。"
+      "description_zh": "由你的编码代理执导，通过代码生成电影级宣传片和动效设计。"
     },
     {
       "full_name": "google/GNM",
@@ -37,9 +37,9 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "description_source": "github",
       "language": "Python",
-      "stars": 6527,
-      "stars_today": 1826,
-      "forks": 581,
+      "stars": 6569,
+      "stars_today": 1839,
+      "forks": 582,
       "built_by": 5,
       "open_issues": 62,
       "topics": [
@@ -54,7 +54,7 @@
       "pushed_at": "2026-12-21T22:18:10Z",
       "rank": 2,
       "language_color": "#3572A5",
-      "description_zh": "一个参数化人体模型与感知技术栈的开放生态系统，以 GNM Head 为首发。"
+      "description_zh": "基于 GNM Head 起步的参数化人体模型与感知技术栈开放生态。"
     },
     {
       "full_name": "openhackai/OpenHack",
@@ -62,9 +62,9 @@
       "description": "The #1 Open Source Pentest Harness",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 4034,
-      "stars_today": 1189,
-      "forks": 661,
+      "stars": 4053,
+      "stars_today": 1134,
+      "forks": 664,
       "built_by": 3,
       "open_issues": 68,
       "topics": [
@@ -83,7 +83,7 @@
       "pushed_at": "2026-12-21T13:11:00Z",
       "rank": 3,
       "language_color": "#3178c6",
-      "description_zh": "排名第一的开源渗透测试框架"
+      "description_zh": "排名第一的开源渗透测试框架。"
     },
     {
       "full_name": "debpalash/VoiceStudio",
@@ -91,11 +91,11 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "description_source": "github",
       "language": "Python",
-      "stars": 133090,
-      "stars_today": 1738,
-      "forks": 14961,
+      "stars": 133111,
+      "stars_today": 1640,
+      "forks": 14963,
       "built_by": 5,
-      "open_issues": 82,
+      "open_issues": 68,
       "topics": [
         "ai",
         "audiobook",
@@ -120,10 +120,10 @@
       "homepage": "https://voicestudio.sh",
       "license": "AGPL-3.0",
       "created_at": "2026-04-09T21:40:26Z",
-      "pushed_at": "2026-12-21T23:11:00Z",
+      "pushed_at": "2026-12-21T23:41:27Z",
       "rank": 4,
       "language_color": "#3572A5",
-      "description_zh": "VoiceStudio 是一款开源、完全本地运行的 ElevenLabs 替代品——支持语音克隆、语音设计、视频配音、听写、转录及有声书制作，覆盖 646 种语言。"
+      "description_zh": "VoiceStudio 是一款开源、完全本地运行的 ElevenLabs 替代品——支持语音克隆、语音设计、视频配音、听写、转录及有声读物创作，覆盖 646 种语言。"
     },
     {
       "full_name": "fastrepl/anarlog",
@@ -131,9 +131,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 12501,
-      "stars_today": 791,
-      "forks": 968,
+      "stars": 12515,
+      "stars_today": 793,
+      "forks": 969,
       "built_by": 4,
       "open_issues": 21,
       "topics": [
@@ -157,7 +157,7 @@
       "pushed_at": "2026-12-21T23:22:01Z",
       "rank": 5,
       "language_color": "#dea584",
-      "description_zh": "一款开源、本地优先的 AI 记事本，专为私密会议设计。无机器人干扰，采用本地 SQLite，支持 BYOK，是 Rust/GPUI 原生开发的 Granola 替代品。"
+      "description_zh": "一款开源、本地优先的私人会议 AI 记事本。无机器人干扰，基于本地 SQLite，支持 BYOK，是 Granola 的本地 Rust/GPUI 原生替代方案。"
     },
     {
       "full_name": "HKUDS/Vibe-Trading",
@@ -165,9 +165,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "description_source": "github",
       "language": "Python",
-      "stars": 41668,
-      "stars_today": 302,
-      "forks": 6698,
+      "stars": 41679,
+      "stars_today": 311,
+      "forks": 6699,
       "built_by": 4,
       "open_issues": 72,
       "topics": [
@@ -196,9 +196,9 @@
       "description": "the LLM vulnerability scanner",
       "description_source": "github",
       "language": "Python",
-      "stars": 11847,
-      "stars_today": 647,
-      "forks": 1818,
+      "stars": 11862,
+      "stars_today": 678,
+      "forks": 1819,
       "built_by": 4,
       "open_issues": 726,
       "topics": [
@@ -214,7 +214,7 @@
       "pushed_at": "2026-12-17T23:44:45Z",
       "rank": 7,
       "language_color": "#3572A5",
-      "description_zh": "LLM 漏洞扫描器"
+      "description_zh": "LLM 漏洞扫描器。"
     },
     {
       "full_name": "scenario-labs/skills",
@@ -222,8 +222,8 @@
       "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
       "description_source": "github",
       "language": "Python",
-      "stars": 5648,
-      "stars_today": 102,
+      "stars": 5660,
+      "stars_today": 115,
       "forks": 542,
       "built_by": 4,
       "open_issues": 61,
@@ -255,7 +255,7 @@
       "pushed_at": "2026-12-20T18:02:05Z",
       "rank": 8,
       "language_color": "#3572A5",
-      "description_zh": "让任意 AI 代理获取生产就绪的图像、视频、音频和 3D 内容：通过 Scenario MCP 选择合适模型、花费前进行定价评估，并保持角色和品牌一致性；配合专家团队驱动 Blender、Maya、ZBrush、Unreal 和 Unity。"
+      "description_zh": "从任何 AI 代理获取生产级图像、视频、音频和 3D 内容：通过 Scenario MCP 自动选择合适模型、消费前报价并保持一致的角色与品牌，配合专家团队驱动 Blender、Maya、ZBrush、Unreal 和 Unity。"
     },
     {
       "full_name": "affaan-m/ECC",
@@ -263,11 +263,11 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 326287,
-      "stars_today": 605,
-      "forks": 47649,
-      "built_by": 5,
-      "open_issues": 198,
+      "stars": 326297,
+      "stars_today": 616,
+      "forks": 47656,
+      "built_by": 4,
+      "open_issues": 202,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -281,10 +281,10 @@
       "homepage": "https://ecc.tools",
       "license": "MIT",
       "created_at": "2026-01-18T00:51:51Z",
-      "pushed_at": "2026-12-21T23:22:35Z",
+      "pushed_at": "2026-12-21T23:54:00Z",
       "rank": 9,
       "language_color": "#f1e05a",
-      "description_zh": "代理框架性能优化系统。为 Claude Code、Codex、Opencode、Cursor 及其他工具提供技能、本能、记忆、安全以及以研究为先的开发支持。"
+      "description_zh": "代理框架性能优化系统。涵盖技能、本能、记忆、安全及研究优先开发，适用于 Claude Code、Codex、Opencode、Cursor 及其他工具。"
     },
     {
       "full_name": "1jehuang/jcode",
@@ -292,11 +292,11 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "description_source": "github",
       "language": "Rust",
-      "stars": 23414,
-      "stars_today": 454,
-      "forks": 2758,
+      "stars": 23421,
+      "stars_today": 442,
+      "forks": 2759,
       "built_by": 4,
-      "open_issues": 1228,
+      "open_issues": 1230,
       "topics": [
         "ai",
         "ai-agent",
@@ -317,7 +317,7 @@
       "pushed_at": "2026-12-21T22:28:16Z",
       "rank": 10,
       "language_color": "#dea584",
-      "description_zh": "用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流打造"
+      "description_zh": "使用 Rust 编写的高性能编码代理框架，专为重型多代理开发工作流构建。"
     },
     {
       "full_name": "HuskerMinion/techo5",
@@ -325,9 +325,9 @@
       "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
       "description_source": "github",
       "language": "Go",
-      "stars": 1702,
-      "stars_today": 158,
-      "forks": 225,
+      "stars": 1708,
+      "stars_today": 159,
+      "forks": 226,
       "built_by": 5,
       "open_issues": 47,
       "topics": [
@@ -355,7 +355,7 @@
       "pushed_at": "2026-12-21T22:51:54Z",
       "rank": 11,
       "language_color": "#00ADD8",
-      "description_zh": "Echo Show 5 第 1 代和第 2 代的开源固件：使用 Alpine Linux 替代 Android，无 Alexa。这是一个带有独立触摸屏、设备端唤醒词、SSH 以及 A/B 空中升级的本地 Home Assistant 语音卫星。"
+      "description_zh": "针对 Echo Show 5（第一代和第二代）的开放固件：使用 Alpine Linux 取代 Android，移除 Alexa。这是一个具备触摸屏、本地唤醒词识别、SSH 及 A/B 空中升级功能的本地 Home Assistant 语音从属设备。"
     },
     {
       "full_name": "HiveForensics-AI/knolo-core",
@@ -363,11 +363,11 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 1177,
+      "stars": 1181,
       "stars_today": 471,
       "forks": 364,
       "built_by": 5,
-      "open_issues": 1232,
+      "open_issues": 1235,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -390,10 +390,10 @@
       "homepage": "https://knolo.org",
       "license": "Apache-2.0",
       "created_at": "2025-08-24T20:27:08Z",
-      "pushed_at": "2026-12-21T23:14:07Z",
+      "pushed_at": "2026-12-21T23:53:58Z",
       "rank": 12,
       "language_color": "#f1e05a",
-      "description_zh": "一个用于 AI 智能体相互共享知识的开放框架。将知识打包为可移植、可验证的知识映像（Knowledge Image），通过摘要固定，通过 MCP 在本地挂载，并证明所使用的来源。本地优先，确定性高，无需向量数据库。"
+      "description_zh": "AI 智能体之间相互共享知识的开放框架。将知识打包为可移植、可验证的知识镜像（Knowledge Image），通过摘要进行固定，通过 MCP 本地挂载，并证明其使用来源。本地优先、确定性高，无需向量数据库。"
     },
     {
       "full_name": "deepseek-ai/3FS",
@@ -401,10 +401,10 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "description_source": "github",
       "language": "C++",
-      "stars": 11572,
-      "stars_today": 482,
+      "stars": 11581,
+      "stars_today": 396,
       "forks": 1265,
-      "built_by": 2,
+      "built_by": 3,
       "open_issues": 225,
       "topics": [
         "ai-infra",
@@ -419,7 +419,7 @@
       "pushed_at": "2026-12-21T10:01:44Z",
       "rank": 13,
       "language_color": "#f34b7d",
-      "description_zh": "一种高性能分布式文件系统，旨在解决 AI 训练和推理工作负载面临的挑战。"
+      "description_zh": "一种旨在解决 AI 训练和推理工作负载挑战的高性能分布式文件系统。"
     },
     {
       "full_name": "ZhuLinsen/daily_stock_analysis",
@@ -427,9 +427,9 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "description_source": "github",
       "language": "Python",
-      "stars": 78111,
-      "stars_today": 110,
-      "forks": 60256,
+      "stars": 78120,
+      "stars_today": 137,
+      "forks": 60258,
       "built_by": 5,
       "open_issues": 62,
       "topics": [
@@ -455,7 +455,7 @@
       "pushed_at": "2026-12-21T14:33:34Z",
       "rank": 14,
       "language_color": "#3572A5",
-      "description_zh": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。LLM 驱动的多市场股票分析系统，具备多源市场数据、实时新闻、决策仪表盘、自动化通知和零成本定时运行功能。"
+      "description_zh": "LLM 驱动的多市场股票智能分析系统：集成多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。"
     },
     {
       "full_name": "MengTo/Skills",
@@ -463,9 +463,9 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "description_source": "github",
       "language": "HTML",
-      "stars": 12386,
-      "stars_today": 550,
-      "forks": 1355,
+      "stars": 12411,
+      "stars_today": 505,
+      "forks": 1356,
       "built_by": 3,
       "open_issues": 24,
       "topics": [],
@@ -475,7 +475,7 @@
       "pushed_at": "2026-12-21T09:29:42Z",
       "rank": 15,
       "language_color": "#e34c26",
-      "description_zh": "适用于 Codex、Claude、Cursor 及其他 AI 编码智能体的设计师和开发者技能集。在 DesignCode，我教授使用 AI 工具构建应用程序和游戏的课程。"
+      "description_zh": "适用于 Codex、Claude、Cursor 及其他 AI 编程智能体的设计者技能库。在 DesignCode，我讲授使用 AI 工具构建应用和游戏的课程。"
     }
   ],
   "developers": [
