@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25 05:46:10 (UTC+8)",
+  "generated_at": "2026-12-25 08:00:26 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 18,
   "repos": [
@@ -10,11 +10,11 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "description_source": "github",
       "language": "Python",
-      "stars": 169859,
-      "stars_today": 1267,
-      "forks": 17702,
+      "stars": 169979,
+      "stars_today": 1251,
+      "forks": 17713,
       "built_by": 5,
-      "open_issues": 139,
+      "open_issues": 138,
       "topics": [
         "ai-skills",
         "antigravity",
@@ -39,10 +39,10 @@
       "homepage": "https://www.uupm.cc/",
       "license": "MIT",
       "created_at": "2025-11-30T11:36:31Z",
-      "pushed_at": "2026-12-24T10:05:52Z",
+      "pushed_at": "2026-12-24T22:05:46Z",
       "rank": 1,
       "language_color": "#3572A5",
-      "description_zh": "一项 AI 技能，为跨多个平台构建专业 UI/UX 提供设计智能支持。"
+      "description_zh": "一款提供设计智能的 AI 技能，用于在多个平台上构建专业的 UI/UX。"
     },
     {
       "full_name": "google-gemini/demolab",
@@ -50,8 +50,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 9315,
-      "stars_today": 550,
+      "stars": 9365,
+      "stars_today": 560,
       "forks": 587,
       "built_by": 3,
       "open_issues": 7,
@@ -62,7 +62,7 @@
       "pushed_at": "2026-12-24T15:00:21Z",
       "rank": 2,
       "language_color": "#f1e05a",
-      "description_zh": "用于构建和复现 Gemini 模型演示的技能、提示词和脚本。"
+      "description_zh": "用于构建和复现 Gemini 模型演示的技能、提示词和脚本"
     },
     {
       "full_name": "google/skills",
@@ -70,8 +70,8 @@
       "description": "Agent Skills for Google products and technologies",
       "description_source": "github",
       "language": "Python",
-      "stars": 27397,
-      "stars_today": 265,
+      "stars": 27431,
+      "stars_today": 267,
       "forks": 2271,
       "built_by": 5,
       "open_issues": 56,
@@ -86,7 +86,7 @@
       "pushed_at": "2026-12-24T13:30:15Z",
       "rank": 3,
       "language_color": "#3572A5",
-      "description_zh": "面向 Google 产品与技术的 Agent Skills。"
+      "description_zh": "适用于 Google 产品和技术的 Agent Skills"
     },
     {
       "full_name": "NVIDIA/NOCA",
@@ -94,9 +94,9 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "description_source": "github",
       "language": "Python",
-      "stars": 12188,
-      "stars_today": 1654,
-      "forks": 1027,
+      "stars": 12274,
+      "stars_today": 1669,
+      "forks": 1035,
       "built_by": 5,
       "open_issues": 103,
       "topics": [],
@@ -106,7 +106,7 @@
       "pushed_at": "2026-12-23T04:48:08Z",
       "rank": 4,
       "language_color": "#3572A5",
-      "description_zh": "NVIDIA Open Computer Agent（NOCA）：一个计算机使用 agent 及 CLI，适用于在隔离目标机器上执行桌面、浏览器和终端工作流。"
+      "description_zh": "NVIDIA Open Computer Agent (NOCA)：一种用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及 CLI。"
     },
     {
       "full_name": "earendil-works/pi",
@@ -114,19 +114,19 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 129367,
-      "stars_today": 424,
-      "forks": 16806,
+      "stars": 129383,
+      "stars_today": 422,
+      "forks": 16812,
       "built_by": 5,
-      "open_issues": 343,
+      "open_issues": 344,
       "topics": [],
       "homepage": "",
       "license": "MIT",
       "created_at": "2025-08-09T14:03:50Z",
-      "pushed_at": "2026-12-24T21:21:45Z",
+      "pushed_at": "2026-12-24T23:56:05Z",
       "rank": 5,
       "language_color": "#3178c6",
-      "description_zh": "AI agent 工具包：统一的 LLM API、agent 循环、TUI、编码 agent CLI。"
+      "description_zh": "AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI"
     },
     {
       "full_name": "stablyai/orca",
@@ -134,11 +134,11 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 210598,
-      "stars_today": 3015,
-      "forks": 13669,
+      "stars": 210714,
+      "stars_today": 3035,
+      "forks": 13675,
       "built_by": 5,
-      "open_issues": 14429,
+      "open_issues": 14415,
       "topics": [
         "ade",
         "agent-ide",
@@ -164,10 +164,10 @@
       "homepage": "https://orca.dev",
       "license": "MIT",
       "created_at": "2026-03-17T03:28:57Z",
-      "pushed_at": "2026-12-24T21:45:32Z",
+      "pushed_at": "2026-12-25T00:00:10Z",
       "rank": 6,
       "language_color": "#3178c6",
-      "description_zh": "Orca 允许你使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行机器人集群。支持桌面、移动设备和远程运行时环境。"
+      "description_zh": "Orca 允许你使用自己的订阅运行一批机器人（例如 Claude Code、Grok、Agy、Codex）。支持桌面、移动设备和远程运行时。"
     },
     {
       "full_name": "kalil0321/reverse-api-engineer",
@@ -175,9 +175,9 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "description_source": "github",
       "language": "Python",
-      "stars": 9855,
-      "stars_today": 1391,
-      "forks": 930,
+      "stars": 9954,
+      "stars_today": 986,
+      "forks": 935,
       "built_by": 5,
       "open_issues": 6,
       "topics": [],
@@ -187,7 +187,7 @@
       "pushed_at": "2026-12-24T21:03:44Z",
       "rank": 7,
       "language_color": "#3572A5",
-      "description_zh": "将任意网站逆向工程为类型化 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。"
+      "description_zh": "将任何网站逆向工程为类型化的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。"
     },
     {
       "full_name": "f/prompts.chat",
@@ -195,9 +195,9 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "description_source": "github",
       "language": "MDX",
-      "stars": 181053,
-      "stars_today": 146,
-      "forks": 22925,
+      "stars": 181095,
+      "stars_today": 127,
+      "forks": 22926,
       "built_by": 5,
       "open_issues": 123,
       "topics": [
@@ -226,7 +226,7 @@
       "pushed_at": "2026-12-24T07:09:33Z",
       "rank": 8,
       "language_color": "#8b949e",
-      "description_zh": "曾用名 Awesome ChatGPT Prompts。分享、发现和收集社区提示词。免费且开源——可在组织内自建托管，享有完全隐私保护。"
+      "description_zh": "原名 Awesome ChatGPT Prompts。分享、发现和收集社区提示词。免费且开源——可为您的组织自托管以实现完全隐私。"
     },
     {
       "full_name": "hacksider/Deep-Live-Cam",
@@ -234,8 +234,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "description_source": "github",
       "language": "Python",
-      "stars": 101843,
-      "stars_today": 447,
+      "stars": 101881,
+      "stars_today": 450,
       "forks": 14835,
       "built_by": 5,
       "open_issues": 54,
@@ -265,7 +265,7 @@
       "pushed_at": "2026-12-20T02:03:05Z",
       "rank": 9,
       "language_color": "#3572A5",
-      "description_zh": "仅需一张图片即可实现实时换脸和一键视频深伪。"
+      "description_zh": "仅凭一张图像即可实现实时换脸和一键视频深度伪造"
     },
     {
       "full_name": "alibaba/open-code-review",
@@ -273,9 +273,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "description_source": "github",
       "language": "Go",
-      "stars": 60812,
-      "stars_today": 440,
-      "forks": 4703,
+      "stars": 60836,
+      "stars_today": 444,
+      "forks": 4705,
       "built_by": 5,
       "open_issues": 319,
       "topics": [
@@ -292,7 +292,7 @@
       "pushed_at": "2026-12-24T13:13:27Z",
       "rank": 10,
       "language_color": "#00ADD8",
-      "description_zh": "安全、快速、高效，已在阿里巴巴规模下经受过实战考验。混合架构代码审查工具：确定性流水线 + LLM Agent，提供精确的行级评论，内置多语言规则集（NPE、线程安全性、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。"
+      "description_zh": "安全、快速、高效，已在阿里巴巴规模下经过实战验证。混合架构代码审查工具：确定性管道 + LLM 智能体，精确的行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。"
     },
     {
       "full_name": "BerriAI/litellm",
@@ -300,11 +300,11 @@
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "description_source": "github",
       "language": "Python",
-      "stars": 65765,
-      "stars_today": 80,
-      "forks": 14379,
+      "stars": 65772,
+      "stars_today": 75,
+      "forks": 14380,
       "built_by": 4,
-      "open_issues": 6440,
+      "open_issues": 6430,
       "topics": [
         "ai-gateway",
         "anthropic",
@@ -326,10 +326,10 @@
       "homepage": "https://docs.litellm.ai/docs/",
       "license": "",
       "created_at": "2023-07-27T00:09:52Z",
-      "pushed_at": "2026-12-24T21:45:41Z",
+      "pushed_at": "2026-12-24T23:59:50Z",
       "rank": 11,
       "language_color": "#3572A5",
-      "description_zh": "最快、最轻的 AI Gateway。Rust 核心搭配 Python SDK。以 OpenAI（或原生）格式调用 100+ LLM API，支持成本追踪、防护栏、负载均衡和日志记录 [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+      "description_zh": "最快、最轻量的 AI 网关。基于 Rust 核心与 Python SDK，支持以 OpenAI（或原生）格式调用 100+ LLM API，并提供成本追踪、护栏机制、负载均衡和日志记录功能 [支持 Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
     },
     {
       "full_name": "fastrepl/anarlog",
@@ -337,11 +337,11 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 14108,
-      "stars_today": 378,
+      "stars": 14156,
+      "stars_today": 373,
       "forks": 1052,
       "built_by": 4,
-      "open_issues": 58,
+      "open_issues": 59,
       "topics": [
         "ai-notetaker",
         "byok",
@@ -360,10 +360,10 @@
       "homepage": "https://anarlog.so",
       "license": "MIT",
       "created_at": "2024-12-09T02:51:21Z",
-      "pushed_at": "2026-12-24T21:06:49Z",
+      "pushed_at": "2026-12-24T23:54:03Z",
       "rank": 12,
       "language_color": "#dea584",
-      "description_zh": "开源、本地优先的 AI 笔记应用，专为私密会议设计。无机器人，本地 SQLite，BYOK 及原生 Rust/GPUI 实现的 Granola 替代品。"
+      "description_zh": "开源、本地优先的私人会议 AI 记事本。无机器人干扰，使用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。"
     },
     {
       "full_name": "anthropics/skills",
@@ -371,9 +371,9 @@
       "description": "Public repository for Agent Skills",
       "description_source": "github",
       "language": "Python",
-      "stars": 211822,
-      "stars_today": 417,
-      "forks": 24698,
+      "stars": 211868,
+      "stars_today": 414,
+      "forks": 24701,
       "built_by": 5,
       "open_issues": 1673,
       "topics": [
@@ -385,7 +385,7 @@
       "pushed_at": "2026-12-22T19:50:01Z",
       "rank": 13,
       "language_color": "#3572A5",
-      "description_zh": "Agent Skills 的公共仓库"
+      "description_zh": "Agent Skills 公共仓库"
     },
     {
       "full_name": "pingdotgg/t3code",
@@ -393,11 +393,11 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 110879,
-      "stars_today": 1050,
-      "forks": 18338,
+      "stars": 110972,
+      "stars_today": 1051,
+      "forks": 18347,
       "built_by": 5,
-      "open_issues": 2605,
+      "open_issues": 2654,
       "topics": [
         "agent-orchestration",
         "agents",
@@ -411,10 +411,10 @@
       "homepage": "https://t3.codes",
       "license": "MIT",
       "created_at": "2026-02-08T23:46:22Z",
-      "pushed_at": "2026-12-24T21:43:29Z",
+      "pushed_at": "2026-12-24T23:59:56Z",
       "rank": 14,
       "language_color": "#3178c6",
-      "description_zh": "从任何电脑或手机控制 Claude Code、Codex 等工具的最佳方式"
+      "description_zh": "从任意电脑或手机控制 Claude Code、Codex 等工具的最佳方式"
     },
     {
       "full_name": "anthropics/sandbox-runtime",
@@ -422,9 +422,9 @@
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 8325,
-      "stars_today": 429,
-      "forks": 751,
+      "stars": 8350,
+      "stars_today": 435,
+      "forks": 754,
       "built_by": 5,
       "open_issues": 428,
       "topics": [],
@@ -434,7 +434,7 @@
       "pushed_at": "2026-12-23T00:29:25Z",
       "rank": 15,
       "language_color": "#3178c6",
-      "description_zh": "一种轻量级沙箱工具，在操作系统层面强制实施对任意进程的文件系统和网络限制，无需使用容器。"
+      "description_zh": "一款轻量级沙箱工具，用于在操作系统层面对任意进程强制执行文件系统和网络限制，无需使用容器。"
     },
     {
       "full_name": "pydantic/monty",
@@ -442,11 +442,11 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 9830,
-      "stars_today": 124,
+      "stars": 9852,
+      "stars_today": 118,
       "forks": 582,
       "built_by": 5,
-      "open_issues": 318,
+      "open_issues": 319,
       "topics": [
         "python",
         "rust",
@@ -456,10 +456,10 @@
       "homepage": "https://pydantic.dev/docs/monty/",
       "license": "MIT",
       "created_at": "2023-05-28T11:13:38Z",
-      "pushed_at": "2026-12-24T17:10:34Z",
+      "pushed_at": "2026-12-24T22:37:33Z",
       "rank": 16,
       "language_color": "#dea584",
-      "description_zh": "一个用 Rust 编写的、专为 AI 生成代码设计的安全 Python 沙箱。"
+      "description_zh": "一款用 Rust 编写的安全 Python 沙箱，专为 AI 生成的代码设计。"
     },
     {
       "full_name": "Thysrael/Horizon",
@@ -467,11 +467,11 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "description_source": "github",
       "language": "Python",
-      "stars": 16866,
-      "stars_today": 360,
-      "forks": 2452,
+      "stars": 16911,
+      "stars_today": 361,
+      "forks": 2455,
       "built_by": 4,
-      "open_issues": 9,
+      "open_issues": 10,
       "topics": [
         "aggregator",
         "feishu-bot",
@@ -489,7 +489,7 @@
       "pushed_at": "2026-12-24T12:58:41Z",
       "rank": 17,
       "language_color": "#3572A5",
-      "description_zh": "📡 你自己的 AI 驱动的新闻雷达。生成英语和中文的每日简报。| 用 AI 构建你专属的新闻雷达"
+      "description_zh": "📡 你专属的 AI 驱动新闻雷达。自动生成英文与中文每日简报。"
     },
     {
       "full_name": "x119/OpenIHU",
@@ -497,7 +497,7 @@
       "description": "Take control of your Volvo.",
       "description_source": "github",
       "language": "Python",
-      "stars": 218,
+      "stars": 226,
       "stars_today": 37,
       "forks": 52,
       "built_by": 2,
@@ -509,7 +509,7 @@
       "pushed_at": "2026-12-23T09:38:42Z",
       "rank": 18,
       "language_color": "#3572A5",
-      "description_zh": "掌控你的 Volvo。"
+      "description_zh": "掌控你的沃尔沃。"
     }
   ],
   "developers": [
