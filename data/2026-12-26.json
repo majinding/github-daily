@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 05:47:39 (UTC+8)",
+  "generated_at": "2026-12-26 08:00:27 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 15,
   "repos": [
@@ -10,11 +10,11 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "description_source": "github",
       "language": "Python",
-      "stars": 17910,
-      "stars_today": 1026,
-      "forks": 2546,
+      "stars": 18013,
+      "stars_today": 950,
+      "forks": 2558,
       "built_by": 4,
-      "open_issues": 7,
+      "open_issues": 11,
       "topics": [
         "aggregator",
         "feishu-bot",
@@ -29,10 +29,10 @@
       "homepage": "https://www.horizon1123.top",
       "license": "MIT",
       "created_at": "2026-02-20T08:22:45Z",
-      "pushed_at": "2026-12-25T15:35:14Z",
+      "pushed_at": "2026-12-25T23:24:58Z",
       "rank": 1,
       "language_color": "#3572A5",
-      "description_zh": "📡 你的专属 AI 新闻雷达。生成每日中英文简报。| 用 AI 构建你专属的新闻雷达"
+      "description_zh": "📡 你的专属 AI 驱动新闻雷达。生成每日英语及中文简报。| 用 AI 打造你专属的新闻雷达"
     },
     {
       "full_name": "ccch1mneyyy/dsh-Go",
@@ -40,11 +40,11 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "description_source": "github",
       "language": "Dart",
-      "stars": 77502,
-      "stars_today": 2386,
-      "forks": 3219,
+      "stars": 77590,
+      "stars_today": 2375,
+      "forks": 3221,
       "built_by": 4,
-      "open_issues": 2147,
+      "open_issues": 2149,
       "topics": [
         "ai-agent",
         "android",
@@ -64,7 +64,7 @@
       "pushed_at": "2026-12-24T19:10:15Z",
       "rank": 2,
       "language_color": "#00B4AB",
-      "description_zh": "dsh-go —— 将 DeepSeek、Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋：不仅能在手机本地运行，还能远程操控你的电脑。"
+      "description_zh": "dsh-go — 将 DeepSeek、Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋：既可在手机本地运行，也可远程操控你的电脑。"
     },
     {
       "full_name": "google-gemini/demolab",
@@ -72,10 +72,10 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 10116,
-      "stars_today": 882,
-      "forks": 632,
-      "built_by": 3,
+      "stars": 10175,
+      "stars_today": 870,
+      "forks": 637,
+      "built_by": 4,
       "open_issues": 11,
       "topics": [],
       "homepage": "",
@@ -92,9 +92,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "description_source": "github",
       "language": "Go",
-      "stars": 61235,
-      "stars_today": 455,
-      "forks": 4737,
+      "stars": 61263,
+      "stars_today": 469,
+      "forks": 4735,
       "built_by": 5,
       "open_issues": 327,
       "topics": [
@@ -111,7 +111,7 @@
       "pushed_at": "2026-12-25T15:47:01Z",
       "rank": 4,
       "language_color": "#00ADD8",
-      "description_zh": "安全、快速、高效，经过阿里巴巴大规模场景验证。混合架构代码审查工具：确定性流水线 + LLM Agent，提供精确的行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
+      "description_zh": "安全、快速、高效，经过阿里巴巴规模的生产环境验证。混合架构代码审查工具：确定性流水线 + LLM Agent，精确的行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。"
     },
     {
       "full_name": "mlflow/mlflow",
@@ -119,11 +119,11 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "description_source": "github",
       "language": "Python",
-      "stars": 30277,
-      "stars_today": 95,
-      "forks": 6844,
+      "stars": 30303,
+      "stars_today": 69,
+      "forks": 6845,
       "built_by": 3,
-      "open_issues": 1309,
+      "open_issues": 1308,
       "topics": [
         "agentops",
         "agents",
@@ -149,10 +149,10 @@
       "homepage": "https://mlflow.org",
       "license": "Apache-2.0",
       "created_at": "2018-06-05T16:05:58Z",
-      "pushed_at": "2026-12-25T20:57:01Z",
+      "pushed_at": "2026-12-25T23:19:00Z",
       "rank": 5,
       "language_color": "#3572A5",
-      "description_zh": "面向 Agent、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各规模的团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理模型和数据访问。"
+      "description_zh": "面向 Agent、LLM 和 ML 模型的开源 AI 工程平台。MLflow 帮助各规模团队调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型和数据的访问。"
     },
     {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -160,11 +160,11 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "description_source": "github",
       "language": "Python",
-      "stars": 171633,
-      "stars_today": 1963,
-      "forks": 17856,
+      "stars": 171737,
+      "stars_today": 1962,
+      "forks": 17865,
       "built_by": 5,
-      "open_issues": 184,
+      "open_issues": 183,
       "topics": [
         "ai-skills",
         "antigravity",
@@ -189,10 +189,10 @@
       "homepage": "https://www.uupm.cc/",
       "license": "MIT",
       "created_at": "2025-11-30T11:36:31Z",
-      "pushed_at": "2026-12-25T19:09:32Z",
+      "pushed_at": "2026-12-25T22:10:09Z",
       "rank": 6,
       "language_color": "#3572A5",
-      "description_zh": "一种提供设计智能的 AI 技能，用于跨多个平台构建专业的 UI/UX。"
+      "description_zh": "一种提供设计智能的 AI 技能，用于在多个平台上构建专业级 UI/UX。"
     },
     {
       "full_name": "kalil0321/reverse-api-engineer",
@@ -200,16 +200,16 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "description_source": "github",
       "language": "Python",
-      "stars": 11382,
-      "stars_today": 1522,
-      "forks": 1060,
+      "stars": 11490,
+      "stars_today": 1504,
+      "forks": 1066,
       "built_by": 5,
-      "open_issues": 13,
+      "open_issues": 14,
       "topics": [],
       "homepage": "https://reverseapi.dev",
       "license": "MIT",
       "created_at": "2025-12-23T14:04:45Z",
-      "pushed_at": "2026-12-25T21:46:50Z",
+      "pushed_at": "2026-12-25T23:09:28Z",
       "rank": 7,
       "language_color": "#3572A5",
       "description_zh": "将任何网站逆向工程为类型化 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。"
@@ -220,11 +220,11 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "description_source": "github",
       "language": "C",
-      "stars": 3712,
-      "stars_today": 293,
-      "forks": 339,
+      "stars": 3752,
+      "stars_today": 281,
+      "forks": 342,
       "built_by": 5,
-      "open_issues": 136,
+      "open_issues": 138,
       "topics": [
         "assist",
         "echo-dot",
@@ -237,10 +237,10 @@
       "homepage": "",
       "license": "MIT",
       "created_at": "2026-09-21T22:04:22Z",
-      "pushed_at": "2026-12-25T03:33:36Z",
+      "pushed_at": "2026-12-25T23:34:13Z",
       "rank": 8,
       "language_color": "#555555",
-      "description_zh": "将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）转变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用小 C 守护进程替代 Alexa，支持 ESPHome 或 Wyoming。通过 Music Assistant 实现多房间音乐播放，支持蓝牙扬声器和代理，无需云服务。"
+      "description_zh": "将 Amazon Echo 设备（Echo Dot 3、Echo Dot 2、Echo 2）转化为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理与唤醒词引擎，用 ESPHome 或 Wyoming 协议的小型 C 守护进程替代 Alexa。支持通过 Music Assistant 实现多房间音乐、蓝牙扬声器及代理功能，无云端依赖。"
     },
     {
       "full_name": "ccch1mneyyy/dsh-TUI",
@@ -248,8 +248,8 @@
       "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 9632,
-      "stars_today": 55,
+      "stars": 9654,
+      "stars_today": 83,
       "forks": 466,
       "built_by": 5,
       "open_issues": 115,
@@ -267,7 +267,7 @@
       "homepage": "https://tui.chimneys.ai/",
       "license": "MIT",
       "created_at": "2026-08-13T12:49:31Z",
-      "pushed_at": "2026-12-25T21:39:59Z",
+      "pushed_at": "2026-12-25T23:54:49Z",
       "rank": 9,
       "language_color": "#3178c6",
       "description_zh": "DSH 官方首推的 TUI 插件——高性能、低占用、可爱像素鲸鱼、流畅鼠标交互。通过 npm 一键安装。/ DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
@@ -278,11 +278,11 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 10179,
-      "stars_today": 281,
-      "forks": 602,
+      "stars": 10203,
+      "stars_today": 294,
+      "forks": 604,
       "built_by": 5,
-      "open_issues": 332,
+      "open_issues": 334,
       "topics": [
         "python",
         "rust",
@@ -295,7 +295,7 @@
       "pushed_at": "2026-12-25T09:08:32Z",
       "rank": 10,
       "language_color": "#dea584",
-      "description_zh": "一个由 Rust 编写的安全 Python 沙箱，专用于运行 AI 生成的代码。"
+      "description_zh": "一个由 Rust 编写的安全 Python 沙箱，用于运行 AI 生成的代码。"
     },
     {
       "full_name": "armanlife/arman-vpn-client",
@@ -303,9 +303,9 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "description_source": "github",
       "language": "Go",
-      "stars": 2442,
-      "stars_today": 396,
-      "forks": 152,
+      "stars": 2471,
+      "stars_today": 340,
+      "forks": 156,
       "built_by": 5,
       "open_issues": 27,
       "topics": [
@@ -324,7 +324,7 @@
       "pushed_at": "2026-12-22T19:14:34Z",
       "rank": 11,
       "language_color": "#00ADD8",
-      "description_zh": "非官方的 Firefox VPN Android、Windows、macOS 和 Linux 客户端。支持使用你的 Mozilla 账号。"
+      "description_zh": "非官方 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux。可与您的 Mozilla 账户配合使用。"
     },
     {
       "full_name": "thesysdev/openui",
@@ -332,11 +332,11 @@
       "description": "The Open Standard for Generative UI",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 25903,
-      "stars_today": 301,
-      "forks": 1707,
+      "stars": 25984,
+      "stars_today": 354,
+      "forks": 1704,
       "built_by": 5,
-      "open_issues": 305,
+      "open_issues": 307,
       "topics": [
         "ag-ui",
         "agent",
@@ -355,7 +355,7 @@
       "pushed_at": "2026-12-25T11:21:53Z",
       "rank": 12,
       "language_color": "#3178c6",
-      "description_zh": "生成式 UI 的开放标准。"
+      "description_zh": "生成式 UI 的开放标准"
     },
     {
       "full_name": "BerriAI/litellm",
@@ -363,11 +363,11 @@
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "description_source": "github",
       "language": "Python",
-      "stars": 66025,
-      "stars_today": 267,
-      "forks": 14417,
+      "stars": 66045,
+      "stars_today": 271,
+      "forks": 14421,
       "built_by": 4,
-      "open_issues": 6485,
+      "open_issues": 6487,
       "topics": [
         "ai-gateway",
         "anthropic",
@@ -389,10 +389,10 @@
       "homepage": "https://docs.litellm.ai/docs/",
       "license": "",
       "created_at": "2023-07-27T00:09:52Z",
-      "pushed_at": "2026-12-25T21:43:20Z",
+      "pushed_at": "2026-12-26T00:00:10Z",
       "rank": 13,
       "language_color": "#3572A5",
-      "description_zh": "最快、最轻的 AI 网关。基于 Rust 核心并配备 Python SDK。支持以 OpenAI（或原生）格式调用 100 多种 LLM API，具备成本跟踪、防护栏、负载均衡和日志记录功能 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]"
+      "description_zh": "最快、最轻量的 AI Gateway。采用 Rust 核心与 Python SDK。以 OpenAI（或原生）格式调用 100+ LLM API，支持成本追踪、护栏、负载均衡和日志记录 [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
     },
     {
       "full_name": "0x0funky/agent-sprite-forge",
@@ -400,8 +400,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "description_source": "github",
       "language": "Python",
-      "stars": 7355,
-      "stars_today": 127,
+      "stars": 7395,
+      "stars_today": 142,
       "forks": 729,
       "built_by": 2,
       "open_issues": 17,
@@ -419,10 +419,10 @@
       "homepage": "",
       "license": "MIT",
       "created_at": "2026-04-23T20:52:52Z",
-      "pushed_at": "2026-12-25T14:20:50Z",
+      "pushed_at": "2026-12-25T23:31:06Z",
       "rank": 14,
       "language_color": "#3572A5",
-      "description_zh": "将请求转化为 2D 游戏美术素材的智能体技能：角色、招式、地图，以及如今可在浏览器中游玩的完整游戏。"
+      "description_zh": "将请求转化为 2D 游戏美术的 Agent 技能：角色、动作、地图，以及如今可在浏览器中游玩的完整游戏。"
     },
     {
       "full_name": "pingdotgg/t3code",
@@ -430,11 +430,11 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 112131,
-      "stars_today": 1283,
-      "forks": 18481,
+      "stars": 112229,
+      "stars_today": 1281,
+      "forks": 18494,
       "built_by": 5,
-      "open_issues": 2776,
+      "open_issues": 2797,
       "topics": [
         "agent-orchestration",
         "agents",
@@ -448,10 +448,10 @@
       "homepage": "https://t3.codes",
       "license": "MIT",
       "created_at": "2026-02-08T23:46:22Z",
-      "pushed_at": "2026-12-25T21:46:15Z",
+      "pushed_at": "2026-12-25T23:57:52Z",
       "rank": 15,
       "language_color": "#3178c6",
-      "description_zh": "在任意电脑或手机上控制 Claude Code、Codex 及其他工具的最佳方式。"
+      "description_zh": "在任何电脑或手机上控制 Claude Code、Codex 等工具的最佳方式"
     }
   ],
   "developers": [
