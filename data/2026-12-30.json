@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 06:33:20 (UTC+8)",
+  "generated_at": "2026-12-30 08:00:29 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 11,
   "repos": [
@@ -10,10 +10,10 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "description_source": "github",
       "language": "Python",
-      "stars": 12893,
-      "stars_today": 2028,
-      "forks": 1066,
-      "built_by": 2,
+      "stars": 12964,
+      "stars_today": 2086,
+      "forks": 1071,
+      "built_by": 5,
       "open_issues": 10,
       "topics": [
         "agent-skills",
@@ -32,7 +32,7 @@
       "pushed_at": "2026-12-29T21:19:52Z",
       "rank": 1,
       "language_color": "#3572A5",
-      "description_zh": "能够根据请求生成 2D 游戏美术素材的 Agent 技能：角色、动作、地图，以及现在可以直接在浏览器中游玩的完整游戏。"
+      "description_zh": "能够将请求转化为 2D 游戏美术的 Agent 技能：包括角色、招式、地图，以及现在你可以在浏览器中游玩的完整游戏。"
     },
     {
       "full_name": "BitterSecurity/Decepticon",
@@ -40,9 +40,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_source": "github",
       "language": "Python",
-      "stars": 30253,
-      "stars_today": 2514,
-      "forks": 5323,
+      "stars": 30350,
+      "stars_today": 2508,
+      "forks": 5339,
       "built_by": 4,
       "open_issues": 108,
       "topics": [
@@ -63,10 +63,10 @@
       "homepage": "https://decepticon.red",
       "license": "Apache-2.0",
       "created_at": "2025-06-06T12:55:02Z",
-      "pushed_at": "2026-12-29T21:59:20Z",
+      "pushed_at": "2026-12-29T23:43:59Z",
       "rank": 2,
       "language_color": "#3572A5",
-      "description_zh": "面向红队的自主渗透测试 Agent。"
+      "description_zh": "用于红队行动的自主黑客 Agent"
     },
     {
       "full_name": "Thysrael/Horizon",
@@ -74,11 +74,11 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "description_source": "github",
       "language": "Python",
-      "stars": 23702,
-      "stars_today": 1223,
-      "forks": 3065,
+      "stars": 23744,
+      "stars_today": 1197,
+      "forks": 3069,
       "built_by": 5,
-      "open_issues": 56,
+      "open_issues": 58,
       "topics": [
         "aggregator",
         "feishu-bot",
@@ -96,7 +96,7 @@
       "pushed_at": "2026-12-29T00:02:40Z",
       "rank": 3,
       "language_color": "#3572A5",
-      "description_zh": "📡 你的专属 AI 新闻雷达。减少噪音，聚焦信号。| 用 AI 构建你专属的新闻雷达"
+      "description_zh": "📡 你的个人 AI 新闻雷达。减少噪音，捕捉信号。| 用 AI 构建你专属的新闻雷达"
     },
     {
       "full_name": "thisnick/agent-wechat",
@@ -104,9 +104,9 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "description_source": "github",
       "language": "Rust",
-      "stars": 5077,
-      "stars_today": 1875,
-      "forks": 2110,
+      "stars": 5106,
+      "stars_today": 1877,
+      "forks": 2115,
       "built_by": 4,
       "open_issues": 79,
       "topics": [],
@@ -116,7 +116,7 @@
       "pushed_at": "2026-12-28T11:16:17Z",
       "rank": 4,
       "language_color": "#dea584",
-      "description_zh": "面向桌面、CLI、API 和 AI Agent（OpenClaw）的开源微信客户端替代方案 · 开源微信客户端"
+      "description_zh": "桌面端、CLI、API 及 AI agents（OpenClaw）的开源微信客户端替代方案 · 开源微信客户端"
     },
     {
       "full_name": "shinyobjectz/raea",
@@ -124,9 +124,9 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 7678,
-      "stars_today": 222,
-      "forks": 590,
+      "stars": 7747,
+      "stars_today": 295,
+      "forks": 593,
       "built_by": 5,
       "open_issues": 19,
       "topics": [
@@ -156,7 +156,7 @@
       "pushed_at": "2026-12-29T18:02:22Z",
       "rank": 5,
       "language_color": "#3178c6",
-      "description_zh": "Render Anything 引擎：告诉你的 AI 要生成什么。视频、动态图形、3D 和游戏以 React 和 TypeScript 呈现，在你自己的 GPU 上渲染。基于 Rust + Bevy，支持 macOS、Linux 和 Windows。"
+      "description_zh": "Render Anything Engine：告诉你的 AI 要制作什么。视频、动态图形、3D 和游戏，以 React 和 TypeScript 编写，并在你自己的 GPU 上渲染。基于 Rust + Bevy，支持 macOS、Linux 和 Windows。"
     },
     {
       "full_name": "infiniflow/ragflow",
@@ -164,11 +164,11 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "description_source": "github",
       "language": "Go",
-      "stars": 96630,
-      "stars_today": 273,
-      "forks": 11849,
+      "stars": 96653,
+      "stars_today": 280,
+      "forks": 11855,
       "built_by": 5,
-      "open_issues": 994,
+      "open_issues": 998,
       "topics": [
         "agent-harness",
         "agent-native-database",
@@ -193,7 +193,7 @@
       "pushed_at": "2026-12-29T14:33:45Z",
       "rank": 6,
       "language_color": "#00ADD8",
-      "description_zh": "RAGFlow 是一个 Agent 原生数据库：从检索增强生成（RAG）引擎发展而来的上下文基础设施。"
+      "description_zh": "RAGFlow 是一个 Agent 原生数据库：从一个检索增强生成（RAG）引擎成长起来的上下文基础设施。"
     },
     {
       "full_name": "Panniantong/Agent-Reach",
@@ -201,9 +201,9 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "description_source": "github",
       "language": "Python",
-      "stars": 130166,
-      "stars_today": 1682,
-      "forks": 11688,
+      "stars": 130214,
+      "stars_today": 1676,
+      "forks": 11693,
       "built_by": 5,
       "open_issues": 316,
       "topics": [
@@ -231,7 +231,7 @@
       "pushed_at": "2026-12-28T09:25:09Z",
       "rank": 7,
       "language_color": "#3572A5",
-      "description_zh": "赋予你的 AI Agent 浏览整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu——一个 CLI，零 API 费用。"
+      "description_zh": "赋予你的 AI Agent 眼睛，让它看见整个互联网。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书——一个 CLI，零 API 费用。"
     },
     {
       "full_name": "mattpocock/skills",
@@ -239,9 +239,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 360684,
-      "stars_today": 1073,
-      "forks": 30524,
+      "stars": 360760,
+      "stars_today": 1134,
+      "forks": 30533,
       "built_by": 3,
       "open_issues": 228,
       "topics": [],
@@ -251,7 +251,7 @@
       "pushed_at": "2026-12-28T16:13:44Z",
       "rank": 8,
       "language_color": "#89e051",
-      "description_zh": "为真正的工程师准备的技能。直接来自我的 .agents 目录。"
+      "description_zh": "为真正的工程师准备的 Skills。直接来自我的 .agents 目录。"
     },
     {
       "full_name": "pbakaus/impeccable",
@@ -259,9 +259,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 132948,
-      "stars_today": 528,
-      "forks": 8146,
+      "stars": 132986,
+      "stars_today": 561,
+      "forks": 8148,
       "built_by": 4,
       "open_issues": 78,
       "topics": [
@@ -277,7 +277,7 @@
       "pushed_at": "2026-12-29T15:40:39Z",
       "rank": 9,
       "language_color": "#dea584",
-      "description_zh": "为你代码 Agent 提供的设计词汇。用 polish 和 bolder 引导生成，用 critique 和 audit 进行审查，避免 AI 垃圾代码被发布。"
+      "description_zh": "你编码 Agent 的设计词汇表。用 polish 和 bolder 引导，用 critique 和 audit 审查，在 AI 垃圾内容上线前将其捕获。"
     },
     {
       "full_name": "HeyPuter/everything",
@@ -285,9 +285,9 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 17334,
-      "stars_today": 865,
-      "forks": 1671,
+      "stars": 17431,
+      "stars_today": 692,
+      "forks": 1681,
       "built_by": 4,
       "open_issues": 97,
       "topics": [
@@ -305,7 +305,7 @@
       "pushed_at": "2026-12-18T00:54:12Z",
       "rank": 10,
       "language_color": "#f1e05a",
-      "description_zh": "我们正在从零开始重构并开源世界上的软件。"
+      "description_zh": "我们正在从头重建并开源全球软件。"
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -313,11 +313,11 @@
       "description": "The agent that grows with you",
       "description_source": "github",
       "language": "Python",
-      "stars": 277460,
-      "stars_today": 365,
-      "forks": 63816,
+      "stars": 277494,
+      "stars_today": 390,
+      "forks": 63824,
       "built_by": 5,
-      "open_issues": 58355,
+      "open_issues": 58340,
       "topics": [
         "ai",
         "ai-agent",
@@ -336,7 +336,7 @@
       "homepage": "https://hermesagent.com",
       "license": "",
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-12-29T22:32:46Z",
+      "pushed_at": "2026-12-30T00:00:20Z",
       "rank": 11,
       "language_color": "#3572A5",
       "description_zh": "与你共同成长的智能体"
