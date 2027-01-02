@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 06:30:32 (UTC+8)",
+  "generated_at": "2027-01-02 08:00:22 (UTC+8)",
   "source": "https://github.com/trending?since=daily",
   "repo_count": 15,
   "repos": [
@@ -10,11 +10,11 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 9409,
-      "stars_today": 1568,
-      "forks": 638,
+      "stars": 9525,
+      "stars_today": 1564,
+      "forks": 646,
       "built_by": 5,
-      "open_issues": 98,
+      "open_issues": 107,
       "topics": [
         "ad10x",
         "ada",
@@ -41,7 +41,7 @@
       "pushed_at": "2027-01-01T20:25:42Z",
       "rank": 1,
       "language_color": "#dea584",
-      "description_zh": "适用于 Windows、Linux、Hackintosh 及所有 EFI 启动系统的 UEFI 预驱动 NVIDIA 显卡解锁器（支持 SS+rebar+GPC/TPC 等，使用 Rust 开发）：SEC2 清除器 -> FWSEC/WPR2 -> 签名 Bootloader -> 通用任意 PLM 攻击 falcgen-payload。已在大多数 RTX 20/30/40 系列及 GTX 16 系列显卡上验证。"
+      "description_zh": "适用于 Windows、Linux、Hackintosh 及所有 EFI 启动系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust 编写）：SEC2 擦除器 -> FWSEC/WPR2 -> 签名 Booter -> 通用任意 PLM 攻击 falcgen 载荷。已在大多数 RTX 20/30/40 系列及 GTX 16 系列上验证。"
     },
     {
       "full_name": "mattpocock/skills",
@@ -49,9 +49,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_source": "github",
       "language": "Shell",
-      "stars": 364716,
-      "stars_today": 1052,
-      "forks": 30843,
+      "stars": 364786,
+      "stars_today": 1051,
+      "forks": 30849,
       "built_by": 3,
       "open_issues": 241,
       "topics": [],
@@ -61,7 +61,7 @@
       "pushed_at": "2026-12-28T16:13:44Z",
       "rank": 2,
       "language_color": "#89e051",
-      "description_zh": "专为真实工程师打造的技能。直接源自我的 .agents 目录。"
+      "description_zh": "专为真实工程师打造的技能。直接取自我的 .agents 目录。"
     },
     {
       "full_name": "firecrawl/firecrawl",
@@ -69,11 +69,11 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 228265,
-      "stars_today": 912,
-      "forks": 11920,
+      "stars": 228320,
+      "stars_today": 909,
+      "forks": 11923,
       "built_by": 4,
-      "open_issues": 1326,
+      "open_issues": 1330,
       "topics": [
         "ai",
         "ai-agents",
@@ -98,10 +98,10 @@
       "homepage": "https://firecrawl.dev",
       "license": "AGPL-3.0",
       "created_at": "2024-04-15T21:02:29Z",
-      "pushed_at": "2027-01-01T16:36:40Z",
+      "pushed_at": "2027-01-01T23:22:11Z",
       "rank": 3,
       "language_color": "#3178c6",
-      "description_zh": "Firecrawl 是让你的智能体变得更聪明所需的知识基础设施。它将你的智能体连接到互联网以及 Alexandria，即我们包含其他所有内容的库。"
+      "description_zh": "Firecrawl 是让智能体变得更聪明的知识基础设施。它将智能体连接到网络，并连接到 Alexandria（我们的其他所有内容库）。"
     },
     {
       "full_name": "t8y2/motty",
@@ -109,9 +109,9 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "description_source": "github",
       "language": "Go",
-      "stars": 6867,
-      "stars_today": 160,
-      "forks": 623,
+      "stars": 6893,
+      "stars_today": 124,
+      "forks": 625,
       "built_by": 5,
       "open_issues": 706,
       "topics": [
@@ -138,7 +138,7 @@
       "pushed_at": "2027-01-01T15:49:42Z",
       "rank": 4,
       "language_color": "#00ADD8",
-      "description_zh": "在一个原生窗口中集成 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP——基于 Viva 开发的 Go 桌面应用，不依赖 webview。也支持通过 Docker 在浏览器中运行。"
+      "description_zh": "在一个原生窗口中整合 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP——基于 Viva 的 Go 桌面应用，不使用 webview。也可通过 Docker 在浏览器中运行。"
     },
     {
       "full_name": "AlexsJones/llmfit",
@@ -146,11 +146,11 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "description_source": "github",
       "language": "Rust",
-      "stars": 42443,
-      "stars_today": 37,
-      "forks": 2809,
+      "stars": 42460,
+      "stars_today": 45,
+      "forks": 2812,
       "built_by": 3,
-      "open_issues": 92,
+      "open_issues": 94,
       "topics": [
         "gguf",
         "llm",
@@ -165,7 +165,7 @@
       "pushed_at": "2027-01-01T07:20:56Z",
       "rank": 5,
       "language_color": "#dea584",
-      "description_zh": "数百个模型和提供商。一条命令即可查找适合你硬件运行的模型。"
+      "description_zh": "数百种模型和提供商。一条命令即可查找可在您的硬件上运行的模型。"
     },
     {
       "full_name": "OpenBMB/MiniCPM-o",
@@ -173,8 +173,8 @@
       "description": "See, listen, and speak while thinking and acting.",
       "description_source": "github",
       "language": "Python",
-      "stars": 28346,
-      "stars_today": 365,
+      "stars": 28365,
+      "stars_today": 362,
       "forks": 2228,
       "built_by": 5,
       "open_issues": 87,
@@ -198,9 +198,9 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "description_source": "github",
       "language": "TypeScript",
-      "stars": 56417,
-      "stars_today": 450,
-      "forks": 6651,
+      "stars": 56449,
+      "stars_today": 444,
+      "forks": 6652,
       "built_by": 5,
       "open_issues": 33,
       "topics": [
@@ -231,7 +231,7 @@
       "pushed_at": "2026-12-30T20:22:47Z",
       "rank": 7,
       "language_color": "#3178c6",
-      "description_zh": "Shannon 是一款用于 Web 应用程序和 API 的 AI 渗透测试工具。它分析你的源代码，识别攻击向量，并在生产环境上线前通过执行真实的漏洞利用来证明漏洞的存在。"
+      "description_zh": "Shannon 是一个针对 Web 应用程序和 API 的 AI 渗透测试器。它分析您的源代码，识别攻击向量，并在漏洞到达生产环境之前执行真实利用以证明漏洞存在。"
     },
     {
       "full_name": "soxoj/maigret",
@@ -239,11 +239,11 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "description_source": "github",
       "language": "Python",
-      "stars": 43689,
-      "stars_today": 683,
-      "forks": 3628,
+      "stars": 43742,
+      "stars_today": 684,
+      "forks": 3629,
       "built_by": 3,
-      "open_issues": 78,
+      "open_issues": 79,
       "topics": [
         "cli",
         "cybersecurity",
@@ -272,7 +272,7 @@
       "pushed_at": "2027-01-01T17:16:49Z",
       "rank": 8,
       "language_color": "#3572A5",
-      "description_zh": "🕵️‍♂️ 通过用户名从 30000 个网站收集人物档案"
+      "description_zh": "🕵️‍♂️ 根据用户名从 30K 个网站收集某人的人物档案。"
     },
     {
       "full_name": "google/osv-scanner",
@@ -280,11 +280,11 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "description_source": "github",
       "language": "Go",
-      "stars": 12593,
-      "stars_today": 160,
-      "forks": 975,
+      "stars": 12623,
+      "stars_today": 144,
+      "forks": 978,
       "built_by": 5,
-      "open_issues": 121,
+      "open_issues": 122,
       "topics": [
         "osv",
         "osv-scanner",
@@ -300,7 +300,7 @@
       "pushed_at": "2027-01-01T21:17:15Z",
       "rank": 9,
       "language_color": "#00ADD8",
-      "description_zh": "使用 Go 编写的漏洞扫描器，利用 https://osv.dev 提供的数据"
+      "description_zh": "使用 https://osv.dev 提供数据编写的 Go 语言漏洞扫描器。"
     },
     {
       "full_name": "LadybirdBrowser/ladybird",
@@ -308,11 +308,11 @@
       "description": "Truly independent web browser",
       "description_source": "github",
       "language": "Rust",
-      "stars": 73583,
-      "stars_today": 168,
+      "stars": 73603,
+      "stars_today": 161,
       "forks": 3563,
       "built_by": 5,
-      "open_issues": 975,
+      "open_issues": 980,
       "topics": [
         "browser",
         "browser-engine"
@@ -320,10 +320,10 @@
       "homepage": "https://ladybird.org",
       "license": "BSD-2-Clause",
       "created_at": "2024-05-30T09:18:10Z",
-      "pushed_at": "2027-01-01T22:21:46Z",
+      "pushed_at": "2027-01-01T23:51:30Z",
       "rank": 10,
       "language_color": "#dea584",
-      "description_zh": "真正独立的 Web 浏览器"
+      "description_zh": "真正独立的 Web 浏览器。"
     },
     {
       "full_name": "unslothai/unsloth",
@@ -331,11 +331,11 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "description_source": "github",
       "language": "Python",
-      "stars": 86566,
-      "stars_today": 244,
-      "forks": 8125,
+      "stars": 86587,
+      "stars_today": 200,
+      "forks": 8128,
       "built_by": 4,
-      "open_issues": 1187,
+      "open_issues": 1192,
       "topics": [
         "agent",
         "ai",
@@ -361,10 +361,10 @@
       "homepage": "https://unsloth.ai",
       "license": "Apache-2.0",
       "created_at": "2023-11-29T16:50:09Z",
-      "pushed_at": "2027-01-01T22:30:28Z",
+      "pushed_at": "2027-01-01T23:58:08Z",
       "rank": 11,
       "language_color": "#3572A5",
-      "description_zh": "本地运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
+      "description_zh": "在本地运行和训练大语言模型（LLMs）及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
     },
     {
       "full_name": "huggingface/speech-to-speech",
@@ -372,11 +372,11 @@
       "description": "Build voice agents with open-source models",
       "description_source": "github",
       "language": "Python",
-      "stars": 14712,
-      "stars_today": 225,
-      "forks": 1807,
+      "stars": 14743,
+      "stars_today": 195,
+      "forks": 1812,
       "built_by": 5,
-      "open_issues": 132,
+      "open_issues": 133,
       "topics": [
         "ai",
         "assistant",
@@ -402,11 +402,11 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "description_source": "github",
       "language": "Go",
-      "stars": 9108,
-      "stars_today": 313,
-      "forks": 619,
+      "stars": 9126,
+      "stars_today": 309,
+      "forks": 620,
       "built_by": 4,
-      "open_issues": 63,
+      "open_issues": 62,
       "topics": [
         "concurrency",
         "dag",
@@ -425,7 +425,7 @@
       "homepage": "https://hatchet.run",
       "license": "MIT",
       "created_at": "2023-12-15T17:50:29Z",
-      "pushed_at": "2027-01-01T22:11:12Z",
+      "pushed_at": "2027-01-01T23:59:36Z",
       "rank": 13,
       "language_color": "#00ADD8",
       "description_zh": "🪓 用于后台任务、AI 智能体和持久工作流的编排引擎"
@@ -436,11 +436,11 @@
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "description_source": "github",
       "language": "Python",
-      "stars": 5806,
-      "stars_today": 153,
-      "forks": 512,
+      "stars": 5851,
+      "stars_today": 177,
+      "forks": 517,
       "built_by": 5,
-      "open_issues": 45,
+      "open_issues": 46,
       "topics": [
         "agent-evaluation",
         "agent-plugins",
@@ -469,7 +469,7 @@
       "pushed_at": "2027-01-01T22:27:06Z",
       "rank": 14,
       "language_color": "#3572A5",
-      "description_zh": "用于评估 AI 智能体技能和插件的多层框架，具备质量门禁、安全扫描、测试兼容性检查、语义重叠检测、合成评估数据集生成以及衡量技能如何影响智能体行为的实时智能体评估。提供可复用的 CI 模板，将各项检查引入任意仓库。"
+      "description_zh": "多层级框架，用于评估 AI 智能体的技能和插件。包含质量门禁、安全扫描、测试框架兼容性检查、语义重叠检测、合成评估数据集生成以及实时智能体评估，可衡量技能如何影响智能体行为。提供可复用的 CI 模板，将各项检查应用于任意代码仓库。"
     },
     {
       "full_name": "DavidHDev/react-bits",
@@ -477,9 +477,9 @@
       "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
       "description_source": "github",
       "language": "JavaScript",
-      "stars": 56620,
-      "stars_today": 374,
-      "forks": 2955,
+      "stars": 56668,
+      "stars_today": 397,
+      "forks": 2957,
       "built_by": 4,
       "open_issues": 10,
       "topics": [
@@ -506,7 +506,7 @@
       "pushed_at": "2027-01-01T07:48:31Z",
       "rank": 15,
       "language_color": "#f1e05a",
-      "description_zh": "最大的开源 React 和 Next.js 组件库，包含动态、可交互且可定制的组件，用于打造卓越的 Web 产品和体验。为人类和 AI 智能体设计。"
+      "description_zh": "最大的开源动画、交互式和可定制 React 与 Next.js 组件库，用于构建出色的 Web 产品和体验。专为人类和 AI 智能体打造。"
     }
   ],
   "developers": [
